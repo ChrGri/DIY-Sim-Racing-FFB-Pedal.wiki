@@ -9,7 +9,7 @@ This function is achieved by Keyboard Reading plugin, enable it first.<br>
 ![](Images/wikipage/wiki-profile-change-2.png)<br>
 In "Controls and events" tab(left side tab in simhub), you can press the shortcut or Dash button<br>
 It will autoscan what you pressed, choose your prefer and select the right side action.<br>
-Scroll down to DIY_FFB_Pedal section, the FFB Pedal Dashboard provide SlotA~D, Previous, Next and SendCOnfigToPedal action.<br>
+Scroll down to DIY_FFB_Pedal section, the FFB Pedal Dashboard provide SlotA~D, Previous, Next and SendConfigToPedal action.<br>
 Also provide the property of current Slot name, you can bind it to dash text.
 Once choosed a Profile Slot, will need press the key you bind for SendConfigToPedal, it will send the config to the binding pedal.
 
