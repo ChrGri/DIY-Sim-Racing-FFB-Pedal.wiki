@@ -1,3 +1,8 @@
+# Wheel Slip Notification
+The notification was sent a vibration to pedal to show the slip level was reach your setup value.<br>
+You can configure the notification _trigger_, notification _Amplitude_ and notification _frequency_.<br>
+The effect will almost cover the ABS vibration, so suggest using the function with non-supported ABS game.<br>
+
 # Notification Binding
 Dashboard didnt calculate the slip value, and simhub didnt provide the value aswell. So need get the value from other plugin.<br>
 The **_shakeit motors_** plugin was calcuted the value and the value can be export as property.<br>
