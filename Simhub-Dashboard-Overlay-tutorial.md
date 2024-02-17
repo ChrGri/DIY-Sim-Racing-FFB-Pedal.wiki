@@ -6,7 +6,7 @@ And bind the prefered shortcut with _**OverlayToggle**_.<br>
 <br>
 # Edit current dashboard
 Open the _**Dash Studio**_ in left menu, import the example dash.<br>
-Example Dash can be found [HERE](https://github.com/ChrGri/DIY-Sim-Racing-FFB-Pedal/blob/7b052dd50cfedf97e90c85d4181591fc32b1252b/SimhubDash/FFB%20Pedal%20Dash.simhubdash)<br>
+Example Dash can be found [HERE](https://github.com/ChrGri/DIY-Sim-Racing-FFB-Pedal/blob/ba3ebef6154c48ace9972f182ad61804412c52ba/SimhubDash/FFB%20Pedal%20Dash.simhubdash)<br>
 Click the _**MORE**_ of prefered the dashboard, choose _**Edit Dashboard**_.<br>
 Click _**Dashboard**_ in topmenu, choose _**Manage screens**_ .<br>
 In manage sereens, _**Add screen**_ , can be naming as overlay.<br>
