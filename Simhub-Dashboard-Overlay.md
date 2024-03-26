@@ -11,9 +11,8 @@ In device setting, click Screen settings.<br>
 In screen settings, enable the _**Information overlay**_.<br>
 and select _**FFB pedal Dash overlay**_ <br>
 <img src="https://github.com/ChrGri/DIY-Sim-Racing-FFB-Pedal/blob/ba49513cc4b4d1f1a55272620636b3ebf0530fa4/Images/wikipage/Wiki-Dash_screen_setting-2.png" Width="600"> <br>
-
 <br>
-# Edit current dashboard( for touch screen device)
+# Edit current dashboard ( for touch screen device)
 Open the _**Dash Studio**_ in left menu, import the example dash.<br>
 Example Dash can be found [HERE](https://github.com/ChrGri/DIY-Sim-Racing-FFB-Pedal/blob/ba3ebef6154c48ace9972f182ad61804412c52ba/SimhubDash/FFB%20Pedal%20Dash.simhubdash)<br>
 Click the _**MORE**_ of prefered the dashboard, choose _**Edit Dashboard**_.<br>
