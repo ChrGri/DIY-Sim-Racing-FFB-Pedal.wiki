@@ -71,6 +71,11 @@ $\alpha = \cos^{-1}( \frac{b^2 + c^2 - a^2}{2bc} ) $.
 And $\alpha^+ = \tan^{-1}( \frac{c_{vert}}{c_{hor}})$.
 
 
+# Computation of horizontal pedal force
+The horizontal pedal force can be obtained from the pedal angle and the pedal force as:
+
+$F_{p,x} = F_{p}\sin(\phi)$
+
 
 
 
