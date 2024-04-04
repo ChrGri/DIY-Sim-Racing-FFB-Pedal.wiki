@@ -10,7 +10,7 @@ We model the pedal as a multi body system as depicted in the following image:
 
 The pedal force $F_p$ is defined to be perpendicular to the pedal plate. The loadcell force $F_l$ is the force measured by the loadcell and in line with line $a$.
 
-The sum of moments around the lower pivot A must be zero:
+The forces applied on the pedal plate are thus $F_p$, $F_A$ and $F_l$. The sum of moments around the lower pivot A must be zero:
 
 $\sum M^A = 0 = F_{l,x} b_y + F_{l,y} b_x - F_{p,x} (b_y + d_y)$
 
