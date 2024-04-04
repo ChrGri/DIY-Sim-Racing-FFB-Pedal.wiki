@@ -4,7 +4,9 @@ In order to convert the loadcell force $F_l$ to the pedal force $F_p$, the pedal
 
 We model the pedal as a multi body system as depicted in the following image:
 
-<img width="533" alt="Bildschirmfoto 2024-04-04 um 12 44 01" src="https://github.com/ChrGri/DIY-Sim-Racing-FFB-Pedal/assets/21274895/4b88dfb4-0dba-42c1-8a40-854c21f107ab">
+
+<img width="533" alt="image" src="https://github.com/ChrGri/DIY-Sim-Racing-FFB-Pedal/assets/21274895/a380e683-da61-47ad-a3f3-8e225d94fb2d">
+
 
 The pedal force $F_p$ is defined to be perpendicular to the pedal plate. The loadcell force $F_l$ is the force measured by the loadcell and in line with line $a$.
 
