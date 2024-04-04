@@ -59,7 +59,7 @@ From that, the pedal force as a function from the pedal geometry and loadcell fo
 $F_p = F_l * \frac{b_y}{(b_y + d_y)} * \sqrt{1- (\frac{a^2 + b^2 - c^2}{2ab})^2}$
 
 
-# Pedal angle
+# Computation of the pedal face plate angle from sled position
 To calcluate the pedal face plate angle $\phi$, we need to compute the angles $\alpha$ and $\alpha^+$.
 
 $\phi = \alpha + \alpha^+$
