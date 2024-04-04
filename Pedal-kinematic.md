@@ -76,6 +76,8 @@ The horizontal pedal force can be obtained from the pedal angle and the pedal fo
 
 $F_{p,x} = F_{p}\sin(\phi)$
 
+From the formula it can be seen, that the horizontal pedal force is maximum, when the pedal angle is $90^\circ.$
+
 
 
 
