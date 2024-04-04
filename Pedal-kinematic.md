@@ -83,7 +83,7 @@ From the formula it can be seen, that the horizontal pedal force is maximum, whe
 # Dependency of foot reactive force on pedal angle
 
 We model the foot reactive force to be perpendicular to the pedal angle, such as
-$F_f = k \Delta \phi$. Since the servo controls the linear axis instead of the pedal angle, we define the sled position $x$ and compute the dependecy of the foot reaction force with respect to the sled position via its derivative
+$F_f = k \Delta \phi$. Since the servo controls the linear axis instead of the pedal angle, we define the sled position $x$ and compute the dependecy of the foot reaction force with respect to the sled position via its derivative and the chain-rule
 
 $\frac{\partial F_f}{\partial x} = 
 \frac{\partial F_f}{\partial \phi} 
@@ -113,3 +113,5 @@ And:
 $\frac{\partial c}{\partial x}
 = \frac{\partial \sqrt{c_{vert}^2 + (c_{vert} + x)^2} }{\partial x}
 = \frac{1}{2}(c_{vert}^2 + (c_{hor} + x)^2)^{-\frac{1}{2}} 2 (c_{hor} + x)$
+
+Combining all the derivartives gives the foot reactive force dependecy from sled position. 
