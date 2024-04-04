@@ -59,3 +59,18 @@ From that, the pedal force as a function from the pedal geometry and loadcell fo
 $F_p = F_l * \frac{b_y}{(b_y + d_y)} * \sqrt{1- (\frac{a^2 + b^2 - c^2}{2ab})^2}$
 
 
+# Pedal angle
+To calcluate the pedal face plate angle $\phi$, we need to compute the angles $\alpha$ and $\alpha^+$.
+
+$\phi = \alpha + \alpha^+$
+
+Where [alpha](https://en.wikipedia.org/wiki/Law_of_cosines) is defined as 
+
+$\alpha = \cos^{-1}( \frac{b^2 + c^2 - a^2}{2bc} ) $.
+
+And $\alpha^+ = \tan^{-1}( \frac{c_{vert}}{c_{hor}})$.
+
+
+
+
+
