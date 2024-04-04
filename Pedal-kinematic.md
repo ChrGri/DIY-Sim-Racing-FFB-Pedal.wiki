@@ -12,7 +12,7 @@ The pedal force $F_p$ is defined to be perpendicular to the pedal plate. The loa
 
 The sum of moments around the lower pivot A must be zero:
 
-$\sum M^A = 0 = F_{l,x} * b_y + F_{l,y} * b_x - F_{p,x} * (b_y + d_y)$
+$\sum M^A = 0 = F_{l,x} b_y + F_{l,y} b_x - F_{p,x} (b_y + d_y)$
 
 The individual parts are as follows:
 
@@ -20,9 +20,9 @@ $F_{p,x} = 0$
 
 $F_{p,y} = F_p$
 
-$F_{l,x} = F_l * \cos( \gamma )$
+$F_{l,x} = F_l \cos( \gamma )$
 
-$F_{l,y} = F_l * \sin( \gamma )$
+$F_{l,y} = F_l \sin( \gamma )$
 
 $b_x = 0$
 
@@ -43,11 +43,11 @@ $\gamma^+ =  90^\circ - \gamma $
 
 Combining these terms yields:
 
-$F_l * \cos( \gamma ) * b_y - F_p * (b_y + d_y) = 0$
+$F_l \cos( \gamma ) b_y - F_p (b_y + d_y) = 0$
 
-$=>F_p = F_l * \cos( \gamma^+ ) * \frac{b_y}{(b_y + d_y)}$
+$=>F_p = F_l \cos( \gamma^+ ) \frac{b_y}{(b_y + d_y)}$
 
-$=>F_p = F_l * \cos( 90^\circ - \gamma ) * \frac{b_y}{(b_y + d_y)} = F_l * \sin( \gamma ) * \frac{b_y}{(b_y + d_y)} = F_l * \sin( \cos^{-1}( \frac{a^2 + b^2 - c^2}{2ab} ) ) * \frac{b_y}{(b_y + d_y)}$
+$=>F_p = F_l \cos( 90^\circ - \gamma ) \frac{b_y}{(b_y + d_y)} = F_l \sin( \gamma ) \frac{b_y}{(b_y + d_y)} = F_l \sin( \cos^{-1}( \frac{a^2 + b^2 - c^2}{2ab} ) ) \frac{b_y}{(b_y + d_y)}$
 
 with the [formula](https://en.wikipedia.org/wiki/Inverse_trigonometric_functions)
 $\sin( \cos^{-1}(z) ) = 
@@ -56,7 +56,7 @@ $
 
 From that, the pedal force as a function from the pedal geometry and loadcell force can be derived as:
 
-$F_p = F_l * \frac{b_y}{(b_y + d_y)} * \sqrt{1- (\frac{a^2 + b^2 - c^2}{2ab})^2}$
+$F_p = F_l \frac{b_y}{(b_y + d_y)} \sqrt{1- (\frac{a^2 + b^2 - c^2}{2ab})^2}$
 
 
 # Computation of the pedal face plate angle from sled position
