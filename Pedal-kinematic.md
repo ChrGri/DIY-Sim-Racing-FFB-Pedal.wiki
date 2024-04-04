@@ -80,4 +80,36 @@ From the formula it can be seen, that the horizontal pedal force is maximum, whe
 
 
 
+# Dependency of foot reactive force on pedal angle
 
+We model the foot reactive force to be perpendicular to the pedal angle, such as
+$F_f = k \Delta \phi$. Since the servo controls the linear axis instead of the pedal angle, we define the sled position $x$ and compute the dependecy of the foot reaction force with respect to the sled position via its derivative
+
+$\frac{\partial F_f}{\partial x} = 
+\frac{\partial F_f}{\partial \phi} 
+\frac{\partial \phi}{\partial z} 
+\frac{\partial z}{\partial c}
+\frac{\partial c}{\partial x}$
+
+Where
+$\frac{\partial F_f}{\partial \phi}
+= k$
+
+
+With $\alpha = \cos^{-1}( \frac{b^2 + c^2 - a^2}{2bc} ) = \cos^{-1}(z) $, it [follows](https://www.mathe-online.at/mathint/diff1/i_beweisinvWfun.html) that:
+
+
+$\frac{\partial \phi}{\partial z} = \frac{\partial \cos^{-1}(z)}{\partial z} = -\frac{1}{\sqrt{1-z^2 }}$.
+
+Furthermore:
+
+$\frac{\partial z}{\partial c} 
+= \frac{\partial \frac{b^2-c^2-a^2}{2bc} }{\partial c} 
+= \frac{\partial (b^2-c^2-a^2)(2bc)^{-1} }{\partial c} 
+= 2c(2bc)^{-1} + (b^2+c^2-a^2)(-2bc)^{-2}2b$.
+
+And:
+
+$\frac{\partial c}{\partial x}
+= \frac{\partial \sqrt{c_{vert}^2 + (c_{vert} + x)^2} }{\partial x}
+= \frac{1}{2}(c_{vert}^2 + (c_{hor} + x)^2)^{-\frac{1}{2}} 2 (c_{hor} + x)$
