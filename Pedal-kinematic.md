@@ -8,7 +8,7 @@ We model the pedal as a multi body system as depicted in the following image:
 
 Or in a more beautiful and reduced graphic:
 
-<img width="300" alt="image" src="https://github.com/ChrGri/DIY-Sim-Racing-FFB-Pedal/assets/21274895/37e76cfd-b379-4400-a18e-bbe200ecec9b">
+<img width="300" alt="image" src="https://github.com/ChrGri/DIY-Sim-Racing-FFB-Pedal/assets/21274895/48b1cdbe-ccc8-43b8-989e-60555b21806f">
 
 
 
