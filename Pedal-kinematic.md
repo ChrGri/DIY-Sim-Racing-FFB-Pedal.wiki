@@ -133,7 +133,8 @@ A configuration of a iSV57 130W and a SFU1605 spindle ($m=5\text{mm} = 0.005\tex
 
 The force $F_s$ induced into the loadcell rod can be calculated as
 
-$F_l = F_s \cos(\epsilon)$
+$F_s = F_l \cos(\epsilon)$<br>
+=>$F_l = }frac{F_l} {\cos(\epsilon)}$
 
 Whereas $\epsilon =  \beta - \alpha^+$.
 
