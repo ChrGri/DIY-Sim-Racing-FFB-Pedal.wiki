@@ -30,7 +30,7 @@ $\Delta f = \frac{\partial f_\text{foot}}{\partial x} \Delta x = -k_1 \Delta x$
 ## Here is an example of a Newton solver iteration:
 
 The force error is defined as:<br>
-$f_e = -k_1 x_0 + b - g(x)$
+$f_e(x_0) = -k_1 x_0 + b - g(x_0)$
 
 $b$ is the intersection of the foot model line with the y-axis. $x_0$ is the current sled position.
 
