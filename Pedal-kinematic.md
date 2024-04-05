@@ -157,13 +157,25 @@ Whereas:<br>
 $\frac{d \alpha}{d t} = \frac{d (\cos^{-1}( \frac{b^2 + c^2 - a^2}{2bc} ))}{d t}$
 
 We substitute $z = \frac{b^2 + c^2 - a^2}{2bc}$ and use chain rule to compute the derivative <br>
-$\frac{d \alpha}{d t} = \frac{d \alpha}{d z}\frac{d z}{d x}\frac{d x}{d t}$
+$\frac{d \alpha}{d t} = \frac{d \alpha}{d z}\frac{d z}{d c} \frac{d c}{d x} \frac{d x}{d t}$
 
 With <br>
 $\frac{d \alpha}{d z} = -\frac{1}{\sqrt{1-z^2 }}$
 
-$\frac{d z}{d x} = -\frac{1}{\sqrt{1-z^2 }}$
 
+Furthermore: <br>
+$\frac{\partial z}{\partial c} 
+= \frac{\partial \frac{b^2-c^2-a^2}{2bc} }{\partial c} 
+= \frac{\partial (b^2-c^2-a^2)(2bc)^{-1} }{\partial c} 
+= 2c(2bc)^{-1} + (b^2+c^2-a^2)(-2bc)^{-2}2b$.
+
+And: <br>
+$\frac{\partial c}{\partial x}
+= \frac{\partial \sqrt{c_{vert}^2 + (c_{vert} + x)^2} }{\partial x}
+= \frac{1}{2}(c_{vert}^2 + (c_{hor} + x)^2)^{-\frac{1}{2}} 2 (c_{hor} + x)$
+
+With the maximum RPM and spindle pitch $m$, we get:
+$\frac{d x}{d t} = RPM * m$
 
 
 And:<br>
