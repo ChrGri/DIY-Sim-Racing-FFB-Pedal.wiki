@@ -76,7 +76,7 @@ $c_{hor} = c_{hor,0} + x$
 
 Where $c_{hor,0}$ is the horizontal distance, when the sled is at its min position. Positive values of $x$ means, that the sled moves away from the pedal.
 
-The distance $c$ is this calculated as follwos:<br>
+The distance $c$ is calculated as follows:<br>
 $c =\sqrt{c_{vert}^2 + (c_{hor,0} + x)^2}$.
 
 # Computation of horizontal pedal force
