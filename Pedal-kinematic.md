@@ -31,8 +31,8 @@ The individual parts are as follows:
 
 $F_{p,x} = 0$ <br>
 $F_{p,y} = F_p$ <br>
-$F_{l,x} = F_l \cos( \gamma )$ <br>
-$F_{l,y} = F_l \sin( \gamma )$ <br>
+$F_{l,x} = F_l \cos( \gamma^+ )$ <br>
+$F_{l,y} = F_l \sin( \gamma^+ )$ <br>
 
 $b_x = 0$ <br>
 $b_y = b$ <br>
