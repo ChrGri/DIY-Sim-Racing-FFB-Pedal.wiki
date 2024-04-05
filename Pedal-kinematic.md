@@ -31,8 +31,8 @@ Remember that the coordinate system is aligned with the pedal plate.
 
 The individual parts are as follows:
 
-$F_{p,x} = 0$ <br>
-$F_{p,y} = F_p$ <br>
+$F_{p,x} = F_p$ <br>
+$F_{p,y} = 0$ <br>
 $F_{l,x} = F_l \cos( \gamma^+ )$ <br>
 $F_{l,y} = F_l \sin( \gamma^+ )$ <br>
 
