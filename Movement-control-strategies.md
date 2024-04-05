@@ -32,7 +32,9 @@ $\Delta f = \frac{\partial f_\text{foot}}{\partial x} \Delta x = -k_1 \Delta x$
 The force error is defined as:<br>
 $f_e = -k_1 x_0 + b - g(x)$
 
-The new position $x_1$ is found by:<br>  
+$b$ is the intersection of the foot model line with the y-axis. $x_0$ is the current sled position.
+
+The new sled position $x_1$ is found by:<br>  
 $x_1 = x_0 - \frac{ f_e }{ f'_e }$
 
 The linearized force error $f'_e$ is defined as follows:<br>
