@@ -131,7 +131,15 @@ The spindle efficiency is assumed to be $\eta = 0.83$, [see](https://tech.thk.co
 
 The force $F_s$ induced into the loadcell rod can be calculated as
 
-$F_{l,x} = F_s \cos(\epsilon)$<br>
-$F_{l,y} = F_s \sin(\epsilon)$
+$F_{l,\hat{x}} = F_s \cos(\epsilon)$<br>
+$F_{l,\hat{y}} = F_s \sin(\epsilon)$
 
 Whereas $\epsilon =  \beta - \alpha^+$.
+
+To convert the loadcell force aligned with the world coordinate system to the coordinate system, which is aligned with the pedal plate we use the following formulas:
+
+$F_{l,x} = F_{l,\hat{x}} \sin(\phi) +
+F_{l,\hat{y}} \cos(\phi)$<br>
+$F_{l,y} = F_{l,\hat{x}} \cos(\phi) -
+F_{l,\hat{y}} \sin(\phi)$<br>
+
