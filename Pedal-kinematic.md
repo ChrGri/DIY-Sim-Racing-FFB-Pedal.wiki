@@ -121,7 +121,7 @@ The servo induces a force $F_s$ at the pivot point $C$.
 
 Depending on the spindle, this force can be calculated as:
 
-
+, [see](https://tech.thk.com/de/products/pdf/de_b17_009.pdf).
 
 The force $F_s$ induced into the loadcell rod can be calculated as
 
