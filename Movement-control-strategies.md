@@ -1,5 +1,13 @@
 
 # PID
+The PID strategy measures the instantaneous deviation $f_e$ and computes a time dependent movement based on the PID parameters. 
+The movement correction depends on the $P$, $I$ and $D$ gain.
+
+Whereas <br>
+P: is proportional gain -> $f_e P $ <br>
+I: is integral gain -> $\sum_T f_e(t) I dt$<br>
+D: is derivative gain -> $\frac{\partial f_e}{\partial t} D$ <br>
+
 
 # MPC
 The model predictive control (MPC) strategy  uses a model of the foot to estimate the sled movement which would minimize future force-position deviations from the configured force-position graph. Currently the system is modeled as a 0th order system, which means that the model reacts instantly and has no time response time. This assumption reduces the computational complexity and the tuning effort a lot. However, it's planned to consider time depended behavior in the future.  
