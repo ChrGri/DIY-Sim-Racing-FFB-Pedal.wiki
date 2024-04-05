@@ -50,7 +50,7 @@ $\gamma^+ =  90^\circ - \gamma $
 
 
 Combining these terms yields: <br>
-$F_l \cos( \gamma ) b_y - F_p (b_y + d_y) = 0$ <br>
+$F_l \cos( \gamma^+ ) b_y - F_p (b_y + d_y) = 0$ <br>
 $=>F_p = F_l \cos( \gamma^+ ) \frac{b_y}{(b_y + d_y)}$ <br>
 $=>F_p = F_l \cos( 90^\circ - \gamma ) \frac{b_y}{(b_y + d_y)} = F_l \sin( \gamma ) \frac{b_y}{(b_y + d_y)} = F_l \sin( \cos^{-1}( \frac{a^2 + b^2 - c^2}{2ab} ) ) \frac{b_y}{(b_y + d_y)}$
 
