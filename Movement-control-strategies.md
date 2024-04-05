@@ -18,11 +18,13 @@ Now, a new target point $p_1$ is searched, which would minimize upcoming $f_e$. 
 The force error is defined as:<br>
 $f_e = -k_1 * x_0 + b - g(x)$
 
-The new position is $x_1$ is found by:<br>  
+The new position $x_1$ is found by:<br>  
 $x_1 = x_0 - \frac{ f_e }{ f'_e }$
 
 The linearized force error $f'_e$ is defined as follows:<br>
 $f'_e = \frac{\partial f_e }{ \partial x } = -k_1 -  \frac{\partial g(x)}{\partial x}$
+
+For each cycle, the Newton-solver iteration is repeated multiple times.
 
 
 
