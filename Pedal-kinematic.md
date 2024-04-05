@@ -133,15 +133,7 @@ A configuration of a iSV57 130W and a SFU1605 spindle ($m=5\text{mm} = 0.005\tex
 
 The force $F_s$ induced into the loadcell rod can be calculated as
 
-$F_{l,\hat{x}} = F_s \cos(\epsilon)$<br>
-$F_{l,\hat{y}} = F_s \sin(\epsilon)$
+$F_l = F_s \cos(\epsilon)$
 
 Whereas $\epsilon =  \beta - \alpha^+$.
-
-To convert the loadcell force aligned with the world coordinate system to the coordinate system, which is aligned with the pedal plate we use the following formulas:
-
-$F_{l,x} = F_{l,\hat{x}} \sin(\phi) +
-F_{l,\hat{y}} \cos(\phi)$<br>
-$F_{l,y} = F_{l,\hat{x}} \cos(\phi) -
-F_{l,\hat{y}} \sin(\phi)$<br>
 
