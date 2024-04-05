@@ -131,10 +131,22 @@ The spindle efficiency is assumed to be $\eta = 0.83$, [see](https://tech.thk.co
 
 A configuration of a iSV57 130W and a SFU1605 spindle ($m=5\text{mm} = 0.005\text{m}$) would thus give a maximum force of $\frac{ 2\pi 1.1\text{Nm} }{0.005\text{m}} 0.83 \approx 1150$ N.
 
-The force $F_s$ induced into the loadcell rod can be calculated as
+With $\epsilon =  \beta - \alpha^+$ the force $F_s$ induced into the loadcell rod can be calculated as
 
-$F_s = F_l \cos(\epsilon)$<br>
+$F_{s,x} = F_l \cos(\epsilon)$<br>
+$F_{s,y} = F_l \sin(\epsilon)$<br>
+
+The force $F_{s,y}$ is the radial/perpendicular force to the spindle.
+
+Rearranging the equation gives:
 => $F_l = \frac{F_s}{\cos(\epsilon)}$
 
-Whereas $\epsilon =  \beta - \alpha^+$.
+Combination with the results from above, gives a pedal force the servo can withstand:<br>
+$F_{s,x,max} < F_l \cos(\epsilon) = F_p \frac{\cos(\epsilon)}{\sin( \gamma )} \frac{(b_y + d_y)}{b_y} $
+
+
+Based on the force alone, one would want to have $\gamma = \epsilon = 90^\circ$. However, these are singularities of the kinematic and thus would eliminate sled movement to be translated into pedal movement. In other words, the pedal movement will be slow. 
+
+
+
 
