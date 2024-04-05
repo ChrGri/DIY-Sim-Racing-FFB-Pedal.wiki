@@ -23,9 +23,10 @@ $D$: is the position where the foot presses on the pedal<br>
 The pedal force $F_p$ is defined to be perpendicular to the pedal plate. <br>
 The loadcell force $F_l$ is the force measured by the loadcell and in line with line $a$.
 
-The forces applied on the pedal plate are thus $F_p$, $F_A$ and $F_l$. The sum of moments around the lower pivot A must be zero:
+The forces applied on the pedal plate are thus $F_p$, $F_A$ and $F_l$. The sum of moments around the lower pivot $A$ must be zero. Fortunately, this cancels out the forces at the pivot point $A$ since their lever is 0:
 
 $\sum M^A = 0 = F_{l,x} b_y + F_{l,y} b_x - F_{p,x} (b_y + d_y)$
+
 
 Remember that the coordinate system is aligned with the pedal plate.
 
