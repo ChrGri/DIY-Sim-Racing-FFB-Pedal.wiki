@@ -141,11 +141,10 @@ The force $F_{s,y}$ is the radial/perpendicular force to the spindle.
 Rearranging the equation gives:
 => $F_l = \frac{F_s}{\cos(\epsilon)}$
 
-Combination with the results from above, gives a pedal force the servo can withstand:<br>
-$F_{s,x,max} > F_l \cos(\epsilon) = F_p \frac{\cos(\epsilon)}{\sin( \gamma )} \frac{(b_y + d_y)}{b_y} $
+Combination with the results from above gives the axial load on the spindle as: <br>
+$F_{s,x} = F_l \cos(\epsilon) = F_p \frac{\cos(\epsilon)}{\sin( \gamma )} \frac{(b_y + d_y)}{b_y} $
 
-
-Based on the force alone, one would want to have $\gamma = \epsilon = 90^\circ$. However, these are singularities of the kinematic and thus would eliminate sled movement to be translated into pedal movement. In other words, the pedal movement will be slow. 
+The axial load is minimized, when $\gamma = \epsilon = 90^\circ$ and suggest to select a pedal geometry accordingly. However, these are singularities of the kinematic and thus would eliminate sled movement to be translated into pedal movement. In other words, the pedal movement will be slow. 
 
 
 
