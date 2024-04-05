@@ -117,15 +117,18 @@ Combining all the derivartives gives the foot reactive force dependecy from sled
 
 
 # Pedal force depending on servo torque
-The servo induces a force $F_s$ at the pivot point $C$.
+The servo can generate a maximum torque $T$, which is converted with the spindle to an axial force $F_s$ at the pivot point $C$ as
 
-Depending on the spindle, this force can be calculated as:
+$F_s = 2 \pi * T / m * \eta$
+
 
 , [see](https://tech.thk.com/de/products/pdf/de_b17_009.pdf).
 
+$m$ is the spindle pitch. $\eta$ is the spindle efficiency.
+
 The force $F_s$ induced into the loadcell rod can be calculated as
 
-$F_{l,x} = F_s \cos(\eta)$<br>
-$F_{l,y} = F_s \sin(\eta)$
+$F_{l,x} = F_s \cos(\jota)$<br>
+$F_{l,y} = F_s \sin(\jota)$
 
-Whereas $\eta=  \beta - \alpha^+$.
+Whereas $\jota =  \beta - \alpha^+$.
