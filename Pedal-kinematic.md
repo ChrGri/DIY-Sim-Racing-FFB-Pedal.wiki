@@ -114,3 +114,18 @@ $\frac{\partial c}{\partial x}
 = \frac{1}{2}(c_{vert}^2 + (c_{hor} + x)^2)^{-\frac{1}{2}} 2 (c_{hor} + x)$
 
 Combining all the derivartives gives the foot reactive force dependecy from sled position. 
+
+
+# Pedal force depending on servo torque
+The servo induces a force $F_s$ at the pivot point $C$.
+
+Depending on the spindle, this force can be calculated as:
+
+
+
+The force $F_s$ induced into the loadcell rod can be calculated as
+
+$F_{l,x} = F_s \cos(\eta)$<br>
+$F_{l,y} = F_s \sin(\eta)$
+
+Whereas $\eta= \alpha - \beta$
