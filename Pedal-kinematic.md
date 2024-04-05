@@ -27,6 +27,8 @@ The forces applied on the pedal plate are thus $F_p$, $F_A$ and $F_l$. The sum o
 
 $\sum M^A = 0 = F_{l,x} b_y + F_{l,y} b_x - F_{p,x} (b_y + d_y)$
 
+Remember that the coordinate system is aligned with the pedal plate.
+
 The individual parts are as follows:
 
 $F_{p,x} = 0$ <br>
