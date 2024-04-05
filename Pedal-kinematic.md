@@ -129,6 +129,8 @@ The iSV57 130W can generate a maximum hold torque of approx $T=1.1$ Nm, [see](ht
 
 The spindle efficiency is assumed to be $\eta = 0.83$, [see](https://tech.thk.com/de/products/pdf/de_b17_009.pdf).
 
+A configuration of a iSV57 130W and a SFU1605 spindle ($m=5$ mm) would thus give a maximum force of $2\pi 1.1 /0.005 0.83 \approx 1150$ N.
+
 The force $F_s$ induced into the loadcell rod can be calculated as
 
 $F_{l,\hat{x}} = F_s \cos(\epsilon)$<br>
