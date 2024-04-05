@@ -72,7 +72,7 @@ $\alpha = \cos^{-1}( \frac{b^2 + c^2 - a^2}{2bc} ) $.
 
 And $\alpha^+ = \tan^{-1}( \frac{c_{vert}}{c_{hor}})$.
 
-The sled position $x$ influences $c_{hor} as such:<br>
+The sled position $x$ influences $c_{hor}$ as follows:<br>
 $c_{hor} = c_{hor,0} + x$
 
 And this:<br>
