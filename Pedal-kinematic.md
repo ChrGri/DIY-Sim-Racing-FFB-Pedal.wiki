@@ -57,9 +57,8 @@ $=>F_p = F_l \cos( 90^\circ - \gamma ) \frac{b_y}{(b_y + d_y)} = F_l \sin( \gamm
 with the [formula](https://en.wikipedia.org/wiki/Inverse_trigonometric_functions)
 $\sin( \cos^{-1}(z) ) = 
 \sqrt{1-z^2}
-$
-
-From that, the pedal force as a function from the pedal geometry and loadcell force can be derived as: <br>
+$,
+the pedal force as a function from the pedal geometry and loadcell force can be derived as: <br>
 $F_p = F_l \frac{b_y}{(b_y + d_y)} \sqrt{1- (\frac{a^2 + b^2 - c^2}{2ab})^2}$
 
 
