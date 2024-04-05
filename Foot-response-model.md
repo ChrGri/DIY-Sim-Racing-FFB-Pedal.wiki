@@ -11,7 +11,8 @@ In this particular case, a 2nd order system was shown, since it includes a 2nd o
 # 0th order LTI
 If we model the foot to behave like a perfect spring. The reactive force increases as the pedal moves towards the foot and decreases when the pedal moves away from the foot. The force doesn't change with derivatives of the position change, e.g. velocity and acceleration. 
 
-The foot is modeled like such:<br>
+Via 
+[total-differential](https://de.wikipedia.org/wiki/Totales_Differential), the foot is modeled like such:<br>
 $\Delta f = \frac{\partial f_\text{foot}}{\partial x} \Delta x = -k_1 \Delta x$
 
 The slope $\frac{\partial f_\text{foot}}{\partial x}$ defines the stiffness of the foot and has the unit kg per mm. Positive $x$ means moving away from the foot.
