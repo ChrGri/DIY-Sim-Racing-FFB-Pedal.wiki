@@ -144,7 +144,8 @@ Rearranging the equation gives:
 Combination with the results from above gives the axial load on the spindle as: <br>
 $F_{s,x} = F_l \cos(\epsilon) = F_p \frac{\cos(\epsilon)}{\sin( \gamma )} \frac{(b_y + d_y)}{b_y} $
 
-The axial load is minimized, when $\gamma = \epsilon = 90^\circ$ and suggest to select a pedal geometry accordingly. However, these are singularities of the kinematic and thus would eliminate sled movement to be translated into pedal movement. In other words, the pedal movement will be slow. 
+The axial load is minimized, when $\gamma = \epsilon = 90^\circ$ and suggest to select a pedal geometry accordingly. However, 
+selecting $\epsilon = 90^\circ$ creates a singularity of the kinematic and thus would eliminate sled movement to be translated into pedal movement. In other words, the pedal movement will be slow. 
 
 
 
