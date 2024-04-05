@@ -119,12 +119,16 @@ Combining all the derivartives gives the foot reactive force dependecy from sled
 # Pedal force depending on servo torque
 The servo can generate a maximum torque $T$, which is converted with the spindle to an axial force $F_s$ at the pivot point $C$ as
 
-$F_s = 2 \pi * T / m * \eta$
+$F_s = 2 \pi T / m * \eta$
 
 
 , [see](https://tech.thk.com/de/products/pdf/de_b17_009.pdf).
 
 $m$ is the spindle pitch. $\eta$ is the spindle efficiency.
+
+The iSV57 130W can generate a maximum hold torque of approx 1.1Nm, [see](https://www.leadshine.com/downUeditor/image/20220609/26f4270682821c78ce90b12b5bc9e9af.JPG).
+
+The spindle efficiency is assumed to be $\eta = 0.83$, [see](https://tech.thk.com/de/products/pdf/de_b17_009.pdf).
 
 The force $F_s$ induced into the loadcell rod can be calculated as
 
