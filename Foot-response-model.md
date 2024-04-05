@@ -1,5 +1,17 @@
 Describe the response model of the foot here.
 
+# 0th order LTI
+The simplest model is, when the output of the model doesn't depend on time. 
+
+We model the foot to behave like a perfect spring. The reactive force increases as the pedal moves towards the foot and decreases when the pedal moves away from the foot. The force doesn't change with derivatives of the position change, e.g. velocity and acceleration. 
+
+The foot is modeled like such:<br>
+$\Delta f = \frac{\partial f_\text{foot}}{\partial x} \Delta x = -k_1 \Delta x$
+
+The slope $\frac{\partial f_\text{foot}}{\partial x}$ defines the stiffness of the foot and has the unit kg per mm. Positive $x$ means moving away from the foot.
+
+
+
 # Response identification
 A routine was written, which let the pedal move towards and away from the foot in steps. When resting the foot on the pedal, this can be used to measure the step response of the force and eventually allows to identify the foot model. Below, you can see an example of this step response. <br>
 ![image](https://github.com/ChrGri/DIY-Sim-Racing-FFB-Pedal/assets/21274895/49daffe2-1518-4737-8c9a-a470c2ed6acc)
