@@ -1,7 +1,10 @@
-Describe the response model of the foot here.
-
 # 0th order LTI
-The simplest model is, when the output of the model doesn't depend on time. 
+The simplest model is, when the output of the model doesn't depend on time. A linear time-invariant [LTI](https://en.wikipedia.org/wiki/Linear_time-invariant_system) can be described like such:<br>
+$\lambda_2 \frac{\partial^2 f_\text{foot}(t)}{\partial t^2} + \lambda_1 \frac{\partial f_\text{foot}(t)}{\partial t} + \lambda_0 f_\text{foot}(t) = b(t)$
+
+The $\lambda$ are time-invariant model parameters. $f_\text{foot}$ is the force response of the foot to the system input $u(t)$.  $\frac{\partial^n f_\text{foot}(t)}{\partial t^n}$ are the $n$-th order time derivatives. 
+
+In this particular case, a 2nd order system was shown, since it includes a 2nd order derivative.
 
 We model the foot to behave like a perfect spring. The reactive force increases as the pedal moves towards the foot and decreases when the pedal moves away from the foot. The force doesn't change with derivatives of the position change, e.g. velocity and acceleration. 
 
