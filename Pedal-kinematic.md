@@ -128,4 +128,4 @@ The force $F_s$ induced into the loadcell rod can be calculated as
 $F_{l,x} = F_s \cos(\eta)$<br>
 $F_{l,y} = F_s \sin(\eta)$
 
-Whereas $\eta=  \beta - \alpha^+
+Whereas $\eta=  \beta - \alpha^+$.
