@@ -1,0 +1,1 @@
+Describe the response model of the foot here.
