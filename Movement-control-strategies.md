@@ -15,9 +15,9 @@ The model predictive control (MPC) strategy  uses a model of the foot to estimat
 Lets assume the pedal is at position $p_0$ which is known by the loadcell reading and the servo position. The position is depicted in the following force-vs-travel diagram, which is configured via the Simhub plugin:<br>
 <img width="509" alt="image" src="https://github.com/ChrGri/DIY-Sim-Racing-FFB-Pedal/assets/21274895/3fc328fe-025d-4983-9c6e-6380e1345a98">
 
-Where $f$ is force and $x$ is travel. The desired force-travel behavior is depicted as $g(x)$. Based on the current travel position we can measure the force error $f_e$ as the vertical distance to the $g(x)$. 
+Where $f$ is force and $x$ is travel. The desired force-travel behavior is depicted as $g(x)$. Based on the current travel position we can measure the force error $f_e$ as the vertical distance to $g(x)$. 
 
-The blue line depicts the foot model, from which we now, that moving the pedal closer to the foot will increase the loadcell reading, moving away will decrease the loadcell reading. Moving the pedal, changes the target force, as the position in the force-travel curve changes. 
+The blue line depicts the foot model. Moving the pedal closer to the foot will increase the loadcell reading, moving away will decrease the loadcell reading. However, moving the pedal itself changes the target force, as the position $x$ in the force-travel curve changes. 
 
 Now, a new target point $p_1$ is searched, which would minimize upcoming $f_e$. The point is numerically found via [Newton algorithm](https://en.wikipedia.org/wiki/Newton%27s_method). It uses the gradient of the force-travel curve $\frac{\partial g(x)}{\partial x}$ and the slope of the foot model $\frac{\partial f_\text{foot}}{\partial x}$ to find their intersection recursively. 
 
