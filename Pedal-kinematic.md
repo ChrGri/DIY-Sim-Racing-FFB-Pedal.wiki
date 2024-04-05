@@ -15,8 +15,8 @@ Or in a more beautiful and reduced [graphic](https://github.com/ChrGri/DIY-Sim-R
 
 The points are defines as follows:<br>
 $A$: is the lower pedal plate pivot<br>
-$B$: is the pivot where the loadcell rod is connected to the pedal plate<br>
-$C$: is the pivot where the loadcell rod is connected to the sled<br>
+$B$: is the pivot where the loadcell rod is connected to the sled<br>
+$C$: is the pivot where the loadcell rod is connected to the pedal plate<br>
 $D$: is the position where the foot presses on the pedal<br>
 
 
