@@ -35,10 +35,10 @@ $f_e(x_0) = -k_1 x_0 + b - g(x_0)$
 $b$ is the intersection of the foot model line with the y-axis. $x_0$ is the current sled position.
 
 The new sled position $x_1$ is found by:<br>  
-$x_1 = x_0 - \frac{ f_e }{ f'_e }$
+$x_1 = x_0 - \frac{ f_e(x_0) }{ f'_e(x_0) }$
 
 The linearized force error $f'_e$ is defined as follows:<br>
-$f'_e = \frac{\partial f_e }{ \partial x } = -k_1 -  \frac{\partial g(x)}{\partial x}$
+$f'_e(x_0) = \frac{\partial f_e(x_0) }{ \partial x } = -k_1 -  \frac{\partial g(x_0)}{\partial x}$
 
 For each cycle, the Newton-solver iteration is repeated multiple times.
 
