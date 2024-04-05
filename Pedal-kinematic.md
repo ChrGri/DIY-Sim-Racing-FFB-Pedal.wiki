@@ -156,6 +156,16 @@ $\frac{d \phi}{d t} = \frac{d (\alpha + \alpha^+)}{d t} = \frac{d \alpha}{d t} +
 Whereas:<br>
 $\frac{d \alpha}{d t} = \frac{d (\cos^{-1}( \frac{b^2 + c^2 - a^2}{2bc} ))}{d t}$
 
+We substitute $z = \frac{b^2 + c^2 - a^2}{2bc}$ and use chain rule to compute the derivative <br>
+$\frac{d \alpha}{d t} = \frac{d \alpha}{d z}\frac{d z}{d x}\frac{d x}{d t}$
+
+With <br>
+$\frac{d \alpha}{d z} = -\frac{1}{\sqrt{1-z^2 }}$
+
+$\frac{d z}{d x} = -\frac{1}{\sqrt{1-z^2 }}$
+
+
+
 And:<br>
 $\frac{d \alpha^+}{d t} = \frac{d (\tan^{-1}( \frac{c_{vert}}{c_{hor}}))}{d t}$
 
