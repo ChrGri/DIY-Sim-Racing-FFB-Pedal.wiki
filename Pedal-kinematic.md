@@ -149,4 +149,9 @@ selecting $\epsilon = 90^\circ$ creates a singularity of the kinematic and thus 
 
 
 
+# Pedal angular velocity based on servo RPM
+The iSV57 servo has a rated RPM of $5000\frac{\text{rev}}{\text{min}}$, [see](see https://www.leadshine.com/product-detail/iSV-B23130T-S21.html). The angular velocity of the pedal is: <br>
+$\frac{d \phi}{d t}$
+
+
 
