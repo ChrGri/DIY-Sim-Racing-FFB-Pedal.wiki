@@ -128,7 +128,7 @@ $m$ is the spindle pitch. $\eta$ is the spindle efficiency.
 
 The force $F_s$ induced into the loadcell rod can be calculated as
 
-$F_{l,x} = F_s \cos(\jota)$<br>
-$F_{l,y} = F_s \sin(\jota)$
+$F_{l,x} = F_s \cos(\epsilon)$<br>
+$F_{l,y} = F_s \sin(\epsilon)$
 
-Whereas $\jota =  \beta - \alpha^+$.
+Whereas $\epsilon =  \beta - \alpha^+$.
