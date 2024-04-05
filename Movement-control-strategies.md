@@ -10,7 +10,7 @@ D: is derivative gain -> $\frac{\partial f_e}{\partial t} D$ <br>
 
 
 # MPC
-The model predictive control (MPC) strategy  uses a model of the foot to estimate the sled movement which would minimize future force-position deviations from the configured force-position graph. Currently the system is modeled as a 0th order system, which means that the model reacts instantly and has no time response time. This assumption reduces the computational complexity and the tuning effort a lot. However, it's planned to consider time depended behavior in the future.  
+The model predictive control (MPC) strategy  uses a model of the foot to estimate the sled movement which would minimize future force-position deviations from the configured force-position graph. Currently the system is modeled as a 0th order system, which means that the model reacts instantly and has no response time. This assumption reduces the computational complexity and the tuning effort a lot. Even though this assumption is pretty rough, the pedal response feels already pretty good. It's planned to consider time depended behavior in the future.  
 
 Lets assume the pedal is at position $p_0$ which is known by the loadcell reading and the servo position. The position is depicted in the following force-vs-travel diagram, which is configured via the Simhub plugin:<br>
 <img width="509" alt="image" src="https://github.com/ChrGri/DIY-Sim-Racing-FFB-Pedal/assets/21274895/3fc328fe-025d-4983-9c6e-6380e1345a98">
