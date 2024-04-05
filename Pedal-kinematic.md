@@ -13,8 +13,15 @@ Or in a more beautiful and reduced [graphic](https://github.com/ChrGri/DIY-Sim-R
 <img width="300" alt="image" src="https://github.com/ChrGri/DIY-Sim-Racing-FFB-Pedal/assets/21274895/48b1cdbe-ccc8-43b8-989e-60555b21806f">
 
 
+The points are defines as follows:<br>
+$A$: is the lower pedal plate pivot<br>
+$B$: is the pivot where the loadcell rod is connected to the pedal plate<br>
+$C$: is the pivot where the loadcell rod is connected to the sled<br>
+$D$: is the position where the foot presses on the pedal<br>
 
-The pedal force $F_p$ is defined to be perpendicular to the pedal plate. The loadcell force $F_l$ is the force measured by the loadcell and in line with line $a$.
+
+The pedal force $F_p$ is defined to be perpendicular to the pedal plate. <br>
+The loadcell force $F_l$ is the force measured by the loadcell and in line with line $a$.
 
 The forces applied on the pedal plate are thus $F_p$, $F_A$ and $F_l$. The sum of moments around the lower pivot A must be zero:
 
@@ -22,37 +29,26 @@ $\sum M^A = 0 = F_{l,x} b_y + F_{l,y} b_x - F_{p,x} (b_y + d_y)$
 
 The individual parts are as follows:
 
-$F_{p,x} = 0$
+$F_{p,x} = 0$ <br>
+$F_{p,y} = F_p$ <br>
+$F_{l,x} = F_l \cos( \gamma )$ <br>
+$F_{l,y} = F_l \sin( \gamma )$ <br>
 
-$F_{p,y} = F_p$
+$b_x = 0$ <br>
+$b_y = b$ <br>
+$d_x = 0$ <br>
+$d_y = d$ <br>
 
-$F_{l,x} = F_l \cos( \gamma )$
-
-$F_{l,y} = F_l \sin( \gamma )$
-
-$b_x = 0$
-
-$b_y = b$
-
-$d_x = 0$
-
-$d_y = d$
-
-The angle [gamma](https://en.wikipedia.org/wiki/Law_of_cosines) between the loadcell and the pedal arm is defined as:
-
+The angle [gamma](https://en.wikipedia.org/wiki/Law_of_cosines) between the loadcell and the pedal arm is defined as:  <br>
 $\gamma = \cos^{-1}( \frac{a^2 + b^2 - c^2}{2ab} ) $
 
-The angle between the pedal y-axis and the loadcell axis is thus:
-
+The angle between the pedal y-axis and the loadcell axis is thus: <br>
 $\gamma^+ =  90^\circ - \gamma $
 
 
-Combining these terms yields:
-
-$F_l \cos( \gamma ) b_y - F_p (b_y + d_y) = 0$
-
-$=>F_p = F_l \cos( \gamma^+ ) \frac{b_y}{(b_y + d_y)}$
-
+Combining these terms yields: <br>
+$F_l \cos( \gamma ) b_y - F_p (b_y + d_y) = 0$ <br>
+$=>F_p = F_l \cos( \gamma^+ ) \frac{b_y}{(b_y + d_y)}$ <br>
 $=>F_p = F_l \cos( 90^\circ - \gamma ) \frac{b_y}{(b_y + d_y)} = F_l \sin( \gamma ) \frac{b_y}{(b_y + d_y)} = F_l \sin( \cos^{-1}( \frac{a^2 + b^2 - c^2}{2ab} ) ) \frac{b_y}{(b_y + d_y)}$
 
 with the [formula](https://en.wikipedia.org/wiki/Inverse_trigonometric_functions)
@@ -60,26 +56,22 @@ $\sin( \cos^{-1}(z) ) =
 \sqrt{1-z^2}
 $
 
-From that, the pedal force as a function from the pedal geometry and loadcell force can be derived as:
-
+From that, the pedal force as a function from the pedal geometry and loadcell force can be derived as: <br>
 $F_p = F_l \frac{b_y}{(b_y + d_y)} \sqrt{1- (\frac{a^2 + b^2 - c^2}{2ab})^2}$
 
 
 # Computation of the pedal face plate angle from sled position
-To calcluate the pedal face plate angle $\phi$, we need to compute the angles $\alpha$ and $\alpha^+$.
-
+To calcluate the pedal face plate angle $\phi$, we need to compute the angles $\alpha$ and $\alpha^+$. <br>
 $\phi = \alpha + \alpha^+$
 
-Where [alpha](https://en.wikipedia.org/wiki/Law_of_cosines) is defined as 
-
+Where [alpha](https://en.wikipedia.org/wiki/Law_of_cosines) is defined as  <br>
 $\alpha = \cos^{-1}( \frac{b^2 + c^2 - a^2}{2bc} ) $.
 
 And $\alpha^+ = \tan^{-1}( \frac{c_{vert}}{c_{hor}})$.
 
 
 # Computation of horizontal pedal force
-The horizontal pedal force can be obtained from the pedal angle and the pedal force as:
-
+The horizontal pedal force can be obtained from the pedal angle and the pedal force as: <br>
 $F_{p,x} = F_{p}\sin(\phi)$
 
 From the formula it can be seen, that the horizontal pedal force is maximum, when the pedal angle is $90^\circ.$
@@ -107,15 +99,13 @@ With $\alpha = \cos^{-1}( \frac{b^2 + c^2 - a^2}{2bc} ) = \cos^{-1}(z) $, it [fo
 
 $\frac{\partial \phi}{\partial z} = \frac{\partial \cos^{-1}(z)}{\partial z} = -\frac{1}{\sqrt{1-z^2 }}$.
 
-Furthermore:
-
+Furthermore: <br>
 $\frac{\partial z}{\partial c} 
 = \frac{\partial \frac{b^2-c^2-a^2}{2bc} }{\partial c} 
 = \frac{\partial (b^2-c^2-a^2)(2bc)^{-1} }{\partial c} 
 = 2c(2bc)^{-1} + (b^2+c^2-a^2)(-2bc)^{-2}2b$.
 
-And:
-
+And: <br>
 $\frac{\partial c}{\partial x}
 = \frac{\partial \sqrt{c_{vert}^2 + (c_{vert} + x)^2} }{\partial x}
 = \frac{1}{2}(c_{vert}^2 + (c_{hor} + x)^2)^{-\frac{1}{2}} 2 (c_{hor} + x)$
