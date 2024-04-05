@@ -22,7 +22,7 @@ The blue line depicts the foot model, from which we now, that moving the pedal c
 Now, a new target point $p_1$ is searched, which would minimize upcoming $f_e$. The point is numerically found via [Newton algorithm](https://en.wikipedia.org/wiki/Newton%27s_method). It uses the gradient of the force-travel curve $\frac{\partial g(x)}{\partial x}$ and the slope of the foot model $\frac{\partial f_\text{foot}}{\partial x}$ to find their intersection recursively. 
 
 ## Foot model
-The reactive force of the foot is modeled as a line in the force-travel diagram. The reactive force increases as the pedal moves towards the foot and decreases when the pedal moves away from the foot. The slope $\frac{\partial f_\text{foot}}{\partial x}$ defines the stiffness of the foot and has the unit kg per mm. 
+The reactive force of the foot is modeled as a line in the force-travel diagram. The reactive force increases as the pedal moves towards the foot and decreases when the pedal moves away from the foot. The slope $\frac{\partial f_\text{foot}}{\partial x}$ defines the stiffness of the foot and has the unit kg per mm. Positive $x$ means moving away from the foot.
 
 The foot is modeled like such:<br>
 $\Delta f = \frac{\partial f_\text{foot}}{\partial x} \Delta x = -k_1 \Delta x$
@@ -30,7 +30,7 @@ $\Delta f = \frac{\partial f_\text{foot}}{\partial x} \Delta x = -k_1 \Delta x$
 ## Here is an example of a Newton solver iteration:
 
 The force error is defined as:<br>
-$f_e = -k_1 * x_0 + b - g(x)$
+$f_e = -k_1 x_0 + b - g(x)$
 
 The new position $x_1$ is found by:<br>  
 $x_1 = x_0 - \frac{ f_e }{ f'_e }$
