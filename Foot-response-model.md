@@ -16,6 +16,13 @@ In contrast to the 0th order system, the response also depends on change of velo
 
 $\Delta f = -k_1 \Delta x + \mu \Delta v $
 
+# 2nd order LTI
+In contrast to the 0th order system, the response also depends on change of velocity $v$ and acceleration $a$.
+
+$\Delta f = -k_1 \Delta x + \mu \Delta v + \lambda \Delta a $
+
+
+
 
 # Response identification
 A routine was written, which let the pedal move towards and away from the foot in steps. When resting the foot on the pedal, this can be used to measure the step response of the force and eventually allows to identify the foot model. Below, you can see an example of this step response. <br>
