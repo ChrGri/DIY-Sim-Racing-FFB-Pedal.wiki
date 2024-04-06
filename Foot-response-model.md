@@ -4,7 +4,7 @@ $\lambda_2 \frac{\partial^2 f_\text{foot}(t)}{\partial t^2} + \lambda_1 \frac{\p
 
 Alternative literature can be found [here](https://www.daslhub.org/unlv/courses/00coursesUsb/labviewCourseDevelopment/labview-06-DampedCompoundPendulum/2nd%20order04.pdf).
 
-The $\lambda$ are time-invariant model parameters. $f_\text{foot}$ is the force response of the foot to the system input $u(t)$. In our case, the system input $u(t)$ is the sled movement. $\frac{\partial^n f_\text{foot}(t)}{\partial t^n}$ are the $n$-th order time derivatives. 
+The $\lambda$ are time-invariant model parameters. $f_\text{foot}$ is the force response of the foot to the system input $u(t)$. In our case, the system input $u(t)$ is the sled movement $\Delta x(t)$. $\frac{\partial^n f_\text{foot}(t)}{\partial t^n}$ are the $n$-th order time derivatives. 
 
 In this particular case, a 2nd order system was shown, since it includes a 2nd order derivative.
 
