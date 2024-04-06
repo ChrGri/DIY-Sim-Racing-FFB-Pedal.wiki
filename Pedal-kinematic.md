@@ -135,8 +135,9 @@ $
 
 
 
-$\frac{\partial \alpha^+}{\partial c} =
-\frac{\partial ( \tan^{-1}( \frac{c_{vert}}{c_{hor}}) )}{\partial c} 
+$\frac{\partial \alpha^+}{\partial x} =
+\frac{\partial ( \tan^{-1}( \frac{c_{vert}}{c_{hor}}) )}{\partial x} =
+\frac{\partial ( \tan^{-1}( \frac{c_{vert}}{c_{hor,0} + x}) )}{\partial x}
 $
 
 Furthermore: <br>
