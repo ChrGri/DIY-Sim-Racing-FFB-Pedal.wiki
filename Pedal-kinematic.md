@@ -113,6 +113,12 @@ $\frac{\partial \alpha}{\partial z} = \frac{\partial \cos^{-1}(z)}{\partial z} =
 
 $\frac{\partial z}{\partial c} = -\frac{2c}{(2bc)^2}2b$
 
+$\frac{\partial \alpha}{\partial c} = 
+-\frac{1}{\sqrt{1-( \frac{b^2 + c^2 - a^2}{2bc} )^2 }}
+\frac{2c}{(2bc)^2}2b
+$
+
+
 Furthermore: <br>
 $\frac{\partial z}{\partial c} 
 = \frac{\partial \frac{b^2-c^2-a^2}{2bc} }{\partial c} 
