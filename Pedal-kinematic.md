@@ -140,6 +140,12 @@ $\frac{\partial \alpha^+}{\partial x} =
 \frac{\partial ( \tan^{-1}( \frac{c_{vert}}{c_{hor,0} + x}) )}{\partial x}
 $
 
+With $\frac{\partial \tan^{-1}(i) )}{\partial i} = \frac{1}{1 + i^2}$, [see](https://www.aleph1.info/?call=Puc&permalink=ema11_2_2_Z4), it follows <br>
+$\frac{\partial \alpha^+}{\partial x} =
+-\frac{1}{1 + ( \frac{c_{vert}}{c_{hor,0} + x} )^2}
+\frac{c_{vert}}{(c_{hor,0} + x)^2}
+$
+
 Furthermore: <br>
 $\frac{\partial z}{\partial c} 
 = \frac{\partial \frac{b^2-c^2-a^2}{2bc} }{\partial c} 
