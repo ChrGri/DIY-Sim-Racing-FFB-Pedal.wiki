@@ -103,7 +103,8 @@ $\frac{\partial F_f}{\partial \phi}
 
 To derive the second derivative term, we remember that $\phi = \alpha + \alpha^+$. It follows that <br>
 $\frac{\partial \phi}{\partial c} =
-\frac{\partial (\alpha + \alpha^+ )}{\partial c}
+\frac{\partial (\alpha + \alpha^+ )}{\partial c} =
+\frac{\partial \alpha}{\partial c} + frac{\partial \alpha^+}{\partial c}
  $
 
 
