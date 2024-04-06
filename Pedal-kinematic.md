@@ -124,7 +124,11 @@ $
 With $\alpha = \cos^{-1}( \frac{b^2 + c^2 - a^2}{2bc} ) = \cos^{-1}(z) $, it [follows](https://www.mathe-online.at/mathint/diff1/i_beweisinvWfun.html) that: <br>
 $\frac{\partial \alpha}{\partial z} = \frac{\partial \cos^{-1}(z)}{\partial z} = -\frac{1}{\sqrt{1-z^2 }}$.
 
-$\frac{\partial z}{\partial c} = -\frac{2c}{(2bc)^2}2b$
+
+$\frac{\partial z}{\partial c} 
+= \frac{\partial \frac{b^2+c^2-a^2}{2bc} }{\partial c} 
+= \frac{\partial (b^2+c^2-a^2)(2bc)^{-1} }{\partial c} 
+= 2c(2bc)^{-1} + (b^2+c^2-a^2)(-2bc)^{-2}2b$.
 
 $\frac{\partial \alpha}{\partial c} = 
 \frac{\partial \alpha}{\partial z} 
@@ -146,11 +150,7 @@ $\frac{\partial \alpha^+}{\partial x} =
 \frac{c_{vert}}{(c_{hor,0} + x)^2}
 $
 
-Furthermore: <br>
-$\frac{\partial z}{\partial c} 
-= \frac{\partial \frac{b^2-c^2-a^2}{2bc} }{\partial c} 
-= \frac{\partial (b^2-c^2-a^2)(2bc)^{-1} }{\partial c} 
-= 2c(2bc)^{-1} + (b^2+c^2-a^2)(-2bc)^{-2}2b$.
+
 
 And: <br>
 $\frac{\partial c}{\partial x}
