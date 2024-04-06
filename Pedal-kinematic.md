@@ -101,13 +101,12 @@ Where
 $\frac{\partial F_f}{\partial \phi}
 = k$
 
-To derive the second derivative term, we remember that $\phi = \alpha + \alpha^+$. It follows that <br>
+We remember that $\phi = \alpha + \alpha^+$. It follows that <br>
 $\frac{\partial \phi}{\partial c} =
 \frac{\partial (\alpha + \alpha^+ )}{\partial c} =
 \frac{\partial \alpha}{\partial c} + \frac{\partial \alpha^+}{\partial c}
- $
-
-Reformulating $\frac{\partial F_f}{\partial x}$ to <br>
+ $ <br>
+and reformulate $\frac{\partial F_f}{\partial x}$ to <br>
 $\frac{\partial F_f}{\partial x} = 
 \frac{\partial F_f}{\partial \phi} 
 ( \frac{\partial \alpha}{\partial c} + \frac{\partial \alpha^+}{\partial c} )
