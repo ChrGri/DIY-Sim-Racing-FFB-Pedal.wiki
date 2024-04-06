@@ -94,8 +94,7 @@ $F_f = k \Delta \phi$. Since the servo controls the linear axis instead of the p
 
 $\frac{\partial F_f}{\partial x} = 
 \frac{\partial F_f}{\partial \phi} 
-\frac{\partial \phi}{\partial z} 
-\frac{\partial z}{\partial c}
+\frac{\partial \phi}{\partial c} 
 \frac{\partial c}{\partial x}$
 
 Where
