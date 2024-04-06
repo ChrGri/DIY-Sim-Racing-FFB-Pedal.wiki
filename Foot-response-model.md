@@ -19,7 +19,10 @@ $\lambda_0 f_\text{foot}(t) = b(t) = x(t)$<br>
 Via 
 [total-differential](https://de.wikipedia.org/wiki/Totales_Differential), the foot is modeled like such:<br>
 $\Delta f = f_\text{foot}(t_2) - f_\text{foot}(t_1) =
-\frac{\partial f_\text{foot}}{\partial x} \Delta x = -k_1 \Delta x$
+\frac{x(t_2)}{\lambda_0} - \frac{x(t_1)}{\lambda_0}
+=
+\frac{\partial f_\text{foot}}{\partial x} \Delta x 
+= -k_1 \Delta x$
 
 The slope $\frac{\partial f_\text{foot}}{\partial x}$ defines the stiffness of the foot and has the unit kg per mm. Positive $x$ means moving away from the foot.
 
