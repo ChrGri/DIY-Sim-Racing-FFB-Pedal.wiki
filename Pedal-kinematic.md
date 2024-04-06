@@ -101,6 +101,11 @@ Where
 $\frac{\partial F_f}{\partial \phi}
 = k$
 
+To derive the second derivative term, we remember that $\phi = \alpha + \alpha^+$. It follows that <br>
+$\frac{\partial \phi}{\partial c} =
+\frac{\partial (\alpha + \alpha^+ )}{\partial c}
+ $
+
 
 With $\alpha = \cos^{-1}( \frac{b^2 + c^2 - a^2}{2bc} ) = \cos^{-1}(z) $, it [follows](https://www.mathe-online.at/mathint/diff1/i_beweisinvWfun.html) that:
 
