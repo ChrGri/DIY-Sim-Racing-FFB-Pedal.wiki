@@ -137,6 +137,11 @@ $\frac{\partial \alpha}{\partial c} =
 ( \frac{2c}{2bc} + \frac{b^2+c^2-a^2}{4(bc)^2}2b )
 $
 
+And: <br>
+$\frac{\partial c}{\partial x}
+= \frac{\partial \sqrt{c_{vert}^2 + (c_{hor,0} + x)^2} }{\partial x}
+= \frac{1}{2}(c_{vert}^2 + (c_{hor} + x)^2)^{-\frac{1}{2}} 2 (c_{hor} + x)$
+
 
 
 $\frac{\partial \alpha^+}{\partial x} =
@@ -152,10 +157,7 @@ $
 
 
 
-And: <br>
-$\frac{\partial c}{\partial x}
-= \frac{\partial \sqrt{c_{vert}^2 + (c_{hor,0} + x)^2} }{\partial x}
-= \frac{1}{2}(c_{vert}^2 + (c_{hor} + x)^2)^{-\frac{1}{2}} 2 (c_{hor} + x)$
+
 
 Combining all the derivartives gives the foot reactive force dependecy from sled position. 
 
