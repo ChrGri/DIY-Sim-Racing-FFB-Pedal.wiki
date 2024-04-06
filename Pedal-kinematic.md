@@ -107,6 +107,21 @@ $\frac{\partial \phi}{\partial c} =
 \frac{\partial \alpha}{\partial c} + \frac{\partial \alpha^+}{\partial c}
  $
 
+Reformulating $\frac{\partial F_f}{\partial x}$ to <br>
+$\frac{\partial F_f}{\partial x} = 
+\frac{\partial F_f}{\partial \phi} 
+( \frac{\partial \alpha}{\partial c} + \frac{\partial \alpha^+}{\partial c} )
+\frac{\partial c}{\partial x}
+=
+\frac{\partial F_f}{\partial \phi} 
+\frac{\partial \alpha}{\partial c}
+\frac{\partial c}{\partial x}
++
+\frac{\partial F_f}{\partial \phi} 
+\frac{\partial \alpha^+}{\partial x}
+$
+
+
 
 With $\alpha = \cos^{-1}( \frac{b^2 + c^2 - a^2}{2bc} ) = \cos^{-1}(z) $, it [follows](https://www.mathe-online.at/mathint/diff1/i_beweisinvWfun.html) that: <br>
 $\frac{\partial \alpha}{\partial z} = \frac{\partial \cos^{-1}(z)}{\partial z} = -\frac{1}{\sqrt{1-z^2 }}$.
