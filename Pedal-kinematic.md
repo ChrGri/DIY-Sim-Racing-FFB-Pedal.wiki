@@ -111,8 +111,7 @@ Reformulating $\frac{\partial F_f}{\partial x}$ to <br>
 $\frac{\partial F_f}{\partial x} = 
 \frac{\partial F_f}{\partial \phi} 
 ( \frac{\partial \alpha}{\partial c} + \frac{\partial \alpha^+}{\partial c} )
-\frac{\partial c}{\partial x}
-=
+\frac{\partial c}{\partial x} =
 \frac{\partial F_f}{\partial \phi} 
 \frac{\partial \alpha}{\partial c}
 \frac{\partial c}{\partial x}
