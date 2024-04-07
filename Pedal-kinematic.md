@@ -6,7 +6,7 @@ We model the pedal as a multi body system as depicted in the following image:
 
 <img width="300" alt="image" src="https://github.com/ChrGri/DIY-Sim-Racing-FFB-Pedal/assets/21274895/a380e683-da61-47ad-a3f3-8e225d94fb2d">
 
-Or in a more beautiful and reduced [graphic](https://github.com/ChrGri/DIY-Sim-Racing-FFB-Pedal/tree/develop/Images/wikipage/Kinematic/PedalKinematicOverview.tex):
+Or in a more reduced [graphic](https://github.com/ChrGri/DIY-Sim-Racing-FFB-Pedal/tree/develop/Images/wikipage/Kinematic/PedalKinematicOverview.tex):
 
 
 
