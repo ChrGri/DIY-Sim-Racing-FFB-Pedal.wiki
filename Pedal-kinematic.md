@@ -93,7 +93,7 @@ $\frac{\partial \phi}{\partial c} =
 \frac{\partial (\alpha + \alpha^+ )}{\partial c} =
 \frac{\partial \alpha}{\partial c} + \frac{\partial \alpha^+}{\partial c}
  $ <br>
-and reformulate $\frac{\partial \phi{\partial x}$ to <br>
+and reformulate $\frac{\partial \phi}{\partial x}$ to <br>
 $\frac{\partial \phi}{\partial x} = 
 ( \frac{\partial \alpha}{\partial c} + \frac{\partial \alpha^+}{\partial c} )
 \frac{\partial c}{\partial x} =
