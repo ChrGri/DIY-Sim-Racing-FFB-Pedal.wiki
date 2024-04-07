@@ -230,10 +230,10 @@ $\frac{\partial F_f}{\partial \phi}
 
 
 ## Translational model
-Instead of modeling the foot reactive force to be proportional with angular/rotational displacement, it's also possible to model it thus it's proportional to translation<br>
+Instead of modeling the foot reactive force to be proportional with angular/rotational displacement, it's also possible to model it thus it's proportional to horizontal movement of the pedal<br>
 $F_f = -k \Delta x_{hor}$
 
-The horizontal displacement/position of the foot/pedal arm can be modelled as such<br>
+The horizontal position of the foot/pedal arm can be modelled as such<br>
 Where $x_{hor} = (b_y + d_y)\cos(\phi)$
 
 The foot reactive force dependency from the sled position $x$ is thus computed as<br>
