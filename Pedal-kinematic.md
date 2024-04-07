@@ -133,15 +133,14 @@ With the product rule, it follows: <br>
 $\frac{\partial z}{\partial c} 
 = \frac{\partial \frac{b^2+c^2-a^2}{2bc} }{\partial c} 
 = \frac{\partial (b^2+c^2-a^2)(2bc)^{-1} }{\partial c} 
-= 2c(2bc)^{-1} - (b^2+c^2-a^2)(2bc)^{-2}2b =
-\frac{1}{b} - \frac{\cos(\alpha)}{2bc^2}
+= 2c(2bc)^{-1} - (b^2+c^2-a^2)(2bc)^{-2}2 = \frac{1}{b} - \frac{ b^2+c^2-a^2 }{2bc2c} = \frac{1}{b} - \frac{\cos(\alpha)}{2c}
 $
 
 $\frac{\partial \alpha}{\partial c} = 
 \frac{\partial \alpha}{\partial z} 
 \frac{\partial z}{\partial c} =
 -\frac{1}{|\sin(\alpha)| }
-( \frac{1}{b} - \frac{\cos(\alpha)}{2bc^2} )
+( \frac{1}{b} - \frac{\cos(\alpha)}{2c} )
 $
 
 And: <br>
@@ -158,7 +157,7 @@ $
 The gradient $\frac{\partial \alpha}{\partial c}$ thus becomes <br>
 $\frac{\partial \alpha}{\partial c} =
 -\frac{1}{|\sin(\alpha)| }
-( \frac{1}{b} - \frac{\cos(\alpha)}{2bc^2} )
+( \frac{1}{b} - \frac{\cos(\alpha)}{2c} )
 \frac{ c_{hor,0} + x }{c
 }
 $
