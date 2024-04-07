@@ -151,10 +151,11 @@ $\frac{\partial c}{\partial x}
 \sqrt{ c_{vert}^2 + (c_{hor,0} + x)^2 }
 } =
 \frac{ c_{hor,0} + x }{c
-}
+} =
+\cos(\alpha^+)
 $
 
-The gradient $\frac{\partial \alpha}{\partial c}$ thus becomes <br>
+The gradient $\frac{\partial \alpha}{\partial x}$ thus becomes <br>
 $\frac{\partial \alpha}{\partial c} =
 -\frac{1}{|\sin(\alpha)| }
 ( \frac{1}{b} - \frac{\cos(\alpha)}{2c} )
@@ -172,7 +173,11 @@ $
 With $\frac{\partial \tan^{-1}(i) )}{\partial i} = \frac{1}{1 + i^2}$, [see](https://www.aleph1.info/?call=Puc&permalink=ema11_2_2_Z4), it follows <br>
 $\frac{\partial \alpha^+}{\partial x} =
 -\frac{1}{1 + ( \frac{c_{vert}}{c_{hor,0} + x} )^2}
-\frac{c_{vert}}{(c_{hor,0} + x)^2}
+\frac{c_{vert}}{(c_{hor,0} + x)^2} =
+-\frac{1}{1 + \sin(\alpha^2)^2}
+\frac{\sin(\alpha^+)}{(c_{hor,0} + x)} =
+-\frac{1}{|\cos(\alpha)^2|}
+\frac{\sin(\alpha^+)}{(c_{hor,0} + x)} 
 $
 
 
