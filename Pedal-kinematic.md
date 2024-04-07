@@ -62,6 +62,15 @@ the pedal force as a function from the pedal geometry and loadcell force can be 
 $F_p = F_l \frac{b_y}{(b_y + d_y)} \sqrt{1- (\frac{a^2 + b^2 - c^2}{2ab})^2}$
 
 
+
+
+
+
+
+
+
+
+
 # Computation of the pedal face plate angle from sled position
 To calcluate the pedal face plate angle $\phi$, we need to compute the angles $\alpha$ and $\alpha^+$. <br>
 $\phi = \alpha + \alpha^+$
@@ -80,6 +89,16 @@ The distance $c$ is calculated as follows:<br>
 $c =\sqrt{c_{vert}^2 + (c_{hor,0} + x)^2}$.
 
 
+
+
+
+
+
+
+
+
+
+
 # Change of pedal angle depending on sled movement
 
 Since the servo controls the linear axis instead of the pedal angle, we define the sled position $x$ and compute the dependecy of the pedal angle with respect to the sled position via its derivative and the chain-rule
@@ -89,20 +108,16 @@ $\frac{\partial \phi}{\partial x} =
 \frac{\partial c}{\partial x}$
 
 We remember that $\phi = \alpha + \alpha^+$. It follows that <br>
-$\frac{\partial \phi}{\partial c} =
-\frac{\partial (\alpha + \alpha^+ )}{\partial c} =
-\frac{\partial \alpha}{\partial c} + \frac{\partial \alpha^+}{\partial c}
- $ <br>
-and reformulate $\frac{\partial \phi}{\partial x}$ to <br>
-$\frac{\partial \phi}{\partial x} = 
-( \frac{\partial \alpha}{\partial c} + \frac{\partial \alpha^+}{\partial c} )
-\frac{\partial c}{\partial x} =
+$\frac{\partial \phi}{\partial x} =
+\frac{\partial (\alpha + \alpha^+ )}{\partial x} =
+\frac{\partial \alpha}{\partial x}
++
+\frac{\partial \alpha^+}{\partial x} =
 \frac{\partial \alpha}{\partial c}
 \frac{\partial c}{\partial x}
 + 
 \frac{\partial \alpha^+}{\partial x}
 $
-
 
 
 With $\alpha = \cos^{-1}( \frac{b^2 + c^2 - a^2}{2bc} ) = \cos^{-1}(z) $, it [follows](https://www.mathe-online.at/mathint/diff1/i_beweisinvWfun.html) that: <br>
