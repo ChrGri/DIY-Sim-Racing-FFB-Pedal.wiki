@@ -143,11 +143,11 @@ $
 And: <br>
 $\frac{\partial c}{\partial x}
 = \frac{\partial \sqrt{c_{vert}^2 + (c_{hor,0} + x)^2} }{\partial x}
-= \frac{1}{2}(c_{vert}^2 + (c_{hor} + x)^2)^{-\frac{1}{2}} 2 (c_{hor} + x) =
-\frac{ c_{hor} + x }{
-\sqrt{ c_{vert}^2 + (c_{hor} + x)^2 }
+= \frac{1}{2}(c_{vert}^2 + (c_{hor,0} + x)^2)^{-\frac{1}{2}} 2 (c_{hor,0} + x) =
+\frac{ c_{hor,0} + x }{
+\sqrt{ c_{vert}^2 + (c_{hor,0} + x)^2 }
 } =
-\frac{ c_{hor} + x }{c
+\frac{ c_{hor,0} + x }{c
 }
 $
 
