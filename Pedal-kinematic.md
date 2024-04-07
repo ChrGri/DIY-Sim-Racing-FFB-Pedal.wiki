@@ -177,7 +177,9 @@ $\frac{\partial \alpha^+}{\partial x} =
 -\frac{1}{1 + \sin(\alpha^+)^2}
 \frac{\sin(\alpha^+)}{(c_{hor,0} + x)} =
 -\frac{1}{|\cos(\alpha^+)^2|}
-\frac{\sin(\alpha^+)}{(c_{hor,0} + x)} 
+\frac{\sin(\alpha^+)}{(c_{hor,0} + x)} =
+-\frac{\tan(\alpha^+)}{\cos(\alpha^+)}
+\frac{1}{c_{hor,0} + x}
 $
 
 
