@@ -211,42 +211,22 @@ selecting $\epsilon = 90^\circ$ creates a singularity of the kinematic and thus 
 
 
 # Pedal angular velocity based on servo RPM
-
+The rate of change of the pedal angle can be derived from <br>
 $\frac{d \phi}{d t} = 
 \frac{d \phi}{d x} 
 \frac{d x}{d t}
 $
 
+The first term was already defined above. The second term is the axial velocity we can expect from the spindle-sercvo combo.
+
+
 The iSV57 servo has a rated RPM of $5000\frac{\text{rev}}{\text{min}}$, [see](see https://www.leadshine.com/product-detail/iSV-B23130T-S21.html). The angular velocity of the pedal is: <br>
 $\frac{d \phi}{d t} = \frac{d (\alpha + \alpha^+)}{d t} = \frac{d \alpha}{d t} + \frac{d \alpha^+}{d t}$
 
-Whereas:<br>
-$\frac{d \alpha}{d t} = \frac{d (\cos^{-1}( \frac{b^2 + c^2 - a^2}{2bc} ))}{d t}$
-
-We substitute $z = \frac{b^2 + c^2 - a^2}{2bc}$ and use chain rule to compute the derivative <br>
-$\frac{d \alpha}{d t} = \frac{d \alpha}{d z}\frac{d z}{d c} \frac{d c}{d x} \frac{d x}{d t}$
-
-With <br>
-$\frac{d \alpha}{d z} = -\frac{1}{\sqrt{1-z^2 }}$
-
-
-Furthermore: <br>
-$\frac{\partial z}{\partial c} 
-= \frac{\partial \frac{b^2-c^2-a^2}{2bc} }{\partial c} 
-= \frac{\partial (b^2-c^2-a^2)(2bc)^{-1} }{\partial c} 
-= 2c(2bc)^{-1} + (b^2+c^2-a^2)(-2bc)^{-2}2b$.
-
-And: <br>
-$\frac{\partial c}{\partial x}
-= \frac{\partial \sqrt{c_{vert}^2 + (c_{vert} + x)^2} }{\partial x}
-= \frac{1}{2}(c_{vert}^2 + (c_{hor} + x)^2)^{-\frac{1}{2}} 2 (c_{hor} + x)$
 
 With the maximum RPM and spindle pitch $m$, we get:
 $\frac{d x}{d t} = RPM * m$
 
-
-And:<br>
-$\frac{d \alpha^+}{d t} = \frac{d (\tan^{-1}( \frac{c_{vert}}{c_{hor}}))}{d t}$
 
 
 
