@@ -146,7 +146,7 @@ $
 We see that the gradients 
 $\frac{\partial \alpha}{\partial x}$ and 
 $\frac{\partial \alpha^+}{\partial x}$
-are negative with positive $x$. It means, that the pedal angle $\phi$ decreases, when the sled moves away from the foot.
+are typically negative with positive $x$. It means, that the pedal angle $\phi$ decreases, when the sled moves away from the foot.
 
 
 
