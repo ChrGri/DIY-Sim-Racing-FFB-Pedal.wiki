@@ -170,7 +170,7 @@ $F_f = k \Delta \phi$. Since the servo controls the linear axis instead of the p
 
 $\frac{\partial F_f}{\partial x} = 
 \frac{\partial F_f}{\partial \phi} 
-\frac{\partial \phi}{\partial x} 
+\frac{\partial \phi}{\partial x} $
 
 Where
 $\frac{\partial F_f}{\partial \phi}
