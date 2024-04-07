@@ -79,11 +79,86 @@ Where $c_{hor,0}$ is the horizontal distance, when the sled is at its min positi
 The distance $c$ is calculated as follows:<br>
 $c =\sqrt{c_{vert}^2 + (c_{hor,0} + x)^2}$.
 
+
+# Change of pedal angle depending on sled movement
+
+Since the servo controls the linear axis instead of the pedal angle, we define the sled position $x$ and compute the dependecy of the pedal angle with respect to the sled position via its derivative and the chain-rule
+
+$\frac{\partial \phi}{\partial x} = 
+\frac{\partial \phi}{\partial c} 
+\frac{\partial c}{\partial x}$
+
+We remember that $\phi = \alpha + \alpha^+$. It follows that <br>
+$\frac{\partial \phi}{\partial c} =
+\frac{\partial (\alpha + \alpha^+ )}{\partial c} =
+\frac{\partial \alpha}{\partial c} + \frac{\partial \alpha^+}{\partial c}
+ $ <br>
+and reformulate $\frac{\partial F_f}{\partial x}$ to <br>
+$\frac{\partial \phi}{\partial x} = 
+( \frac{\partial \alpha}{\partial c} + \frac{\partial \alpha^+}{\partial c} )
+\frac{\partial c}{\partial x} =
+\frac{\partial \alpha}{\partial c}
+\frac{\partial c}{\partial x}
++ 
+\frac{\partial \alpha^+}{\partial x}
+$
+
+
+
+With $\alpha = \cos^{-1}( \frac{b^2 + c^2 - a^2}{2bc} ) = \cos^{-1}(z) $, it [follows](https://www.mathe-online.at/mathint/diff1/i_beweisinvWfun.html) that: <br>
+$\frac{\partial \alpha}{\partial z} = \frac{\partial \cos^{-1}(z)}{\partial z} = -\frac{1}{\sqrt{1-z^2 }}$.
+
+
+
+With the product rule, it follows: <br>
+$\frac{\partial z}{\partial c} 
+= \frac{\partial \frac{b^2+c^2-a^2}{2bc} }{\partial c} 
+= \frac{\partial (b^2+c^2-a^2)(2bc)^{-1} }{\partial c} 
+= 2c(2bc)^{-1} - (b^2+c^2-a^2)(2bc)^{-2}2b$.
+
+$\frac{\partial \alpha}{\partial c} = 
+\frac{\partial \alpha}{\partial z} 
+\frac{\partial z}{\partial c} =
+-\frac{1}{\sqrt{1-( \frac{b^2 + c^2 - a^2}{2bc} )^2 }}
+( \frac{2c}{2bc} - \frac{b^2+c^2-a^2}{4(bc)^2}2b )
+$
+
+And: <br>
+$\frac{\partial c}{\partial x}
+= \frac{\partial \sqrt{c_{vert}^2 + (c_{hor,0} + x)^2} }{\partial x}
+= \frac{1}{2}(c_{vert}^2 + (c_{hor} + x)^2)^{-\frac{1}{2}} 2 (c_{hor} + x)$
+
+
+
+$\frac{\partial \alpha^+}{\partial x} =
+\frac{\partial ( \tan^{-1}( \frac{c_{vert}}{c_{hor}}) )}{\partial x} =
+\frac{\partial ( \tan^{-1}( \frac{c_{vert}}{c_{hor,0} + x}) )}{\partial x}
+$
+
+With $\frac{\partial \tan^{-1}(i) )}{\partial i} = \frac{1}{1 + i^2}$, [see](https://www.aleph1.info/?call=Puc&permalink=ema11_2_2_Z4), it follows <br>
+$\frac{\partial \alpha^+}{\partial x} =
+-\frac{1}{1 + ( \frac{c_{vert}}{c_{hor,0} + x} )^2}
+\frac{c_{vert}}{(c_{hor,0} + x)^2}
+$
+
+
+
+
+
+
+
+
+
 # Computation of horizontal pedal force
 The horizontal pedal force can be obtained from the pedal angle and the pedal force as: <br>
 $F_{p,x} = F_{p}\sin(\phi)$
 
 From the formula it can be seen, that the horizontal pedal force is maximum, when the pedal angle is $90^\circ.$
+
+
+
+
+
 
 
 
