@@ -173,13 +173,19 @@ With $\frac{\partial \tan^{-1}(i) )}{\partial i} = \frac{1}{1 + i^2}$, [see](htt
 $\frac{\partial \alpha^+}{\partial x} =
 -\frac{1}{1 + ( \frac{c_{vert}}{c_{hor,0} + x} )^2}
 \frac{c_{vert}}{(c_{hor,0} + x)^2} =
--\frac{1}{1 + \sin(\alpha^+)^2}
-\frac{\sin(\alpha^+)}{(c_{hor,0} + x)} =
--\frac{1}{|\cos(\alpha^+)^2|}
-\frac{\sin(\alpha^+)}{(c_{hor,0} + x)} =
--\frac{\tan(\alpha^+)}{\cos(\alpha^+)}
-\frac{1}{c_{hor,0} + x}
+-\frac{1}{1 + \tan(\alpha^+)^2}
+\frac{\tan(\alpha^+)}{(c_{hor,0} + x)}$
+
+With [this](https://socratic.org/questions/how-do-you-simplify-1-tan-2-x-1), it can be simplified to <br>
+$\frac{\partial \alpha^+}{\partial x} =
+-\cos(\alpha^+)^2
+\frac{\tan(\alpha^+)}{(c_{hor,0} + x)} =
+-\cos(\alpha^+)^2
+\frac{\sin(\alpha^+)}{\cos(\alpha^+)(c_{hor,0} + x)} =
+-\cos(\alpha^+)
+\frac{\sin(\alpha^+)}{(c_{hor,0} + x)}
 $
+
 
 
 
