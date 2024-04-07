@@ -183,8 +183,15 @@ $\frac{\partial \alpha^+}{\partial x} =
 -\cos(\alpha^+)^2
 \frac{\sin(\alpha^+)}{\cos(\alpha^+)(c_{hor,0} + x)} =
 -\cos(\alpha^+)
-\frac{\sin(\alpha^+)}{(c_{hor,0} + x)}
+\frac{ \sin(\alpha^+) }{ (c_{hor,0} + x) } 
 $
+
+$
+-\cos(\alpha^+)
+\frac{ \frac{c_{vert}}{c }{(c_{hor,0} + x)} =
+-\cos(\alpha^+)
+\frac{ \tan{\alpha^+} }{c} =
+-\frac{ \sin{\alpha^+} }{c}
 
 
 
