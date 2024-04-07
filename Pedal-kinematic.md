@@ -219,13 +219,13 @@ $
 
 The first term was already defined above. The second term is the axial velocity we can expect from the spindle-sercvo combo.
 
-
-The iSV57 servo has a rated RPM of $5000\frac{\text{rev}}{\text{min}}$, [see](see https://www.leadshine.com/product-detail/iSV-B23130T-S21.html). The angular velocity of the pedal is: <br>
-$\frac{d \phi}{d t} = \frac{d (\alpha + \alpha^+)}{d t} = \frac{d \alpha}{d t} + \frac{d \alpha^+}{d t}$
-
-
 With the maximum RPM and spindle pitch $m$, we get:
 $\frac{d x}{d t} = RPM * m$
+
+
+The iSV57 servo has a rated RPM of $5000\frac{\text{rev}}{\text{min}}$, [see](see https://www.leadshine.com/product-detail/iSV-B23130T-S21.html). With a SFU1605 spindle ($m=5$ mm) we can expect 
+$\frac{d x}{d t} = \frac{5000 \text{rev}}{60\text{s} }5\frac{ \text{mm} }{\text{rev}}$
+
 
 
 
