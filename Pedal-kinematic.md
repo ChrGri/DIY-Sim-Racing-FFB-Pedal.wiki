@@ -156,11 +156,10 @@ $\frac{\partial c}{\partial x}
 $
 
 The gradient $\frac{\partial \alpha}{\partial x}$ thus becomes <br>
-$\frac{\partial \alpha}{\partial c} =
+$\frac{\partial \alpha}{\partial x} =
 -\frac{1}{|\sin(\alpha)| }
 ( \frac{1}{b} - \frac{\cos(\alpha)}{2c} )
-\frac{ c_{hor,0} + x }{c
-}
+\cos(\alpha^+)
 $
 
 The gradient $\frac{\partial \alpha^+}{\partial x}$ is to be calculated as follows<br>
