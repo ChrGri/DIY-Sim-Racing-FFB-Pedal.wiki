@@ -224,7 +224,8 @@ $\frac{d x}{d t} = RPM * m$
 
 
 The iSV57 servo has a rated RPM of $5000\frac{\text{rev}}{\text{min}}$, [see](see https://www.leadshine.com/product-detail/iSV-B23130T-S21.html). With a SFU1605 spindle ($m=5$ mm) we can expect 
-$\frac{d x}{d t} = \frac{5000 \text{rev}}{60\text{s} }5\frac{ \text{mm} }{\text{rev}}$
+$\frac{d x}{d t} = \frac{5000 \text{rev}}{60\text{s} }5\frac{ \text{mm} }{\text{rev}} \approx
+416 \frac{\text{mm}}{\text{s}}$
 
 
 
