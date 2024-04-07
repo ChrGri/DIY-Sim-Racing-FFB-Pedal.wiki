@@ -184,10 +184,8 @@ $\frac{\partial \alpha^+}{\partial x} =
 \frac{\sin(\alpha^+)}{\cos(\alpha^+)(c_{hor,0} + x)} =
 -\cos(\alpha^+)
 \frac{ \sin(\alpha^+) }{ (c_{hor,0} + x) } =
--\cos(\alpha^+)
-\frac{ \frac{c_{vert}}{c}}{(c_{hor,0} + x)} =
--\cos(\alpha^+)
-\frac{ \tan{\alpha^+} }{c} =
+-\frac{c_{hor,0} + x}{c}
+\frac{ \sin(\alpha^+) }{ (c_{hor,0} + x) }  =
 -\frac{ \sin{\alpha^+} }{c} $
 
 
