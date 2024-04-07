@@ -186,7 +186,8 @@ $\frac{\partial \alpha^+}{\partial x} =
 \frac{ \sin(\alpha^+) }{ (c_{hor,0} + x) } =
 -\frac{c_{hor,0} + x}{c}
 \frac{ \sin(\alpha^+) }{ (c_{hor,0} + x) }  =
--\frac{ \sin(\alpha^+) }{c} $
+-\frac{ \sin(\alpha^+) }{c} =
+-\frac{c_{vert}}{c^2}$
 
 
 
