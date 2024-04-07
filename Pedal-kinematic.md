@@ -164,6 +164,7 @@ From the formula it can be seen, that the horizontal pedal force is maximum, whe
 
 # Dependency of foot reactive force on pedal angle
 
+
 We model the foot reactive force to be perpendicular to the pedal angle, such as
 $F_f = k \Delta \phi$. Since the servo controls the linear axis instead of the pedal angle, we define the sled position $x$ and compute the dependecy of the foot reaction force with respect to the sled position via its derivative and the chain-rule
 
@@ -210,6 +211,12 @@ selecting $\epsilon = 90^\circ$ creates a singularity of the kinematic and thus 
 
 
 # Pedal angular velocity based on servo RPM
+
+$\frac{d \phi}{d t} = 
+\frac{d \phi}{d x} 
+\frac{d x}{d t}
+$
+
 The iSV57 servo has a rated RPM of $5000\frac{\text{rev}}{\text{min}}$, [see](see https://www.leadshine.com/product-detail/iSV-B23130T-S21.html). The angular velocity of the pedal is: <br>
 $\frac{d \phi}{d t} = \frac{d (\alpha + \alpha^+)}{d t} = \frac{d \alpha}{d t} + \frac{d \alpha^+}{d t}$
 
