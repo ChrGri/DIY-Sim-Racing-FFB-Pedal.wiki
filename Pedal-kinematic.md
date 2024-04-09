@@ -20,6 +20,10 @@ $C$: is the pivot where the loadcell rod is connected to the pedal plate<br>
 $D$: is the position where the foot presses on the pedal<br>
 
 
+The distance $c$ is calculated as follows:<br>
+$c =\sqrt{c_{vert}^2 + (c_{hor,0} + x)^2}$.<br>
+Where $c_{hor,0}$ is the horizontal distance from $A$ to $B$ when the sled is at is leftmost position. $x$ is the horizontal sled movement. 
+
 The pedal force $F_p$ is defined to be perpendicular to the pedal plate. <br>
 The loadcell force $F_l$ is the force measured by the loadcell and in line with line $a$.
 
@@ -85,8 +89,6 @@ $c_{hor} = c_{hor,0} + x$
 
 Where $c_{hor,0}$ is the horizontal distance, when the sled is at its min position. Positive values of $x$ means, that the sled moves away from the pedal.
 
-The distance $c$ is calculated as follows:<br>
-$c =\sqrt{c_{vert}^2 + (c_{hor,0} + x)^2}$.
 
 
 
