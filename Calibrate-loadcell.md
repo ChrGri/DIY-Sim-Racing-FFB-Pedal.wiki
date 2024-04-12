@@ -34,3 +34,8 @@ Place calibrated weight on loadcell road<br>
 
 Plot the "pedalForce_raw_fl32" over cycles. Check how much it changed, when weight is applied on loadcell vs not. Adjust the slider accordingly:
 ![image](https://github.com/ChrGri/DIY-Sim-Racing-FFB-Pedal/assets/21274895/fb8d6687-384b-4131-82bf-720dea7213d7)
+
+# Finish
+1. Disable "Dump Pedal Response"
+2. Select debug flag 0 = 0
+3. Send config to pedal
