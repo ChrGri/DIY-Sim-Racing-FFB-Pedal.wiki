@@ -68,6 +68,9 @@ $F_p = F_l \frac{b_y}{(b_y + d_y)} \sqrt{1- (\frac{a^2 + b^2 - c^2}{2ab})^2}$
 
 
 
+Please find trigonometric [formulas](https://www.arndt-bruenner.de/mathe/Allgemein/trigsimpl.htm) here.
+
+
 
 
 
