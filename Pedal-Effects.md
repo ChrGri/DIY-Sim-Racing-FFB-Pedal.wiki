@@ -36,10 +36,22 @@ The range of notification will be +/- 4% of travel range.<br>
 The effect is emulate the g-force apply on the leg, when in the high g force situation, the pedal travel will feel be shorten.<br>
 The effect multiplier is for the strength of shorten range.<br>
 The effect smoothness is for the effect filter, small number will feel sharp reaction, including the gear shifting.<br>
-The smoothness goes higher can filter out the shake when shifting
+The smoothness goes higher(about 60) can filter out the shake when shifting, but it will slow dow the reaction.<br>
+Current effect only apply on Brake.<br>
 Here is the demo video:<br>
 [![Demo](https://img.youtube.com/vi/0ykFd6VzeW8/0.jpg)](https://www.youtube.com/watch?v=0ykFd6VzeW8)<br>
-
-
+The effect can be observed from 2s, when braking from 300km/h the travel range was shorter than brake from 0km/h.<br>
 ## WheelSlip notification
+<img src="https://github.com/ChrGri/DIY-Sim-Racing-FFB-Pedal/blob/3ac9024e7d32a62698c71cf2454378a7e686233c/Images/wikipage/Wiki-effects-WS.png" Width="500"> <br>
+The effect value was get from shake-it plugin, need be set the output property first.<br>
+The effect is a notification when wheel close to slip. So can be an alternative way for the sims didnt provide ABS telemetry data if well setting.<br>
+Trigger value can be set from 50-100% depend on how the feeling and close to ABS kicking off.<br>
+Amplitude and frenquency setting is similiar to ABS effect.<br>
 ## Road Impact effect
+<img src="https://github.com/ChrGri/DIY-Sim-Racing-FFB-Pedal/blob/3ac9024e7d32a62698c71cf2454378a7e686233c/Images/wikipage/Wiki-effects-Impact.png" Width="500"> <br>
+The effect value is come from shake-it plugin in road impact section, will need set the output property to use it.<br>
+It calculate the suspension movement to represent on the pedal travel change. The foot will feel Pedal is pushing.<br>
+Multiplier and smootheness setting is similiar to G force effect.
+Here is the demo video:<br>
+[![Demo](https://img.youtube.com/vi/79uBHUnJhCA/0.jpg)](https://www.youtube.com/watch?v=79uBHUnJhCA)<br>
+The effect can be observed at 5s, after drive on kurb and grass, the pedal is moved back and forth to emulate suspension movement change.<br>
