@@ -54,4 +54,4 @@ It calculate the suspension movement to represent on the pedal travel change. Th
 Multiplier and smootheness setting is similiar to G force effect.
 Here is the demo video:<br>
 [![Demo](https://img.youtube.com/vi/79uBHUnJhCA/0.jpg)](https://www.youtube.com/watch?v=79uBHUnJhCA)<br>
-The effect can be observed at 5s, after drive on kurb and grass, the pedal is moved back and forth to emulate suspension movement change.<br>
+The effect can be observed at 5s, after drive on kurb and grass, the throttle pedal is moved back and forth to emulate suspension movement change.<br>
