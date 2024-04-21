@@ -4,7 +4,14 @@ The effects can be enable or disable by a simhub dashboard overlay or simhub act
 ## ABS/TC effects<br>
 ABS effect is trigger by telemetry dats through Simhub, some sims didnt provide the data(like WRC, DirtRally or GT series), the effects will not be triggered on those sims, alternative way was Wheelslip effect or simulated ABS effect.<br>
 TC effect is only can be trigger by telemetry data through Simhub, no alternative way for now.<br>
-[![Demo](https://img.youtube.com/vi/iFKZ5H8Gryo/0.jpg)](https://www.youtube.com/watch?v=iFKZ5H8Gryo)
+[![Demo](https://img.youtube.com/vi/iFKZ5H8Gryo/0.jpg)](https://www.youtube.com/watch?v=iFKZ5H8Gryo)<br>
+The Abs effect can be observed started from 5s.<br>
+The effect Amplifide value was recommend set 5% of the force range.<br>
+### Simulated ABS<br>
+This option is for those sims didnt support ABS telemetry data output and didnt didnt support wheelslip calculation.<br>
+After enable the option, the red slider in Force-Travel curve will appear, the trigger value can be set via the slider.<br>
+Min value is 50%, Max value is 95% of total force output.<br>
+After enable the option, send config to pedal is needed, the simulated ABS effect calculated by ESP32, not simhub.<br>
 ## Engine RPM/Speed Rumble effect
 ## Bite Point
 ## G force effect
