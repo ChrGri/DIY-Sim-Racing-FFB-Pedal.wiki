@@ -8,3 +8,6 @@ https://github.com/schnoog/Joystick_ESP32S2/issues/7
 
 # USB OTG port needs to be selected
 https://github.com/schnoog/Joystick_ESP32S2/issues/7
+
+# Detect if serial console is connected
+https://github.com/espressif/esp-idf/issues/9366
