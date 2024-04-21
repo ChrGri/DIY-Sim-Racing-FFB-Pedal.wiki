@@ -25,6 +25,21 @@ Here is the demo video:<br>
 The effect can be observed from the begining, the sled was move it self with oscillation.<br>
 If the sims didnt provide the data, alternative way is speed rumble option.<br>
 ## Bite Point
-## G force effect
+<img src="https://github.com/ChrGri/DIY-Sim-Racing-FFB-Pedal/blob/3ac9024e7d32a62698c71cf2454378a7e686233c/Images/wikipage/Wiki-effects-BP-1.png" Width="500"> <br>
+The effect was gave the user know the pedal travel with vibration notification.<br>
+Just like simulated ABS option, the amplitude and frequency can be set.<br>
+<img src="https://github.com/ChrGri/DIY-Sim-Racing-FFB-Pedal/blob/3ac9024e7d32a62698c71cf2454378a7e686233c/Images/wikipage/Wiki-effects-BP-2.png" Width="500"> <br>
+Once enable the effect, the blue slider will appear in Force-travel curve tab, the trigger value can be set via the slider.<br>
+The range of notification will be +/- 4% of travel range.<br>
+## G force effect<br>
+<img src="https://github.com/ChrGri/DIY-Sim-Racing-FFB-Pedal/blob/3ac9024e7d32a62698c71cf2454378a7e686233c/Images/wikipage/Wiki-effects-G.png" Width="500"> <br>
+The effect is emulate the g-force apply on the leg, when in the high g force situation, the pedal travel will feel be shorten.<br>
+The effect multiplier is for the strength of shorten range.<br>
+The effect smoothness is for the effect filter, small number will feel sharp reaction, including the gear shifting.<br>
+The smoothness goes higher can filter out the shake when shifting
+Here is the demo video:<br>
+[![Demo](https://img.youtube.com/vi/0ykFd6VzeW8/0.jpg)](https://www.youtube.com/watch?v=0ykFd6VzeW8)<br>
+
+
 ## WheelSlip notification
 ## Road Impact effect
