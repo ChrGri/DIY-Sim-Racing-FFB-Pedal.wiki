@@ -5,3 +5,6 @@ https://community.platformio.org/t/esp32-s3-serial-n-objects-are-silent/38449/2
 See https://github.com/schnoog/Joystick_ESP32S2/issues/2
 
 https://github.com/schnoog/Joystick_ESP32S2/issues/7
+
+# USB OTG port needs to be selected
+https://github.com/schnoog/Joystick_ESP32S2/issues/7
