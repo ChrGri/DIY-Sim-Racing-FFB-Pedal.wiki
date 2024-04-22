@@ -11,3 +11,6 @@ https://github.com/schnoog/Joystick_ESP32S2/issues/7
 
 # Detect if serial console is connected
 https://github.com/espressif/esp-idf/issues/9366
+
+# Serial DTR RTS
+https://github.com/espressif/esp-idf/issues/13075
