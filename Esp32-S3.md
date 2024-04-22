@@ -14,3 +14,6 @@ https://github.com/espressif/esp-idf/issues/9366
 
 # Serial DTR RTS
 https://github.com/espressif/esp-idf/issues/13075
+
+# reboot by DTR/RTS
+https://docs.espressif.com/projects/arduino-esp32/en/latest/api/usb_cdc.html
