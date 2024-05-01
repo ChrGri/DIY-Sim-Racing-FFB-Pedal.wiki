@@ -5,6 +5,9 @@ Install [VisualStudio Code](https://code.visualstudio.com/).
 
 ## PlatformIO
 Install PlatformIO in VisualStudio Code, [see](https://platformio.org/install/ide?install=vscode).
+## Git installation<br>
+Git can be install from [there](https://git-scm.com/download/win)
+
 
 # Open project
 1. Download the repo
