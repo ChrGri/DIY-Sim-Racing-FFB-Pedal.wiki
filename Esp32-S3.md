@@ -21,3 +21,7 @@ https://docs.espressif.com/projects/arduino-esp32/en/latest/api/usb_cdc.html
 # Check RTS/DTR response
 https://sites.google.com/site/terminalbpp/
 ![image](https://github.com/ChrGri/DIY-Sim-Racing-FFB-Pedal/assets/21274895/5f601f35-0a5c-401d-b10e-0ee3ae351c6d)
+
+
+# Backpatch to core 2
+https://github.com/espressif/arduino-esp32/issues/7554
