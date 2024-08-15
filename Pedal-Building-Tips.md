@@ -14,5 +14,5 @@ Check item           |  Discription
 | Target Version:XXX, source version 255 | Target version is the config version of the firmware, Source version is the config verison inside of eeprom, send a config to make all function work| 
 | Offset | this is the ADC voltage offset, should not be 0, if it's showed 0, check ADS1256 or loadcell is connect well. |
 | Variance est and stddev est. | Variance est. comes from ADC variance estimation, some situation can be 0, but still check the stddev est should not be 0. if stddev is 0, check ADS1256. |
-| Max Position is 17600 |Max Position is the max step of the travel, if it lower than 5000, should check somewhere stuck make the servo current high |
+| Max Position is 1xxxx |Max Position is the max step of the travel, if it lower than 5000, should check somewhere stuck make the servo current high |
 | Setup End | All function is work, if stuck at booting, check the  wiring and or somewhere is not moved smooth |
