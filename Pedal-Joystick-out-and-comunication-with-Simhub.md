@@ -9,6 +9,7 @@ The effect, config setting and other function was trigger or sending by simhub. 
 | Stability | ESP32 is stable, ESP32S3 easy hanging|Stable|
 | Multiple pedal | supported, just multiple usb cable|supported, only 1 usb connection with PC, pedal esp32 can power on outsurce power|
 
+*Dap_extend_state support is in plan.<br>
 # Joystick data output
 FFB Pedal provide serval joystick output, the table below compared each with critirea.
 |             |Bluetooth joystick                       |ESP32S3 HID          |Vjoy                 |Analogout SC D15 Shield|Joystick recevier|
@@ -16,3 +17,4 @@ FFB Pedal provide serval joystick output, the table below compared each with cri
 | Connection | Wireless|ESP32S3 USB|USB|Wireless|Wireless|
 | update Rate | <2ms|<2ms|16ms|<2ms|<2ms|
 | Stability | depend on environment|Stable when S3 not dive into upload mode|-|stable|stable|
+| Extra device| n/a|n/a|n/a|ESP32 with Analogout_SC_D15_shield|extra ESP32S3 without specfic PCB|
