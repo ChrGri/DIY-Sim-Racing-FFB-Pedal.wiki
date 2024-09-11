@@ -9,7 +9,32 @@ You're probably reading this because you want to build your own Force Feedback P
 ## Where to begin
 The pedal is built from a few basic components that are readily available
 | Component        | Purpose           |
-| ------------- |:-------------:|
-* A frame of some sort, that houses everything
-* A servo. The only currently supported one is the StepperOnline iSV57T
-* Linear rail
+| ------------- | ------------- |
+| Frame         | This houses everything and holds it all together |
+| Servo         | The only currently supported one is the StepperOnline iSV57T |
+| Linear rail   | Converts the rotation of the servo into a linear motion (back and forward) |
+| Loadcell      | This measures pressure and is used to calculate how hard you are pressing the pedal |
+| PCB           | This is the brains of the pedal, it talks to (and moves) the servo, reads the loadcell and talks to your computer |
+| Power PCB     | This is a protection board to prevent any damage to the servo |
+| Power supply  | Provides power to the servo and, in some cases, the control board |
+
+## How does it work?
+It's actually fairly simple (because the hard work has been done for you and you can just flash the firmware from this repo!). The core is the ESP32 microcontroller. It connects to the servo to control movement and increase/decrease the pressure you feel on the pedal. It also reads the loadcell to detect how much pressure you're putting on the pedal. This is used for two things, to affect what happens in the simulator you're using (increase throttle, increase braking, etc.) but also to determine the torque level for the servo, which affects how hard the pedal 'pushes back'. A plugin inside SimHub then determines the effects you feel through the pedal, such as ABS or wheelspin.
+
+## Choosing a pedal design
+> [!NOTE]
+> This wiki does not cover hardware design and assembly. This is usually covered in the repo / document for the pedal design you decide to use when you start building your pedal
+
+There are a number of hardware designs you can use, or even create your own! Most people start with one of the more simple designs, then change it if they feel it can be improved for their use-case. These will include the parts you need for that specific design as well as the CAD files needed. Many are documented in [the hardware repo](https://github.com/ChrGri/DIY-Sim-Racing-FFB-Pedal-Mechanical-Design), but you will also find many more in the Discord server. We encourage you to join the community and ask questions and detail your build!
+
+## Choosing PCBs
+> [!NOTE]
+> The project is in the middle of a change in control boards. The V3/V4 boards are historically the best way to implement your pedal but the project is moving towards fully assembled "PCBA" boards that you can order and will turn up fully soldered and ready to be connected.
+
+There are three main PCB designs you can choose from. Some hardware designs will specify a specific PCB (although that can always be changed!) but you can usually choose freely between the different control boards. The three boards recommended today are:
+### V3
+This board is part of ChrGri's repo and uses off-the-shelf development kits, such as the Espressif ESP32-DevKit-1-C, ADS1256 module and others and puts them all on a "shield" that joins the parts. This has the advantage of being cheaper for a single control board, but the trade-off is a larger, thicker board that requires careful assembly and soldering. Assembling two or more boards makes this a more expensive option. This board doesn't support a USB-based game controller output, so requires the use of either Bluetooth or vJoy. It also supports wireless.
+### V4
+This board is also part of ChrGri's repo and is fundamentally the same as the V3 board but with one change - it features the ESP32-S3 instead of the ESP32 found on the V3. That might not sound significant, but the ESP32-S3 supports native USB connectivity that the ESP32 lacks. This allows a simple plug-and-play approach that doesn't require the configuration of vJoy (which isn't easy and adds some latency) or Bluetooth. Like the V3 board, it also supports wireless.
+### Control board
+Unlike the V3 and V4 boards, the Control Board is a completely custom board designed specifically for the force feedback pedal. It doesn't leverage any devkits and requires little-to-no soldering which greatly reduces the chances of issues during assembly. Since the ADS1256 is connected directly to the PCB, it also provides a more consistent connection to the loadcell, which is very sensitive, improving the experience when using the pedal. It's also much smaller and, like the V4 board, can support both native USB connection and wireless. When used for wireless, this board features switches for pedal type (throttle, brake and clutch) which makes configuration much easier.
