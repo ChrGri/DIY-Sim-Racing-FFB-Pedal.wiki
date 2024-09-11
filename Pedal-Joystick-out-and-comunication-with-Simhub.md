@@ -13,7 +13,7 @@ The effect, config setting and other function was trigger or sending by simhub. 
 FFB Pedal provide serval joystick output, the table below compared each with critirea.
 |             |Bluetooth joystick                       |ESP32S3 HID          |Vjoy                 |Analogout SC D15 Shield|Joystick recevier|
 |:-------------------------:|:-------------------------:|:---------------------:|:---------------------:|:-------------------------:|:-------------------------:|
-| Connection | Wireless|ESP32S3 USB|USB|Wireless|Wireless|
+| Connection | Wireless(only on ESP32)|ESP32S3 USB|USB|Wireless|Wireless|
 | update Rate | <2ms|<2ms|16ms|<2ms|<2ms|
 | Stability | depend on environment|Stable when S3 not dive into upload mode|-|stable|stable|
 | Extra device| n/a|n/a|n/a|ESP32 with Analogout_SC_D15_shield|extra ESP32S3 without specfic PCB|
