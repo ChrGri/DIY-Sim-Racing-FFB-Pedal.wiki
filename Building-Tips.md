@@ -1,18 +1,53 @@
-# Don't assemble electrical parts into pedal before you test them<br>
-## Test the electrical parts<br>
-1. Only assmeble control PCB, power PCB, servo, linear module, PSU and loadcell together for testing<br>
+# Test before you assemble!
+This section assumes you've already flashed your control board with the latest firmware. If not, do that now!
+
+## Testing the electronics
+The minimum components you need to test the electronics are:
+* The control PCB
+* Power PCB
+* Servo
+* Linear Rail
+* Loadcell
+* Power supply
+
+## Wiring the components
+This section is written for the V3/V4 PCBs from ChrGri's hardware repository. If you're using the control boards from Gilphilbert's repo, follow the instructions there, although the connections are all the same. It's a good idea to use different color cables where possible, as this will make your cabling less error prone.
+
 <img width="824" alt="Wiring" src="https://github.com/user-attachments/assets/4acac8ed-c9c9-4b0d-9047-3788c891cf8c"><br>
-2. Power on servo first then ESP32, it's the booting procedure, to see if linear module moved or not.<br>
-3. Disable Arduino plugin or make Arduino pludin not to scan ESP32 port.<br>
-4. Connect ESP32 to Plugin selecting correct com port and click connect.<br>
-5. If no connection issue, click restart pedal in the advanced mode.<br>
-6. Check Serial monitor, there is the booting message will out.<br>
-## check list for the booting message<br>
-Check item           |  Discription
+
+Connecting the servo is easy, since the connections on the control board have the same name as the servo connections.
+
+## Powering on
+It is important to power on the servo before powering on the control board. If the control board power is connected before the servo, the servo will go into `Alarm` state with a solid red light. If this happens, simply unplug everything and then power up the servo first. If the firmware has been flashed and everything is connected properly, the pedal should start to move, first backward then forward. If you haven't got the pedal hardware assembled yet, simply put some pressure on the servo/rail to stop it moving - this will simulate the end of the pedal movement. If your pedal doesn't move, then something is wrong!
+
+## Pedal isn't moving
+If your pedal moved, you can skip this section. There are only a few reasons the pedal won't move, those are that the control board can't connect to one or more components it needs to. If the pedal can't connect to the servo's serial port (Rx and Tx) then it will reboot every few seconds. For the V3 and V3 boards, the controller will pause on boot if it can't connect to the ADS1256. Finally, if the connections to the servo's movement functions (Pulse, Direction) aren't connected, the servo simply won't move, even though everything else is working fine.
+
+
+### Initial troubleshooting
+There are a few things you can do before you start reading logs that may fix things quickly. 
+- Check your connections and make sure they're all correct
+- Try swapping your serial (Rx and Tx) connections to the pedal
+- Check your soldering joints! It's very easy for these to cause havoc. If you're new to soldering [this is a great guide](https://circuitmess.com/blogs/resources/ringo-ch-3-time-to-get-makin-pg-1)
+
+### Viewing the pedal logs
+If your pedal still isn't working, you'll need to start debugging:
+- Make sure Arduino Studio or whatever you used to flash the control board is closed
+- Open SimHub and open the `DIY FFB Pedal` menu item. If you can't see it, install the plugin.
+- Take note of the COM ports listed (`COM1`, `COM4`, etc.)
+- Connect the control board to your PC. In the SimHub plugin, click "Refresh COM ports" and check for a new one. This is your pedal - select it and click `Connect to pedal`.
+- You should see "Connected" at the top of the screen on the left (this is the status window).
+- Assuming there's no connection issue, press the `Reset` button on your control board (this may be labeled `EN` on some boards)
+- Check the Serial monitor on the right - you should see a log of the pedal booting here.
+### Understanding the boot messages
+
+Log item           |  Description
 :-------------------------:|:-------------------------:
-| iSV57 slaveId found:| the value should be 1, if showed 0, check your wiring, also the wire conductivity |
-| Target Version:XXX, source version 255 | Target version is the config version of the firmware, Source version is the config verison inside of eeprom, send a config to make all function work| 
-| Offset | this is the ADC voltage offset, should not be 0, if it's showed 0, check ADS1256 or loadcell is connect well. |
-| Variance est and stddev est. | Variance est. comes from ADC variance estimation, some situation can be 0, but still check the stddev est should not be 0. if stddev is 0, check ADS1256. |
-| Max Position is 1xxxx |Max Position is the max step of the travel, if it lower than 5000, should check somewhere stuck make the servo current high |
-| Setup End | All function is work, if stuck at booting, check the  wiring and or somewhere is not moved smooth |
+| `iSV57 slaveId found:`| This is the connection to the serial port of the servo. The value should be `1`, if you're getting `0`, then check your wiring and solder points for the servo connections to the control board.
+| `Target Version: XYZ, source version 255` | Our configs are versioned as they can change. The `Target Version` shows the config version the firmware is expecting, while the source version is the config version that's currently stored in the control board. If you're seeing a source version of `255`, it means the pedal has no config! You must send a config to the pedal to make the pedal work
+| `Offset: X` | This is the voltage offset of the ADC and it should not be `0`. If your pedal is showing `0`, check that the connections to the ADS1256 module (V3/V4 boards) and loadcell (all boards) are good
+| `Variance est` and `Stddev est` | The ADC (ADS1256 module) and loadcell have some natural variance. `Variance est.` comes from ADC this -  in some situations it can be `0`, but `stddev est` should not be `0`. If it is, check the connection between the ESP32 and ADS1256 modules (V3/V4 boards only)
+| `Max Position is 1xxxx` | As the servo moves and the pedal moves, it will find the ends of the movement (start and end). If `Max Position` is less than `5000` then check the servo and rail aren't jammed on anything preventing movement |
+| Setup End | If you reach this point, everything should be working.
+
+If you're still stuck, join the Discord server and ask and someone will help!
