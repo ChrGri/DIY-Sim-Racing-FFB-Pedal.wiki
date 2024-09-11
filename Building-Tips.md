@@ -1,5 +1,9 @@
-# Test before you assemble!
-This section assumes you've already flashed your control board with the latest firmware. If not, do that now!
+This section assumes you've already flashed your control board with the latest firmware. If not, go do that now!
+
+So you've built a pedal, and now you're excited to power it on and get it working!
+
+> [!IMPORTANT]
+> It's strongly recommended to test the electronics _before_ you install them into your pedal. Troubleshooting connections when everything is installed is much harder!
 
 ## Testing the electronics
 To test the electronics you will need:
