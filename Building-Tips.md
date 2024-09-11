@@ -1,4 +1,5 @@
-This section assumes you've already flashed your control board with the latest firmware. If not, go do that now!
+This section assumes you've already flashed your control board with the latest firmware. If not, ! [[go do that now|WikiPage]]
+
 
 So you've built a pedal, and now you're excited to power it on and get it working!
 
