@@ -2,7 +2,7 @@
 This section assumes you've already flashed your control board with the latest firmware. If not, do that now!
 
 ## Testing the electronics
-The minimum components you need to test the electronics are:
+To test the electronics you will need:
 * The control PCB
 * Power PCB
 * Servo
