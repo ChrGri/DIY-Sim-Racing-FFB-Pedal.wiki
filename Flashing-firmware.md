@@ -6,8 +6,7 @@ Each board has a microcontroller from the ESP32 family. These microcontrollers r
 | V3 PCB                   | esp32_0.zip                 | For control PCB with ESP32 module board                        |
 | V4 PCB                   | esp32s3.zip                 | Firmware for the ESP32-S3 module board                         |
 | Gilphilbert control board| esp32s3-gilphilbert.zip     | Custom control PCB created by Gilphilbert                      |
-| Speedcrafter control PCB | esp32_speedcrafter.zip      | Custom control PCB created by SpeedcrafterVersion, Version 1.4 |
-| ESP32 DevKit with CP2102 | esp32_bridge.zip            | Wireless bridge                                                |
+| Speedcrafter control PCB | esp32_speedcrafter.zip      | Custom control PCB created by SpeedcrafterVersion, Version 1.4 |                                            
 | Any ESP32-S3 DevKit      | esp32s3_joystickreceiver.zip| Wireless joystick                                              |
 | Analogout_SC_D15 shield  | esp32_analogout_SC_D15.zip  | Connect analog input to Simucube wheelbase D15 port            |
 
