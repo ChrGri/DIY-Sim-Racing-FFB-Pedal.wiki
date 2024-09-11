@@ -23,9 +23,9 @@ This section is written for the V3/V4 PCBs from ChrGri's hardware repository. If
 Connecting the servo is easy, since the connections on the control board have the same name as the servo connections.
 
 ## Powering on
-It is important to power on the servo before powering on the control board. If the control board power is connected before the servo, the servo will go into `Alarm` state with a solid red light. If this happens, simply unplug everything and then power up the servo first. If the firmware has been flashed and everything is connected properly, the pedal should start to move, first backward then forward. If you haven't got the pedal hardware assembled yet, simply put some pressure on the servo/rail to stop it moving - this will simulate the end of the pedal movement. If your pedal doesn't move, then something is wrong!
+It is important to power on the servo before powering on the control board. If the control board power is connected before the servo, the servo will go into `Alarm` state with a solid red light. If this happens, simply unplug everything and then power up the servo first. If the firmware has been flashed and everything is connected properly, the pedal should start to move, first backward then forward as it works out the maximum range of motion.
 
-## Pedal isn't moving
+## Help! My pedal isn't moving!
 If your pedal moved, you can skip this section. There are only a few reasons the pedal won't move, those are that the control board can't connect to one or more components it needs to. If the pedal can't connect to the servo's serial port (Rx and Tx) then it will reboot every few seconds. For the V3 and V3 boards, the controller will pause on boot if it can't connect to the ADS1256. Finally, if the connections to the servo's movement functions (Pulse, Direction) aren't connected, the servo simply won't move, even though everything else is working fine.
 
 
