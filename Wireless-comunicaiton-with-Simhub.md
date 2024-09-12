@@ -25,6 +25,14 @@ In Simhub DIY FFB Dashboard, enable advanced mode, there will be a wireless tab 
 Connect to the com port of Bridge with Joystick(should be CH3434 enhanced serial), you can set auto connection next time by enable auto connect to bridge option.<br>
 Also enable Wireless sync to pedal option for each pedal you have connected. Enabling the option will send the data from USB to bridge then goes to the air.<br>
 
+# Joystick output
+Bride with Joystick is also provide pedal joystick output function, just simply connect to USB(for ESP32S3 dev kit, you need connect to SUB-OTG port), the DIY_FFB_PEDAL_JOYSTICK will appear in the system. Dont need configure.<br>
+RX is represent as Brake out.<br>
+RZ is represent as Throttle out.<br>
+RY is represent as Clutch out.<br>
+X is represent as Rudder out.<br>
+Y is represent as Rudder left brake out.<br>
+Z is represent as Rudder right brake out.<br>
 
 
 
