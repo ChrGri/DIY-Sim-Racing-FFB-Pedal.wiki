@@ -1,6 +1,6 @@
 When using the pedals for flight simulators, it's possible to use two pedals for rudder control by connecting them wirelessly. This will allow them to move together and track like a true rudder would.
 
-> ![INFO]
+> [!NOTE]
 > Rudder capability requires the use of [[Wireless] wireless connectivity for your pedals. Make sure you have the pedals connected wirelessly with a wireless bridge before you attempt to enable Rudder.
 
 # Enabling the capability
