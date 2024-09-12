@@ -1,6 +1,7 @@
 While wireless is the preferred option, there are other ways to connect your pedal as a game controller. One of these is vJoy, an application for Windows that provides a way to implement a Windows game controller without needing to implement one in firmware/drivers. For our project, we can use the serial input from the pedal(s) and convert it to axes on a virtual joystick (vJoy) device that most games can access.
 
-> [!NOTE] Setting up vJoy is more complicated than many of the other methods and requires the installation of older software, which can be challenging to get working properly on newer Windows versions, especially Windows 11. It's recommended that you only use vJoy if the other options aren't possible for some reason.
+> [!NOTE]
+> Setting up vJoy is more complicated than many of the other methods and requires the installation of older software, which can be challenging to get working properly on newer Windows versions, especially Windows 11. It's recommended that you only use vJoy if the other options aren't possible for some reason.
 
 # Installation
 * Install the [supported version of Vjoy](https://github.com/jshafer817/vJoy/releases). Other versions are not supported by the plugin and will not work.
