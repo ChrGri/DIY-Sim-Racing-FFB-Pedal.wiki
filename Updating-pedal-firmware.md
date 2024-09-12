@@ -29,6 +29,10 @@ Click on the `Click to select the bin` button and an open dialog will open so yo
 
 Finally, click `Firmware update`. The pedal will automatically restart once the firmware upload is has completed.
 
+# Updating over USB
+You can also update the pedal over serial by using the Web Flasher or any other ESP32 flashing tool such as _esptool_. To do this, you can follow the instructions from [[Flashing-firmware]] making sure to only flash the `firmware.bin` file.
 
+> [!WARNING]
+> Only upload `firmware.bin` when updating the pedal firmware. The other files are not required when updating pedal firmware and could result in loss of configuration.
 
-
+For gilphilbert's control board, you will need to manually put the board into flashing mode to flash the firmware over USB.
