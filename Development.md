@@ -1,4 +1,4 @@
-#iSV57 Servo tuning
+# iSV57 Servo tuning
 
 ## 1
 https://github.com/ChrGri/DIY-Sim-Racing-FFB-Pedal/blob/main/StepperParameterization/ServoParameterization.md
