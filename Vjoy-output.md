@@ -1,27 +1,41 @@
-# Install and setup Vjoy<br>
-The supported Vjoy version can be installed [here](https://github.com/jshafer817/vJoy/releases).<br>
-After installed, open the configure vjoy in start menu.(or search vjoy)<br>
-<img src="https://github.com/ChrGri/DIY-Sim-Racing-FFB-Pedal/blob/4f1c462c58f7fd838758de5bc53997433c072f5d/Images/wikipage/Wiki-vjoy-vjoyconfigure.png" Width="300"> <br>
-in device #1, enable vjoy and enable all axes, Rx, Ry and Rz was Dashboard output.<br>
-Number of buttons can be set 128, it iwll be easy to used in control mapper plugin.<br>
-Click apply, then the configure was done.<br>
+While wireless is the preferred option, there are other ways to connect your pedal as a game controller. One of these is vJoy, an application for Windows that provides a way to implement a Windows game controller without needing to implement one in firmware/drivers. For our project, we can use the serial input from the pedal(s) and convert it to axes on a virtual joystick (vJoy) device that most games can access.
 
-# Enable Control Mapper plugin<br>
-It was very weried that, control mapper plugin hsould be enable, then the Dashboard value can be output to vjoy.<br>
-in Simhub settings, change to plugins tab, the Control mapper plugin can be enable here.<br>
-<img src="https://github.com/ChrGri/DIY-Sim-Racing-FFB-Pedal/blob/4f1c462c58f7fd838758de5bc53997433c072f5d/Images/wikipage/Wiki-vjoy-controlmapper.png" Width="500"> <br>
-In control mapper plugin, Output mode choose _**Vjoy**_ , target Vjoy choose _**1**_ <br>
-<img src="https://github.com/ChrGri/DIY-Sim-Racing-FFB-Pedal/blob/4f1c462c58f7fd838758de5bc53997433c072f5d/Images/wikipage/Wiki-vjoy-controlmapper-2.png" Width="400"> <br>
+> [!NOTE] Setting up vJoy is more complicated than many of the other methods and requires the installation of older software, which can be challenging to get working properly on newer Windows versions, especially Windows 11. It's recommended that you only use vJoy if the other options aren't possible for some reason.
 
-# Enable Vjoy output from Dashboard<br>
-Back to FFB Pedal Dashboard, in plugin setting block, enable Vjoy output and make sure the number in the below is 1(which is the inject device# we set).<br>
-<img src="https://github.com/ChrGri/DIY-Sim-Racing-FFB-Pedal/blob/4f1c462c58f7fd838758de5bc53997433c072f5d/Images/wikipage/Wiki-vjoy-enable.png" Width="300"> <br>
+# Installation
+* Install the [supported version of Vjoy](https://github.com/jshafer817/vJoy/releases). Other versions are not supported by the plugin and will not work.
+* Once installed, open vJoy configuration from the Start menu
 
-# Monitor Vjoy<br>
-After enable Vjoy output, open Monitor Vjoy from start menu or search.<br>
-<img src="https://github.com/ChrGri/DIY-Sim-Racing-FFB-Pedal/blob/4f1c462c58f7fd838758de5bc53997433c072f5d/Images/wikipage/Wiki-vjoy-vjoymonitor.png" Width="400"> <br>
-In Vjoy device#1(or the device injectted), the pedal can be test in Rx, Ry or Rz.<br>
+<img src="https://github.com/ChrGri/DIY-Sim-Racing-FFB-Pedal/blob/4f1c462c58f7fd838758de5bc53997433c072f5d/Images/wikipage/Wiki-vjoy-vjoyconfigure.png" Width="300">
 
+* Open the Device #1 tab (this is the device that the SimHub plugin will use by default)
+* Enable the device. Enable all axes, naking sure to include Rx, Ry and Rz. Set the number  of buttons to 128 as this will make it easier to setup in the Control Mapper SimHub plugin (more on that in a moment...)
+* Click "Apply"
+
+# Control Mapper plugin
+The Control Mapper plugin is one of the pre-installed plugins for SimHub but it needs to be enabled. The Control Mapper plugin allows the mapping of devices, usually key mappings and other capabilities. While it may seem odd, it's required for vJoy.
+* Open SimHub and open the settings screen
+* In settings, open the plugins tab and enable the Control Mapper plugin
+
+<img src="https://github.com/ChrGri/DIY-Sim-Racing-FFB-Pedal/blob/4f1c462c58f7fd838758de5bc53997433c072f5d/Images/wikipage/Wiki-vjoy-controlmapper.png" Width="500">
+
+* Close settings and open the Control Mapper plugin which should now appear on the left.
+* Under "Output Mode" choose "vJoy"
+* For the target vJoy, choose the "1"
+
+<img src="https://github.com/ChrGri/DIY-Sim-Racing-FFB-Pedal/blob/4f1c462c58f7fd838758de5bc53997433c072f5d/Images/wikipage/Wiki-vjoy-controlmapper-2.png" Width="400">
+
+# Configuring the FFB Pedal plugin
+* Open the FFB Pedal Dashboard
+* In the plugin setting block, enable vJoy output. Make sure the device number is also set to 1 (the default value)
+
+<img src="https://github.com/ChrGri/DIY-Sim-Racing-FFB-Pedal/blob/4f1c462c58f7fd838758de5bc53997433c072f5d/Images/wikipage/Wiki-vjoy-enable.png" Width="300">
+
+# Monitoring vJoy devices
+* After enabling vJoy output, open "Monitor vJoy" from the Windows Start menu or search.
+* In vJoy device #1 the pedal can be tested  by pressing down on the pedals while monitoring the values of Rx (throttle), Ry (brake) and Rz (clutch)
+
+<img src="https://github.com/ChrGri/DIY-Sim-Racing-FFB-Pedal/blob/4f1c462c58f7fd838758de5bc53997433c072f5d/Images/wikipage/Wiki-vjoy-vjoymonitor.png" Width="400">
 
 
 

@@ -11,7 +11,7 @@ When enabled, the pedals will reset with the starting position half-way through 
 * Enable the "Advanced" area of the plugin, then enable "Rudder"
 * The throttle and brake pedals will now sync wirelessly and reset to 50% of their travel as noted above
 
-> ![TIP]
+> [!TIP]
 > Since there is less travel for the pedals, you will also notice that they will feel "stiffer" as the force-travel curve is adjusted for the reduced range. It may feel odd at first if you are used to using the pedals for driving.
 
 <img src="https://github.com/ChrGri/DIY-Sim-Racing-FFB-Pedal/blob/9cd5ef84295401ed6c323a6f2d9885882ce1b8db/Images/wikipage/wiki-Rudder-1.png" width="200">
