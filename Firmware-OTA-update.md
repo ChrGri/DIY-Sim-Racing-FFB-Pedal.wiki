@@ -17,7 +17,7 @@ Click the "Click to select the bin", will open dialog to choose the bin.file.<br
 only choose "_**firmware.bin**_".<br>
 Then click _**Firmware update**_.<br>
 the pedal will get restart once the firmware upload is done.<br>
-Don't forget to _**disable the Pedal OTA function**_, _**send the config in**_ then _**restart pedal**_ to disable the Pedal OTA.<br>
+
 
 
 
