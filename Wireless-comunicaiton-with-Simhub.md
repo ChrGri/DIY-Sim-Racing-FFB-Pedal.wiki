@@ -18,7 +18,7 @@ Once the pedal assignment is done, please restart pedal to enable wireless funct
 Gilphilbert board already built-in hardware pedal assignment, please adjust the dip switch according to below photo on the PCB.<br>
 <img src="https://github.com/gilphilbert/DIY-Sim-Racing-FFB-Pedal-PCBs/blob/934762f1001fb8df7ee8210cee5c6b8157283729/images/usage/setting-pedal-type.png" Width="300"> <br>
 > [!IMPORTANT]
-> if not set correctly, the wireless function will not be enabled.<br>
+> Only need set once to enable Wireless function, no need adjust every update.<br>
 ## Connect Bridge with Joystick to Simhub<br>
 <img src="https://github.com/ChrGri/DIY-Sim-Racing-FFB-Pedal/blob/0e9bf3d31d0101a9094c2462bcd1def5f8434004/Images/wikipage/wiki-connection-wireless-setting.png" Width="300"> <br>
 In Simhub DIY FFB Dashboard, enable advanced mode, there will be a wireless tab advanced area.<br>
