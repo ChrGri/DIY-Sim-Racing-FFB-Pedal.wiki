@@ -1,10 +1,12 @@
-# The rudder feature
 When using the pedals for flight simulators, it's possible to use two pedals for rudder control by connecting them wirelessly. This will allow them to move together and track like a true rudder would.
 
 > ![INFO]
-> When enabled, the pedals will reset with the starting position half-way through their full movement, which allows the pedals to move back and forward together. Check that your pedal design allows enough range of motion for this.
+> Rudder capability requires the use of [[Wireless] wireless connectivity for your pedals. Make sure you have the pedals connected wirelessly with a wireless bridge before you attempt to enable Rudder.
 
 # Enabling the capability
+When enabled, the pedals will reset with the starting position half-way through their full movement, which allows the pedals to move back and forward together. Check that your pedal design allows enough range of motion for this.
+
+## Steps
 * Open SimHub and open the FFB Pedal plugin
 * Enable the "Advanced" area of the plugin, then enable "Rudder"
 * The throttle and brake pedals will now sync wirelessly and reset to 50% of their travel as noted above
@@ -12,7 +14,7 @@ When using the pedals for flight simulators, it's possible to use two pedals for
 > ![TIP]
 > Since there is less travel for the pedals, you will also notice that they will feel "stiffer" as the force-travel curve is adjusted for the reduced range. It may feel odd at first if you are used to using the pedals for driving.
 
-![](https://github.com/ChrGri/DIY-Sim-Racing-FFB-Pedal/blob/9cd5ef84295401ed6c323a6f2d9885882ce1b8db/Images/wikipage/wiki-Rudder-1.png)
+<img src="https://github.com/ChrGri/DIY-Sim-Racing-FFB-Pedal/blob/9cd5ef84295401ed6c323a6f2d9885882ce1b8db/Images/wikipage/wiki-Rudder-1.png" width="200">
 
 # Recommended settings and limitations
 ## Match pedal configs
@@ -27,14 +29,12 @@ The Linear or Lograrithmic force-travel curve is recommmended
 
 ### Control strategy
 The recommended control strategy is MPC control<br>
-<img src="https://github.com/ChrGri/DIY-Sim-Racing-FFB-Pedal/blob/9cd5ef84295401ed6c323a6f2d9885882ce1b8db/Images/wikipage/wiki-Rudder-3.png" Width="600"> <br>Only support ESP32S3 Sync output, Rx is used for rudder joystick output.<br>
-And if no ESp32S3 ESPSync is found, the jitter will occured.<br>
+<img src="https://github.com/ChrGri/DIY-Sim-Racing-FFB-Pedal/blob/9cd5ef84295401ed6c323a6f2d9885882ce1b8db/Images/wikipage/wiki-Rudder-3.png" Width="600">
 
 # Rudder brake
-Plugin is built-in an action for exchange the rudder and it's brake mode.<br>
-It not in the plugin UI, will need bind a key, joystick or somthing to trigger it.<br>
-<img src="https://github.com/ChrGri/DIY-Sim-Racing-FFB-Pedal/blob/9cd5ef84295401ed6c323a6f2d9885882ce1b8db/Images/wikipage/wiki-Rudder-5.png" Width="600"> <br>
-when trigger rudder brake, the system beep will popup.<br>
-The mechanism is pedal position set to center, and stop sync, but the pedal can move indivisual as a brake pedal with 50% travel.<br>
-Rudder brake joystick out is Ry-left rudder and Rz-right rudder.<br>
+The plugin allows you to enable rudder brake mode. This is not configured in the plugin UI so you will need to bind a key, joystick button or similar to trigger it.
+
+<img src="https://github.com/ChrGri/DIY-Sim-Racing-FFB-Pedal/blob/9cd5ef84295401ed6c323a6f2d9885882ce1b8db/Images/wikipage/wiki-Rudder-5.png" Width="600">
+
+When the Rudder Brake switch is triggered, a system notification will popup. The pedal position is still set to 50% travel, and pedal sync is stopped. The pedals can now move individually as a brake pedal, with 50% travel. Rudder brake joystick out is reported as Ry-left rudder and Rz-right rudder.
 
