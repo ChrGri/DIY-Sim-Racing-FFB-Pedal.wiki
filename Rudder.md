@@ -1,17 +1,32 @@
-# Rudder usage<br>
-Enable the Rudder in advanced area.<br>
-When enable Rudder, throttle and brake pedal will sync with ESPnow.<br>
-And minposition will change according to the pedal position sync.<br>
-<img src="https://github.com/ChrGri/DIY-Sim-Racing-FFB-Pedal/blob/9cd5ef84295401ed6c323a6f2d9885882ce1b8db/Images/wikipage/wiki-Rudder-1.png" Width="200"> <br>
+# The rudder feature
+When using the pedals for flight simulators, it's possible to use two pedals for rudder control by connecting them wirelessly. This will allow them to move together and track like a true rudder would.
 
-# Config setting and limitation<br>
-Recommend using the same config for both pedal. it can bind in profiles for easy exchange.<br>
-<img src="https://github.com/ChrGri/DIY-Sim-Racing-FFB-Pedal/blob/9cd5ef84295401ed6c323a6f2d9885882ce1b8db/Images/wikipage/wiki-rudder-4.png" Width="600"> <br>
-The Linear or Lograrithm force- travel curve is reommmended.<br>
-<img src="https://github.com/ChrGri/DIY-Sim-Racing-FFB-Pedal/blob/9cd5ef84295401ed6c323a6f2d9885882ce1b8db/Images/wikipage/wiki-Rudder-2.png" Width="600"> <br>
-Rudder default position is in the 50% travel, so make sure the rail travel is enough.<br>
-And force - travel will reduce to half. you will feel harder than the full travel.<br>
-Recommend control strategy is MPC control.<br>
+> ![INFO]
+> When enabled, the pedals will reset with the starting position half-way through their full movement, which allows the pedals to move back and forward together. Check that your pedal design allows enough range of motion for this.
+
+# Enabling the capability
+* Open SimHub and open the FFB Pedal plugin
+* Enable the "Advanced" area of the plugin, then enable "Rudder"
+* The throttle and brake pedals will now sync wirelessly and reset to 50% of their travel as noted above
+
+> ![TIP]
+> Since there is less travel for the pedals, you will also notice that they will feel "stiffer" as the force-travel curve is adjusted for the reduced range. It may feel odd at first if you are used to using the pedals for driving.
+
+![](https://github.com/ChrGri/DIY-Sim-Racing-FFB-Pedal/blob/9cd5ef84295401ed6c323a6f2d9885882ce1b8db/Images/wikipage/wiki-Rudder-1.png)
+
+# Recommended settings and limitations
+## Match pedal configs
+It's strongly recommended to use the same config for both pedals. You can use the Profiles feature in the plugin to match the two pedals, and switch quickly between brake / throttle and rudder configs.
+
+<img src="https://github.com/ChrGri/DIY-Sim-Racing-FFB-Pedal/blob/9cd5ef84295401ed6c323a6f2d9885882ce1b8db/Images/wikipage/wiki-rudder-4.png" Width="600">
+
+## Force travel curves
+The Linear or Lograrithmic force-travel curve is recommmended
+
+<img src="https://github.com/ChrGri/DIY-Sim-Racing-FFB-Pedal/blob/9cd5ef84295401ed6c323a6f2d9885882ce1b8db/Images/wikipage/wiki-Rudder-2.png" Width="600">
+
+### Control strategy
+The recommended control strategy is MPC control<br>
 <img src="https://github.com/ChrGri/DIY-Sim-Racing-FFB-Pedal/blob/9cd5ef84295401ed6c323a6f2d9885882ce1b8db/Images/wikipage/wiki-Rudder-3.png" Width="600"> <br>Only support ESP32S3 Sync output, Rx is used for rudder joystick output.<br>
 And if no ESp32S3 ESPSync is found, the jitter will occured.<br>
 

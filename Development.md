@@ -1,6 +1,6 @@
 # Setting up the development environment
 We use PlatformIO for firmware development for this project. PlatformIO is an advanced development environment for microcontrollers built into Microsoft's Visual Studio Code, a free and (somewhat) open source development IDE.
-## VisualStudio Code
+## Visual Studio Code
 Install [Visual Studio Code](https://code.visualstudio.com/).
 
 > [!NOTE]
@@ -35,13 +35,13 @@ Git can be install from [there](https://git-scm.com/download/win)
 
 # iSV57 Servo tuning
 
-## 1
+## Servo parameters
 https://github.com/ChrGri/DIY-Sim-Racing-FFB-Pedal/blob/main/StepperParameterization/ServoParameterization.md
 
-## 2
+## Testing
 https://github.com/srinn/isv57t-test-for-fun
 
-# ESP32-S3 development
+# ESP32-S3 specific development
 
 ## USB mode and serial
 https://community.platformio.org/t/esp32-s3-serial-n-objects-are-silent/38449/2
