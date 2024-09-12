@@ -1,24 +1,37 @@
-# Setup IDE
+# Setting up the development environment
+We use PlatformIO for firmware development for this project. PlatformIO is an advanced development environment for microcontrollers built into Microsoft's Visual Studio Code, a free and (somewhat) open source development IDE.
 ## VisualStudio Code
-Install [VisualStudio Code](https://code.visualstudio.com/).
+Install [Visual Studio Code](https://code.visualstudio.com/).
+
+> [!NOTE]
+> There are fully open source forks of Visual Studio Code such as VSCodium. Please be aware that these forks cannot access extensions from the Microsoft Visual Studio Code library, such as PlatformIO. It is possible to use these forks, but it does take some extra work to install PlatformIO into these tools.
 
 ## PlatformIO
-Install PlatformIO in VisualStudio Code, [see](https://platformio.org/install/ide?install=vscode).
-## Git installation<br>
+Install [PlatformIO](https://platformio.org/install/ide?install=vscode) in Visual Studio Code
+
+> ![TIP]
+> When you restart VS Code for the first time after the PlatformIO extension is installed, it will install and build the development environment which will take a moment. Wait until it is complete before attempting to open the project.
+
+## Obtaining the code
 Git can be install from [there](https://git-scm.com/download/win)
 
-# Open project
-1. Download the repo `git clone https://github.com/ChrGri/DIY-Sim-Racing-FFB-Pedal.git` 
+# Opening and building the project
+1. Clone the repo `git clone https://github.com/ChrGri/DIY-Sim-Racing-FFB-Pedal.git` 
 2. Open Visual Studio Code
 3. Select the PlatformIO tab on the left and select "Open"
-4. In the folder where you cloned the repo to, open the folder called `ESP32` (this is the pedal firmware) 
-5. Run build
+
+> ![TIP]
+> When you open a project in PlatformIO, it will download the appropriate libraries and install the buildchain required to build the firmware. You must wait for this to finish before you attempt to build the project
+
+4. In the folder where you cloned the repo to, open the folder called "ESP32" (this is the pedal firmware) 
+5. In the PlatformIO tab, you will see a list of build targets (ESP32, ESP32-S3, gilphilbert, etc.). Select the appropriate one and click "Build"
 
 ![image](https://github.com/ChrGri/DIY-Sim-Racing-FFB-Pedal/assets/21274895/0aa4940e-8243-4ac7-a82f-6b93c108f8ca)
 
 6. Select upload port if it's not automatically selected for you
 ![image](https://github.com/ChrGri/DIY-Sim-Racing-FFB-Pedal/assets/21274895/ad2fbd1a-79bf-4bb0-8c90-69157239f9c2)
 
+7. Select "Upload" in the PlatformIO tab
 
 # iSV57 Servo tuning
 
