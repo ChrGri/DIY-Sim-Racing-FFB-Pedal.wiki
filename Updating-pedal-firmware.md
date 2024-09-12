@@ -3,7 +3,7 @@
 > This is the recommended method of updating pedal firmware as it's simple and less error prone than manually flashing firmware using web flasher
 
 ## Enable Over-The-Air (OTA)
-In the SimHub plugin, find the "OTA Update" feature. It's disabled during normal operation and only enabled when performing a firmware update.
+In the SimHub plugin, find the "OTA Update" feature in the `Advanced` tab. It's disabled during normal operation and only enabled when performing a firmware update.
 
 ## Connect over WiFi
 Open your PC's WiFi network selector and look for the appropriate WiFi name. The WiFi network name will be determined by the pedal type. All networks follow the naming convention FFBPedal<PEDAL_TYPE>, such as `FFBPedalBrake` for the brake pedal:
