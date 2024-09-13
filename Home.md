@@ -27,6 +27,15 @@ It's actually fairly simple (because the hard work has been done for you and you
 
 There are a number of hardware designs you can use, or even create your own! Most people start with one of the more simple designs, then change it if they feel it can be improved for their use-case. These will include the parts you need for that specific design as well as the CAD files needed. Many are documented in [the hardware repo](https://github.com/ChrGri/DIY-Sim-Racing-FFB-Pedal-Mechanical-Design), but you will also find many more in the Discord server. We encourage you to join the community and ask questions and detail your build!
 
+## Choosing connectivity
+How you select your PCB (coming up next...) will, at least partly, depend on what connectivity you want. There are a few different methods:
+### Wireless 
+This is the newest connectivity option and is currently in testing, but it has the potential to be the easiest to set up (especially for new devices) and only requires a single port, no matter how many pedals you have. The control board in every pedal is wireless-capable, meaning it doesn't matter which board you select, you will still be able to use wireless! The wireless connection is a point-to-point connection for the pedals to the PC via a pedal controller ("Bridge") which plugs into your PC. From there, the pedals are automatically detected and added to the plugin. The easiest board for this configuration is gilphilbert's PCBA design, which features pedal function switches (gas, brake, throttle).
+### USB from the pedal to your PC
+A single cable sure sounds like the most simple option - and it can be, depending on your configuration. A single pedal connected via USB is a simple setup, especially if you're using either the V4 or gilphilbert's PCBA board. The same can be achieved with the V3 board, but you have to configure [[vJoy-output][vJoy]] which is the highest latency solution and the most complex to configure.
+### Bluetooth
+This is really a capability of the V3 board and, unless you want to use vJoy, is the "normal" way to connect to your pedal. It provides a simple Bluetooth game controller.
+
 ## Choosing PCBs
 > [!NOTE]
 > The project is in the middle of a change in control boards. The V3/V4 boards are historically the best way to implement your pedal but the project is moving towards fully assembled "PCBA" boards that you can order and will turn up fully soldered and ready to be connected.
