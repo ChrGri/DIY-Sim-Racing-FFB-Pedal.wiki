@@ -18,7 +18,7 @@ When enabled, the pedals will reset with the starting position half-way through 
 
 # Recommended settings and limitations
 ## Match pedal configs
-It's strongly recommended to use the same config for both pedals. You can use the Profiles feature in the plugin to match the two pedals, and switch quickly between brake / throttle and rudder configs.
+It's strongly recommended to use the same config for both pedals. You can use the [[Profile-Binding][Profiles feature in the plugin]] to match the two pedals, and switch quickly between brake / throttle and rudder configs.
 
 <img src="https://github.com/ChrGri/DIY-Sim-Racing-FFB-Pedal/blob/9cd5ef84295401ed6c323a6f2d9885882ce1b8db/Images/wikipage/wiki-rudder-4.png" Width="600">
 

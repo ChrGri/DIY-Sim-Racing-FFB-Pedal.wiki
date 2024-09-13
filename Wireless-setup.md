@@ -39,7 +39,7 @@ gilphilbert's board has built-in hardware switches that set pedal assignment. Th
 # Joystick output
 The Wireless Controller creates a joystick controller with the following axes:
 | Axis | Function              |
-| ---- | --------------------- |
+| ----:|:--------------------- |
 | Rx   | Brake                 |
 | Ry   | Throttle              |
 | Rz   | Clutch                |
