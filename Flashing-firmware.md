@@ -7,7 +7,7 @@ Each board has a microcontroller from the ESP32 family. These microcontrollers r
 | V4 PCB                   | esp32s3.zip                 | Firmware for the ESP32-S3 module board                         |
 | Gilphilbert control board [Link](https://github.com/gilphilbert/DIY-Sim-Racing-FFB-Pedal-PCBs/tree/main)| esp32s3-gilphilbert.zip     | Custom control PCB created by Gilphilbert                      |
 | Speedcrafter control PCB | esp32_speedcrafter.zip      | Custom control PCB created by SpeedcrafterVersion, Version 1.4 |                                            
-| Check this page [Link](https://github.com/ChrGri/DIY-Sim-Racing-FFB-Pedal/wiki/Wireless-comunicaiton-with-Simhub#bridge-with-joystick)      | esp32s3_Bridge_With_Joy.zip | Wireless Bridge and Joystick                                           |
+| Check this page [Link](https://github.com/ChrGri/DIY-Sim-Racing-FFB-Pedal/wiki/Wireless-setup#architecture)      | esp32s3_Bridge_With_Joy.zip | Wireless Bridge and Joystick                                           |
 | Analogout_SC_D15 shield [Link](https://github.com/ChrGri/DIY-Sim-Racing-FFB-Pedal-Mechanical-Design/tree/main/Wiring/ESP32_analog_SC_D15_shield)  | esp32_analogout_SC_D15.zip  | Connect analog input to Simucube wheelbase D15 port            |
 
 # Flashing firmware
