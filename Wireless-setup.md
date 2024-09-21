@@ -46,8 +46,8 @@ The Wireless Controller creates a joystick controller with the following axes:
 | Axis | Function              |
 | ----:|:--------------------- |
 | Rx   | Brake                 |
-| Ry   | Throttle              |
-| Rz   | Clutch                |
+| Ry   | Clutch              |
+| Rz   | Throttle               |
 | X    | Rudder                |
 | Y    | Rudder left brake     |
 | Z    | Rudder right brake    |
