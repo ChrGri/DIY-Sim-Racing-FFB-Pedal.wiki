@@ -25,7 +25,12 @@ gilphilbert's board has built-in hardware switches that set pedal assignment. Th
 
 > [!TIP]
 > Hardware Assignment only needs to be set once and will be retained after a firmware update. Hardware Assignment does not need to be changed or reapplied after a firmware update
-
+## Pairing<br>
+Press the **Boot button** on the Control board and Bridge to enable the pairing procedure, the procedure only need apply once to keep the mac address in EEPROM.<br>
+Please note, after pairing the restart is needed.<br>
+if you change the control board or add new device into pairing, please enable pairing procedure again.<br>
+> [!IMPORTANT]
+> All devices should restart after pairing done.
 ## Connecting the Wireless Controller to Simhub<br>
 <img src="https://github.com/ChrGri/DIY-Sim-Racing-FFB-Pedal/blob/0e9bf3d31d0101a9094c2462bcd1def5f8434004/Images/wikipage/wiki-connection-wireless-setting.png" Width="300">
 
