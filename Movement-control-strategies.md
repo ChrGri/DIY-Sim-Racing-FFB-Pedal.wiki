@@ -4,9 +4,12 @@ The PID strategy measures the instantaneous deviation $f_e$ and computes a time 
 The movement correction depends on the $P$, $I$ and $D$ gain.
 
 Whereas <br>
-P: is proportional gain -> $f_e P $ <br>
-I: is integral gain -> $\sum_T f_e(t) I dt$<br>
-D: is derivative gain -> $\frac{\partial f_e}{\partial t} D$ <br>
+k_p: is proportional gain -> $u_k(t) = k_p f_e(t)$ <br>
+k_i: is integral gain -> $u_i(t) = \int_{t=0}^T k_i f_e(t) dt$<br>
+k_d: is derivative gain -> $u_d(t) = k_d \frac{\partial f_e(t)}{\partial t}$ <br>
+
+The controller output is the sum of the individual terms <br>
+$u(t) = u_k(t) + u_i(t) + u_d(t)$
 
 
 # MPC
