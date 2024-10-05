@@ -27,7 +27,7 @@ The drivers can be found [here](https://www.silabs.com/developers/usb-to-uart-br
 
 ## Flash prebuilt binaries via web flasher
 Firmware is available [here](https://github.com/ChrGri/DIY-Sim-Racing-FFB-Pedal/releases). The easiest way to flash the firmware is to use the [ESP webflasher](https://esp.huhn.me/). If that's not available, there is [another webflasher](https://nabucasa.github.io/esp-web-flasher/). You will need to know the location to flash each firmware component to.
-### ESP32 (V3 board, wireless bridge, Speedcrafter board and analog out)
+### ESP32 (V3 board,  Speedcrafter board and analog out)
 | Memory address |  File          |
 |:---------------|:---------------|
 | 0x1000         | bootloader.bin |
@@ -35,7 +35,7 @@ Firmware is available [here](https://github.com/ChrGri/DIY-Sim-Racing-FFB-Pedal/
 | 0xe000         | boot_app0.bin  |
 | 0x10000        | firmware.bin   |
 
-### ESP32-S3 (V4, gilphilbert control board)
+### ESP32-S3 (V4, wireless bridge, gilphilbert control board)
 | Memory address | File
 :----------------|:-------------------------:
 | 0x0000         | bootloader.bin           |
