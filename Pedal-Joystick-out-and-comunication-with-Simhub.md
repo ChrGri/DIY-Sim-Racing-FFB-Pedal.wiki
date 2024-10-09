@@ -2,7 +2,7 @@
 There are 2 Data streams out from FFB Pedal, one for joystick and one for comunicaiton with simhub. FFB pedal provide serval connection type for both streams.<br>
 # Comunicaiton with Simhub<br>
 The effect, config setting and other function was trigger or sending by simhub. The table below compare the connect type.<br>
-|             |USB connection                       |Wireless Joystick recevier                     |
+|             |USB connection                       |Wireless Bridge and Joystick recevier                     |
 |:-------------------------:|:-------------------------:|:-------------------------:|
 | Wired | Yes|Wired with Bridge, Bridge transfer data into wireless|
 | Data transfer | Full|Only Dap_action, Dap_config, Dap_basic_state, Dap_extend_state and error code|
