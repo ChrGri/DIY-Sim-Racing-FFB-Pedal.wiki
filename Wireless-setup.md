@@ -76,3 +76,23 @@ The wireless technology used for this feature is ESPNow, a capability of the ESP
 | 111        | ESPNow action payload type error                  |
 | 112        | ESPNow action version error                       |
 | 113        | ESPNow action CRC error                           |
+## Bridge connect LED status - Waveshare ESP32S3 N8R8 board
+
+| Color       |  Connected status                                |
+| -----------:|:-------------------------                        |
+| White       | no Pedal connected                               |
+| Red         | Clutch connected                                 | 
+| Orange      | Brake connected                                  |
+| Cyan        | Clutch and Brake connected                       |
+| Yellow      | Throttle connected                               |
+| Blue        | Clutch and Throttle connected                    |
+| Green       | Brake and Throttle connected                     |
+| Purple      | Clutch, Brake and Throttle connected             |
+| Flashing Red| Bridge in pairing mode                           |
+
+## Bridge connect LED status - Custom Dongle
+
+| Color       |  Connected status                                |
+| -----------:|:-------------------------                        |
+| White       | no Pedal connected                               |
+| Red         | Pedal connected                                  | 
