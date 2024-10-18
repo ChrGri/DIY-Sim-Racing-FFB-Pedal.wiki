@@ -54,3 +54,6 @@ Next, buy the parts, print the parts or both and finish the mechanical build of 
 
 ## Connect your pedal
 Finally, you will need to connect your pedal to SimHub, send a configuration and tune the pedal settings. Finally, remember to enjoy it!
+
+## Complete the pedal
+Follow this [guide](https://github.com/ChrGri/DIY-Sim-Racing-FFB-Pedal/wiki/Complete-the-software).
