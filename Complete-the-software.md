@@ -1,3 +1,12 @@
+# Check if iSV57 was detected
+1. Open the Simhub plugin
+2. Connect to the COM port of your pedal <br>
+![image](https://github.com/user-attachments/assets/cfb947d1-3bbc-4781-9ef0-04e607c17720)
+3. Open advanced mode <br>
+![image](https://github.com/user-attachments/assets/58087f71-16e3-44ad-8131-7737ff9aeb38)
+4. Check the serial log on the right hand side. It should say that "iSV57 found: 1" during pedal boot. Otherwise check the servo wiring.
+
+
 # Check loadcell polarity
 Once the pedal succesfully homed, it should be able to move under pressure. Slightly press on the pedal faceplate to verify. If it's not reacting, slightly pull on the pedal faceplate. If its moving now, go to the Simhub plugin, enable "reverse LC reading" and restart the pedal.
 
@@ -39,4 +48,4 @@ The ESP assumes 2mV/V input/output gain. You can calibrate the loadcell as shown
 ![image](https://github.com/user-attachments/assets/8ea9f253-83c8-4840-a713-80b1f7dcf610)
 
 
-# Check if iSV57 was detected
+
