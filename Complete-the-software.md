@@ -1,3 +1,6 @@
+# Disable Arduino plugin port scanning
+See [this](https://github.com/ChrGri/DIY-Sim-Racing-FFB-Pedal?tab=readme-ov-file#the-com-port-showed-access-denied-or-can-not-connect).
+
 # Check if iSV57 was detected
 1. Open the Simhub plugin
 2. Connect to the COM port of your pedal <br>
