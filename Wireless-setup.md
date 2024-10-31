@@ -1,44 +1,48 @@
-The wireless setup is a new way to connect pedals that's simple to configure, requires the fewest cables and can also the the easiest way to connect your pedal(s). Requires any control board, although gilphilbert's PCBA is the easiest option due to it's pedal configuration switches. Wireless connectivity is possible due to a Wireless Controller that connects to the pedals and provides a Joystick device for Windows with each pedal represented by different axes.
+The wireless setup is a new way to connect pedals that's simple to configure, requires the fewest cables and can also be the easiest way to connect your pedal(s). All control boards are wireless capable, although gilphilbert's PCBA is the easiest option as it features pedal assignment switches. Wireless connectivity leverages a USB-connected Wireless Controller that provides connectivity to the pedals and provides a Joystick device for Windows, with each pedal represented by different axes.
 
 # Architecture
 <img src="https://github.com/ChrGri/DIY-Sim-Racing-FFB-Pedal/blob/0e9bf3d31d0101a9094c2462bcd1def5f8434004/Images/wikipage/wiki-connection-wireless.png" Width="900">
 
-The parts you will need are simply the pedal(s) and a wireless controller. The wireless controller (or Bridge) is a small device that plugs into your PC and provides a way for your PC to access the pedals over a wireless connection. The currently supported devices for the wireless controller are
+The parts you will need are simply the pedal(s) and a wireless controller. The wireless controller (or "Bridge") is a small device that plugs into your PC and provides a way for your PC to access the pedals over a wireless connection. The currently supported devices for the wireless controller are
 * [ESP32-S3-Dev-Kit](https://www.amazon.com/Teyleten-Robot-ESP32-S3-DevKitC-1-N8R2-Development-Integrates/dp/B0B6HT7V7P/ref=sr_1_3?crid=14R97F7UFQ5U4&dib=eyJ2IjoiMSJ9.bSDexkNK9M_p6SlxxE_YWop0lmf77puEbw0YKPaj9NidNWVMcRCeWCV71YvL_iPc_5QfyM2auIfjcbudNAbEUNZ72AooVcEi59kggFPWhutLAADbZV7FC00DfydbFTZK5idccyr7jD3qRjykfHAaJ-l8hePRfyOt0qsN1pztRZleVuDw09jSLmG3WnwM6lht1wBpz5Xvh3pCFFpdsHB8KlbUFQUKmhQesA3TLWS1LXc._pmcJLM_RVh2VEpiOJex8dTcCsyBGbW5kRlwz5KaL9U&dib_tag=se&keywords=ESP32S3&qid=1726098112&sprefix=esp32s3%2Caps%2C275&sr=8-3)
 * [WaveShare ESP32-S3 N8R8 module](https://www.waveshare.com/esp32-s3-dev-kit-n8r8.htm)
-* Custom USB dongle with ESP32S3 on board (in development)
+* Custom USB dongle with ESP32S3 on board (currently in development)
 
 # Pedal Assignment
 Wireless is enabled on the Control Board once the pedal has been assigned a function (throttle, brake or clutch)
 
-## Software Pedal Assignment
-The V3, V4 and SpeedCrafter control boards can only have their pedal *assignment* over **USB connection** and require a pedal config to be sent to the pedal to enable wireless
-Once the pedal assignment is complete, please restart the pedal to enable wireless connectivity
-
-> [!IMPORTANT]
-> When using Software Pedal Assignment, is necessary to reapply the assignment over USB after every firmware update
-
-## Hardware Pedal Assignment<br>
-gilphilbert's board has built-in hardware switches that set pedal assignment. The switch settings for each mode are printed on the back of the PCB but are also included below for reference.
+## Hardware Pedal Assignment
+gilphilbert's control board has built-in hardware switches that set pedal assignment. The switch settings for each mode are printed on the back of the PCB but are also included below for reference. Set the switches to the pedal type you want the pedal to be.
 
 <img src="https://github.com/gilphilbert/DIY-Sim-Racing-FFB-Pedal-PCBs/blob/934762f1001fb8df7ee8210cee5c6b8157283729/images/usage/setting-pedal-type.png" Width="300">
 
 > [!TIP]
-> Hardware Assignment only needs to be set once and will be retained after a firmware update. Hardware Assignment does not need to be changed or reapplied after a firmware update
+> Hardware assignment does not need to be changed or reapplied after a firmware update
 
-# Pairing<br>
+## Software Pedal Assignment
+The V3, V4 and SpeedCrafter control boards must have their pedal assignment over the USB connection, and requires a pedal config to be sent to the pedal to enable wireless:
+- Connect the pedal via USB and connect from the DIY FFB Pedal Plugin
+- In the SimHub plugin, assign the pedal a function (throttle, brake, or clutch)
+- Click "Send config to to pedal"
+- Click "Reboot pedal" or manually cycle power to the pedal
+- Disconnect the USB cable and change the pedal setting in the plugin to "Wireless connection"
+
+> [!IMPORTANT]
+> When using Software Pedal Assignment, is necessary to reapply the assignment over USB after every firmware update
+
+# Pairing
 ## Software Pairing Mode
-Connect **Bridge** and **Pedals** vias usb with simhub plugin, then press the **Enable Pairing Mode** button to enable Pair mode on Pedals and Bridge.<br>
+Connect **Bridge** and **Pedals** vias usb with simhub plugin, then press the **Enable Pairing Mode** button to enable Pair mode on Pedals and Bridge
+
 ## Hardware Pairing Mode
-Press the **Boot button** on the **Pedal Control board** and **Bridge** to enable the pairing mode.<br>
-<br>
-Both of software or Hardware Pairing procedure only apply once to keep the mac address in EEPROM.<br>
-Please note, after pairing the restart is needed.<br>
-if you change the control board or add new device into pairing, please enable pairing procedure again.<br>
+Press the **Boot button** on the **Pedal Control board** and **Bridge** to enable the pairing mode
+Both of software or Hardware Pairing procedure only apply once to keep the mac address in EEPROM
+Please note, after pairing the restart is needed
+if you change the control board or add new device into pairing, please enable pairing procedure again
 > [!IMPORTANT]
 > All devices should restart after pairing done.
 
-# Connecting the Wireless Controller to Simhub<br>
+# Connecting the Wireless Controller to Simhub
 <img src="https://github.com/ChrGri/DIY-Sim-Racing-FFB-Pedal/blob/0e9bf3d31d0101a9094c2462bcd1def5f8434004/Images/wikipage/wiki-connection-wireless-setting.png" Width="300">
 
 * Plugin the Wireless Controller (whichever board you selected). For boards with two USB-C ports, make sure to plug both ports into your PC.
