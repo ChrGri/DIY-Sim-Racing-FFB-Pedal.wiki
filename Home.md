@@ -49,11 +49,14 @@ This board is also part of ChrGri's repo and is fundamentally the same as the V3
 [Link](https://github.com/gilphilbert/DIY-Sim-Racing-FFB-Pedal-PCBs)<br>
 Unlike the V3 and V4 boards, the Control Board is a completely custom board designed specifically for the force feedback pedal. It doesn't leverage any devkits and requires little-to-no soldering which greatly reduces the chances of issues during assembly. Since the ADS1256 is connected directly to the PCB, it also provides a more consistent connection to the loadcell, which is very sensitive, improving the experience when using the pedal. It's also much smaller and, like the V4 board, can support both native USB connection and wireless. When used for wireless, this board features switches for pedal type (throttle, brake and clutch) which makes configuration much easier.
 
-## Build your pedal
-Next, buy the parts, print the parts or both and finish the mechanical build of your pedal. This will include some of the electronics, such as the servo and loadcell. Before you install the control boards into the pedal, you will need to [Flashing-firmware](https://github.com/ChrGri/DIY-Sim-Racing-FFB-Pedal/wiki/Flashing-firmware) (and Wireless Bridge firmware, if required) then make sure you test your electronics. Electronics setup and testing is covered in [Electronics Setup](https://github.com/ChrGri/DIY-Sim-Racing-FFB-Pedal/wiki/Electronics-setup).
-
-## Connect your pedal
-Finally, you will need to connect your pedal to SimHub, send a configuration and tune the pedal settings. Finally, remember to enjoy it!
-
-## Complete the pedal
-Follow this [guide](https://github.com/ChrGri/DIY-Sim-Racing-FFB-Pedal/wiki/Complete-the-software).
+## Pedal building steps
+Now you've settled on a hardware design and you know which PCBs you're using, these are the steps to get everything assembled and working.
+### 1. Hardware
+Next, buy the parts, print the parts (or both!) and finish the mechanical build of your pedal. This will include the electro-mechanical components (the servo and loadcell).
+### 2. Flash the firmware 
+Before you install the PCBs into the pedal, you will need to [Flashing-firmware](https://github.com/ChrGri/DIY-Sim-Racing-FFB-Pedal/wiki/Flashing-firmware) (and Wireless Bridge firmware, if required)
+### 3. Electronics
+Now make sure you test your electronics! Electronics setup and testing is covered in [Electronics Setup](https://github.com/ChrGri/DIY-Sim-Racing-FFB-Pedal/wiki/Electronics-setup) and includes troubleshooting steps.
+### 4. Software setup
+Get your machine ready to connect to your new pedal(s) by [following this guide](https://github.com/ChrGri/DIY-Sim-Racing-FFB-Pedal/wiki/Complete-the-software).
+### 5. Enjoy!
