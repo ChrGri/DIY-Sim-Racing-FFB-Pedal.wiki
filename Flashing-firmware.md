@@ -1,15 +1,3 @@
-# Firmware
-Each board has a microcontroller from the ESP32 family. These microcontrollers must be programmed with software so they know what to do, this is called flashing the firmware. Below is a table of the different boards and the firmware needed to make them work.
-
-| Board                    | Binary file archive         | Description                                                    |
-|:-------------------------|:----------------------------|:---------------------------------------------------------------|
-| V3 Control PCB           | esp32_0.zip                 | Modular control PCB with ESP32 module board                    |
-| V4 Control PCB           | esp32s3.zip                 | Modular control PCB with ESP32-S3 module board                 |
-| Gilphilbert v1.x control board [Link](https://github.com/gilphilbert/DIY-Sim-Racing-FFB-Pedal-PCBs/tree/main)| esp32s3-gilphilbert.zip     | Custom control PCBA created by Gilphilbert                      |
-| Speedcrafter control PCB | esp32_speedcrafter.zip      | Custom control PCB created by SpeedcrafterVersion, Version 1.4 |                                            
-| Wireless bridge [Link](https://github.com/ChrGri/DIY-Sim-Racing-FFB-Pedal/wiki/Wireless-setup#architecture)      | esp32s3_Bridge_With_Joy.zip | Wireless Bridge                                           |
-| Analogout_SC_D15 shield [Link](https://github.com/ChrGri/DIY-Sim-Racing-FFB-Pedal-Mechanical-Design/tree/main/Wiring/ESP32_analog_SC_D15_shield)  | esp32_analogout_SC_D15.zip  | Connect analog input to Simucube wheelbase D15 port            |
-
 # Flashing the firmware
 
 ## Install ESP32 driver
@@ -40,6 +28,19 @@ The drivers can be found [here](https://www.silabs.com/developers/usb-to-uart-br
 
 > [!TIP]
 > Unless you need access to a newer feature, or you're testing a new feature, we strongly suggest you run a Release Package of the firmware (`Release_Package_vX`) and not one of the development packages
+
+## Selecting firmware versions
+Each board has a microcontroller from the ESP32 family. These microcontrollers must be programmed with software so they know what to do, this is called flashing the firmware. Below is a table of the different boards and the firmware needed to make them work.
+
+| Board                    | Binary file archive         | Description                                                    |
+|:-------------------------|:----------------------------|:---------------------------------------------------------------|
+| V3 Control PCB           | esp32_0.zip                 | Modular control PCB with ESP32 module board                    |
+| V4 Control PCB           | esp32s3.zip                 | Modular control PCB with ESP32-S3 module board                 |
+| Gilphilbert v1.x control board [Link](https://github.com/gilphilbert/DIY-Sim-Racing-FFB-Pedal-PCBs/tree/main)| esp32s3-gilphilbert.zip     | Custom control PCBA created by Gilphilbert                      |
+| Speedcrafter control PCB | esp32_speedcrafter.zip      | Custom control PCB created by SpeedcrafterVersion, Version 1.4 |                                            
+| Wireless bridge [Link](https://github.com/ChrGri/DIY-Sim-Racing-FFB-Pedal/wiki/Wireless-setup#architecture)      | esp32s3_Bridge_With_Joy.zip | Wireless Bridge                                           |
+| Analogout_SC_D15 shield [Link](https://github.com/ChrGri/DIY-Sim-Racing-FFB-Pedal-Mechanical-Design/tree/main/Wiring/ESP32_analog_SC_D15_shield)  | esp32_analogout_SC_D15.zip  | Connect analog input to Simucube wheelbase D15 port            |
+
 
 ## Flash prebuilt binaries via web flasher
 The firmware is available under [Releases](https://github.com/ChrGri/DIY-Sim-Racing-FFB-Pedal/releases). The easiest way to flash the firmware is to use the [ESP webflasher](https://esp.huhn.me/). If that's not available, there is [another webflasher](https://nabucasa.github.io/esp-web-flasher/). You will need to know the location to flash each firmware component to.
