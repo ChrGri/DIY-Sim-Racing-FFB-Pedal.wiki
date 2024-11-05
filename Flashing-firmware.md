@@ -13,7 +13,7 @@ The drivers can be found [here](https://www.silabs.com/developers/usb-to-uart-br
 > [!WARNING]
 > The v1.x Control Boards will not automatically enter flash mode once they have firmware installed, so you must do this manually. Don't worry, it's dead-easy, simply start with the board unplugged, hold down the `BOOT` button and plug in the board. It's now in flash mode.
 
-- Open the web-based Flashing Tool (https://gilphilbert.github.io/pedal-flasher/)[gilphilbert.github.io/pedal-flasher/] and click on the "CONNECT" button
+- Open the web-based Flashing Tool (https://gilphilbert.github.io/pedal-flasher/) and click on the "CONNECT" button
 - A list of serial ports will open, select the port for your device and click "Connect"
 - Below you will see a few options
   - We recommend flashing firmware from the Stable channel unless you need a newer version for a specific reason
