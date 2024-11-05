@@ -34,7 +34,7 @@ The drivers can be found [here](https://www.silabs.com/developers/usb-to-uart-br
 - Your board is now ready to use!
 
 
-## Flashing the firmware manually (legacy)
+# Flashing the firmware manually (legacy)
 > [!IMPORTANT]
 > It's strongly recommended to use prebuilt firmware from the main releases on this repo. Building the firmware yourself is more complicated and, unless you need to implement a new feature, unnecessary
 
