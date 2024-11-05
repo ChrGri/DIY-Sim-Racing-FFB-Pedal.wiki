@@ -18,7 +18,23 @@ Each board has a microcontroller from the ESP32 family. These microcontrollers m
 
 The drivers can be found [here](https://www.silabs.com/developers/usb-to-uart-bridge-vcp-drivers)
 
-## Flashing the firmware
+## DIY FFB Flash Tool
+> [!TIP]
+> It's recommended to use the automated Web Flash Tool as it will automatically download the correct version and flash the board for you. It eliminates flashing errors as it downloads the correct files and flashes them to the correct locations.
+
+> [!WARNING]
+> The v1.x Control Boards will not automatically enter flash mode once they have firmware installed, so you must do this manually. Don't worry, it's dead-easy, simply start with the board unplugged, hold down the `BOOT` button and plug in the board. It's now in flash mode.
+
+- Open the web-based Flashing Tool (https://gilphilbert.github.io/pedal-flasher/)[gilphilbert.github.io/pedal-flasher/] and click on the "CONNECT" button
+- A list of serial ports will open, select the port for your device and click "Connect"
+- Below you will see a few options
+  - We recommend flashing firmware from the Stable channel unless you need a newer version for a specific reason
+  - Select the board you're using from the dropdown box. Some firmware options will be disabled, these are not designed for the controller on your board
+- Click "FLASH FIRMWARE" to install the firmware to your board
+- Your board is now ready to use!
+
+
+## Flashing the firmware manually (legacy)
 > [!IMPORTANT]
 > It's strongly recommended to use prebuilt firmware from the main releases on this repo. Building the firmware yourself is more complicated and, unless you need to implement a new feature, unnecessary
 
