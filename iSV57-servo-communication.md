@@ -27,4 +27,4 @@ The picture was taken in sigrok, where the modbus decoder was selected with the 
 ![image](https://github.com/user-attachments/assets/9c5a5b11-652d-41c5-a894-06393d5601b8)
 
 With some knowledge about the data structure and the register addresses, the numbers can be interpreted like such <br>
-![image](https://github.com/user-attachments/assets/13150b31-e44f-4813-be5f-450f72c0d7e8)
+![image](https://github.com/user-attachments/assets/817dd144-1f71-4887-8d64-b8400785976f)
