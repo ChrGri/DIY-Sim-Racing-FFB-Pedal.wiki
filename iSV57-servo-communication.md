@@ -1,4 +1,21 @@
+# Port overview
+The iSV57 features multiple ports, each with a dedicated function. 
+
+![image](https://github.com/user-attachments/assets/2d292eaf-2b05-42e5-8dc8-486cabdc5997)
+
+# Voltage port
+Via this port, the servo is provided with DC power. It's recommended to use 36V.
+
 # Step/Dir port
+A step-dir interface (short for "step and direction interface") is a simple control method for motion control systems, often used in applications like stepper motors, servo motors, and CNC machinery. It involves two signals:
+
+Step: A pulse signal that increments or decrements the position of the motor. Each pulse moves the motor a set distance, effectively controlling its position.
+
+Direction: A binary signal (high or low) that dictates the motor’s movement direction, such as clockwise or counterclockwise.
+
+With a step-dir interface, controllers can achieve precise position control with minimal wiring, making it popular for applications requiring accuracy and ease of integration.
+
+
 
 # RS232 port (config/debug port)
 On the topside of the iSV57 servo, the RS232 port can be found, over which the ESP can obtain servo states and parameterize its settings.
