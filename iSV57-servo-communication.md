@@ -1,5 +1,5 @@
 # Port overview
-The iSV57 features multiple ports, each with a dedicated function. 
+The iSV57 features multiple interfaces, each with a dedicated function. 
 
 ![image](https://github.com/user-attachments/assets/2d292eaf-2b05-42e5-8dc8-486cabdc5997)
 
@@ -19,8 +19,6 @@ With a step-dir interface, controllers can achieve precise position control with
 
 # RS232 port (config/debug port)
 On the topside of the iSV57 servo, the RS232 port can be found, over which the ESP can obtain servo states and parameterize its settings.
-
-![image](https://github.com/user-attachments/assets/2d292eaf-2b05-42e5-8dc8-486cabdc5997)
 
 To communicate with the servo via the RS232 port, the communication structure was reverse engineered.
 
