@@ -9,19 +9,25 @@ To communicate with the servo via the RS232 port, the communication structure wa
 
 
 ## Analog signal
-The picture below shows the voltage over time of the servos Rx (channel 1) and Tx (channel 2) ports, probed while the ESP was connected <br>
-![image](https://github.com/user-attachments/assets/7a160dea-f1a6-49d5-b5f2-bdfba8b0a451)
-The osciloscopes settings are: <br>
-5V/div<br>
-5ms/div
 
-One can see, that the channels have low levels of -5V and high levelsd of +5V.
+### Capture between PC and iSV57
+The picture below shows a trace taken with an [Hantek 6022BE](https://www.amazon.de/Hantek-6022BE-2-Kanal-USB-Digital-Speicher-Oszilloskop-20-MHz-PC-basiert/dp/B015XTOOKY) oscilloscope. The iSV57 was connected to the Stepperonline application in monitoring mode.  <br>
+![20241109_212842](https://github.com/user-attachments/assets/52cb4fcd-1676-4ded-ae42-cb63621ac94a)
+
+Channel 1 & 2 of the oscilloscope were connected to the servos Rx and Tx port. The PCs sends a request (to the servos Rx channel) and the servo respons shortly after (on the Tx channel). The logic levels on both channels were -5V for low state and +5V for high state. The time between the channel 1 burst end and start of the response burst on channel 2 is approximately 2.5ms on average.
+
+
+### Capture between ESP and iSV57
+Similarly, the channel can be probed, when the iSV57 is connected to the ESP. Again, channel 1 & 2 of the oscilloscope were connected to the servos Rx and Tx port and an exemplary trace is depicted below <br>
+![image](https://github.com/user-attachments/assets/7a160dea-f1a6-49d5-b5f2-bdfba8b0a451)
+
+The voltage levels for low/high are -5V/+5V too.
 The latency between the end of a hosts Tx burst (channel 1) and the start of the clients burst (channel 2) was up to 3.5ms. 
 
 ## Digital signal
-The analog signals form a serial communication, which can be analyzed and decoded with, e.g. [sigrok](https://sigrok.org/wiki/Main_Page).
+Above, the analog signals of the RS232 port have been analyzed. To obtain human readable information from the analog signals, first the analog signal needs to be converted into a digital serial signal, e.g. with [sigrok](https://sigrok.org/wiki/Main_Page). 
 
-An example of the decoded bursts is shown below <br>
+The analog signal follows the modbus protocol and can be decoded as such. An example of the decoded bursts is shown below <br>
 ![image](https://github.com/user-attachments/assets/912fbb8b-cc35-4a0b-9c42-5554b1deef0d)
 The picture was taken in sigrok, where the modbus decoder was selected with the setting as shown below <br>
 ![image](https://github.com/user-attachments/assets/9c5a5b11-652d-41c5-a894-06393d5601b8)
