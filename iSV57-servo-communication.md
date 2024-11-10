@@ -3,7 +3,7 @@ The iSV57 features multiple interfaces, each with a dedicated function.
 
 ![image](https://github.com/user-attachments/assets/2d292eaf-2b05-42e5-8dc8-486cabdc5997)
 
-# Voltage port
+# Power port
 Via this port, the servo is provided with DC power. It's recommended to use 36V.
 
 # Step/Dir port
