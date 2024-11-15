@@ -2,7 +2,7 @@
 There are 2 Data streams out from FFB Pedal, one for joystick and one for comunicaiton with simhub. FFB pedal provide serval connection type for both streams.<br>
 # Comunicaiton with Simhub<br>
 The effect, config setting and other function was trigger or sending by simhub. The table below compare the connect type.<br>
-|             |USB connection                       |Wireless Bridge and Joystick recevier                     |
+|             |USB connection                       |Wireless Bridge                     |
 |:-------------------------:|:-------------------------:|:-------------------------:|
 | Wired | Yes|Wired with Bridge, Bridge transfer data into wireless|
 | Data transfer | Full|Only Dap_action, Dap_config, Dap_basic_state, Dap_extend_state and error code|
@@ -11,7 +11,7 @@ The effect, config setting and other function was trigger or sending by simhub. 
 
 # Joystick data output
 FFB Pedal provide serval joystick output, the table below compared each with critirea.
-|             |Bluetooth joystick                       |ESP32S3 HID          |Vjoy                 |Analogout SC D15 Shield|Joystick recevier|
+|             |Bluetooth joystick                       |ESP32S3 HID          |Vjoy                 |Analogout SC D15 Shield|Bridge|
 |:-------------------------:|:-------------------------:|:---------------------:|:---------------------:|:-------------------------:|:-------------------------:|
 | Connection | Wireless(only on ESP32)|ESP32S3 USB|USB|Wireless|Wireless|
 | update Rate | <2ms|<2ms|16ms|<2ms|<2ms|
