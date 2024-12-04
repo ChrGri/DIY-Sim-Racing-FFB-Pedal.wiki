@@ -30,18 +30,6 @@ The V3, V4 and SpeedCrafter control boards must have their pedal assignment over
 > [!IMPORTANT]
 > When using Software Pedal Assignment, is necessary to reapply the assignment over USB after every firmware update
 
-# Pairing
-## Software Pairing Mode
-Connect **Bridge** and **Pedals** vias usb with simhub plugin, then press the **Enable Pairing Mode** button to enable Pair mode on Pedals and Bridge
-
-## Hardware Pairing Mode
-Press the **Boot button** on the **Pedal Control board** and **Bridge** to enable the pairing mode
-Both of software or Hardware Pairing procedure only apply once to keep the mac address in EEPROM
-Please note, after pairing the restart is needed
-if you change the control board or add new device into pairing, please enable pairing procedure again
-> [!IMPORTANT]
-> All devices should restart after pairing done.
-
 # Connecting the Wireless Controller to Simhub
 <img src="https://github.com/ChrGri/DIY-Sim-Racing-FFB-Pedal/blob/0e9bf3d31d0101a9094c2462bcd1def5f8434004/Images/wikipage/wiki-connection-wireless-setting.png" Width="300">
 
