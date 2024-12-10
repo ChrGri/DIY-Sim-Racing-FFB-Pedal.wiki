@@ -34,8 +34,8 @@ The V3, V4 and SpeedCrafter control boards must have their pedal assignment over
 <img src="https://github.com/ChrGri/DIY-Sim-Racing-FFB-Pedal/blob/0e9bf3d31d0101a9094c2462bcd1def5f8434004/Images/wikipage/wiki-connection-wireless-setting.png" Width="300">
 
 * Plugin the Wireless Controller (whichever board you selected). For boards with two USB-C ports, make sure to plug both ports into your PC.
-* Open the the SimHub DIY FFB Dashboard and enable Advanced Mode
-* Open the Wireless tab in the advanced area below
+* Open the the SimHub DIY FFB Dashboard and enable Advanced Mode in System Tab
+* Switch to System tab
 * Connect to the COM port of the Wireless Controllaer (should display as a CH3434 Enhanced Serial Device)
 * You can have the plugin automatically connect to the Wireless Controller when SimHub starts by enabling the "Auto Connect to Bridge" option
 * Make sure you enable "Wireless Sync to Pedal" for each pedal that you have connected. Enabling this option will tell the plugin to connect to the pedal through the Wireless Controller and not directly to the pedal over serial.
