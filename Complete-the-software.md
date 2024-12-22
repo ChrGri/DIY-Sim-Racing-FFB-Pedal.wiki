@@ -52,8 +52,8 @@ The ESP assumes 2mV/V input/output gain. You can calibrate the loadcell as shown
 
 
 
-# Disable Windows USB energy settings
-1. Disable USB Selective Suspend in Power Options
+# Windows USB energy settings
+## Disable USB Selective Suspend in Power Options
 - Open Power Options:
 - Right-click the Start button and select Power Options.
 - Alternatively, go to Settings > System > Power & sleep and click on Additional power settings.
@@ -70,3 +70,16 @@ The ESP assumes 2mV/V input/output gain. You can calibrate the loadcell as shown
 ![image](https://github.com/user-attachments/assets/f45b6bb2-bf5f-4d95-807a-fb53e32b293c)
 
 
+## Prevent Power Management for Specific USB Devices
+1. Open Device Manager:
+- Press Win + X and select Device Manager.
+
+2. Locate the USB Device:
+- Expand Universal Serial Bus controllers or the category of the specific device (e.g., Human Interface Devices for keyboards/mice).
+
+3. Change Power Management Settings:
+- Right-click the device, select Properties.
+- Go to the Power Management tab.
+- Uncheck Allow the computer to turn off this device to save power.
+- Click OK.
+- Repeat this for each USB device you want to prevent from entering power-saving mode.
