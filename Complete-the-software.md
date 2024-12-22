@@ -52,3 +52,21 @@ The ESP assumes 2mV/V input/output gain. You can calibrate the loadcell as shown
 
 
 
+# Disable Windows USB energy settings
+1. Disable USB Selective Suspend in Power Options
+- Open Power Options:
+- Right-click the Start button and select Power Options.
+- Alternatively, go to Settings > System > Power & sleep and click on Additional power settings.
+
+2. Change Plan Settings:
+- Click Change plan settings next to your active power plan.
+- Click Change advanced power settings.
+
+3. Modify USB Selective Suspend Settings:
+- In the Advanced settings window, expand USB settings > USB selective suspend setting.
+- Set both On battery and Plugged in to Disabled.
+- Click Apply and then OK.
+
+![image](https://github.com/user-attachments/assets/f45b6bb2-bf5f-4d95-807a-fb53e32b293c)
+
+
