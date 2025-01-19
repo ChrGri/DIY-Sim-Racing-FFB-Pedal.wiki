@@ -12,10 +12,14 @@ The parts you will need are simply the pedal(s) and a wireless controller. The w
 Wireless is enabled on the Control Board once the pedal has been assigned a function (throttle, brake or clutch)
 
 ## Hardware Pedal Assignment
-gilphilbert's control board has built-in hardware switches that set pedal assignment. The switch settings for each mode are printed on the back of the PCB but are also included below for reference. Set the switches to the pedal type you want the pedal to be.
-
-<img src="https://github.com/gilphilbert/DIY-Sim-Racing-FFB-Pedal-PCBs/blob/934762f1001fb8df7ee8210cee5c6b8157283729/images/usage/setting-pedal-type.png" Width="300">
-
+gilphilbert's control board has built-in hardware switches that set pedal assignment. The switch settings for each mode are printed on the back of the PCB but are also included below for reference. Set the switches to the pedal type you want the pedal to be.<br>
+For Gilphilbert PCBA V1.2 user:
+| Role | Dip-1| Dip-2 |
+|:-----:|:----:|:-------:|
+|Clutch|on|on|
+|Brake|off|on|
+|Throttle|on|off|
+|none|off|off|
 > [!TIP]
 > Hardware assignment does not need to be changed or reapplied after a firmware update
 
