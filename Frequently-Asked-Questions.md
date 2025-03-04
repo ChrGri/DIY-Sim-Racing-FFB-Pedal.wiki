@@ -8,3 +8,6 @@ First of all, don't panic! You can't "brick" the pedal, so you can fix it for su
 - Bad soldering joints
 - [Incorrect wiring](https://github.com/ChrGri/DIY-Sim-Racing-FFB-Pedal/wiki/Electronics-setup)
 - [Flashing with the wrong addresses](https://github.com/ChrGri/DIY-Sim-Racing-FFB-Pedal/wiki/Flashing-firmware#flash-prebuilt-binaries-via-web-flasher)
+
+## Could I use A, B, C, or D servo instead of ISV57T-130S?
+Yes, but you will need to modify the code to adjust the control loop yourself, as we do not provide support for this.
