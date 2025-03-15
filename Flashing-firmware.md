@@ -36,6 +36,7 @@ Each board has a microcontroller from the ESP32 family. These microcontrollers m
 |:-------------------------|:----------------------------|:---------------------------------------------------------------|
 | V3 Control PCB           | esp32_0.zip                 | Modular control PCB with ESP32 module board                    |
 | V4 Control PCB           | esp32s3.zip                 | Modular control PCB with ESP32-S3 module board                 |
+| V5 Control PCB           | esp32s3_V5.zip                 | Modular control PCB with ESP32-S3 module board.<br>There is no stable release yet, please flash with dev-build                |
 | Gilphilbert v1.x control board [Link](https://github.com/gilphilbert/DIY-Sim-Racing-FFB-Pedal-PCBs/tree/main)| esp32s3-gilphilbert.zip     | Custom control PCBA created by Gilphilbert                      |
 | Speedcrafter control PCB | esp32_speedcrafter.zip      | Custom control PCB created by SpeedcrafterVersion, Version 1.4 |                                            
 | Wireless bridge [Link](https://github.com/ChrGri/DIY-Sim-Racing-FFB-Pedal/wiki/Wireless-setup#architecture)      | esp32s3_Bridge_With_Joy.zip | Wireless Bridge                                           |
