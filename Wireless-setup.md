@@ -1,3 +1,5 @@
+**Please note Wireless connectivity is designed and optimized for use with a single set of pedals per room. If you have multiple sets in the same room, please use a USB connection to prevent interference.**
+
 The wireless setup is a new way to connect pedals that's simple to configure, requires the fewest cables and can also be the easiest way to connect your pedal(s). All control boards are wireless capable, although gilphilbert's PCBA is the easiest option as it features pedal assignment switches. Wireless connectivity leverages a USB-connected Wireless Controller that provides connectivity to the pedals and provides a Joystick device for Windows, with each pedal represented by different axes.
 
 # Architecture
