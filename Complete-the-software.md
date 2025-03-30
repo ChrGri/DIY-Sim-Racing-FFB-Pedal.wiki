@@ -1,5 +1,7 @@
-# Install the SimHub plugin
+# Install the Simhub plugin
 To install the plugin, simply copy the plugin DLL from the release (same as pedal firmware!) to your Simhub installation path, e.g. C:/programms (x86)/SimHub. 
+
+Restart Simhub afterwards to make it detect the plugin. If not shown automatically, go to Simhub settings and activate the "DIY FFB pedal" plugin.
 
 # Disable Arduino plugin port scanning
 See [this](https://github.com/ChrGri/DIY-Sim-Racing-FFB-Pedal?tab=readme-ov-file#the-com-port-showed-access-denied-or-can-not-connect).
