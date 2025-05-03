@@ -8,13 +8,16 @@ When enabled, the pedals will reset with the starting position half-way through 
 
 ## Steps
 * Open SimHub and open the FFB Pedal plugin
-* Enable the "Advanced" area of the plugin, then enable "Rudder"
-* The throttle and brake pedals will now sync wirelessly and reset to 50% of their travel as noted above
+* Navigatee to Rudder tab
+* Adjust the Rudder effects parameter for your intend
+* Enable Rudder, Plugin will send the rudder config to pedal
+* The pedals will now sync wirelessly and reset to 50% of their travel as noted above
+* For 3 pedal sets, system will default Throttle + Clutch as Rudder pedal.
 
 > [!TIP]
 > Since there is less travel for the pedals, you will also notice that they will feel "stiffer" as the force-travel curve is adjusted for the reduced range. It may feel odd at first if you are used to using the pedals for driving.
 
-<img src="https://github.com/ChrGri/DIY-Sim-Racing-FFB-Pedal/blob/9cd5ef84295401ed6c323a6f2d9885882ce1b8db/Images/wikipage/wiki-Rudder-1.png" width="200">
+<img src="https://github.com/ChrGri/DIY-Sim-Racing-FFB-Pedal/blob/a55a5114d42c9b90e550aa1148120d427c38a048/Images/wikipage/wiki-Rudder-1.png" width="500">
 
 # Recommended settings and limitations
 ## Match pedal configs
