@@ -333,6 +333,29 @@ $F_{s,x} = F_l \cos(\epsilon) = F_p \frac{\cos(\epsilon)}{\sin( \gamma )} \frac{
 The axial load is minimized, when $\gamma = \epsilon = 90^\circ$ and suggest to select a pedal geometry accordingly. However, 
 selecting $\epsilon = 90^\circ$ creates a singularity of the kinematic and thus would eliminate sled movement to be translated into pedal movement. In other words, the pedal movement will be slow. 
 
+
+In theory, this should give a maximum achievable pedal force of:<br>
+$F_{p,max} = F_{s,x} \frac{\sin( \gamma )}{\cos(\epsilon)} \frac{b_y}{(b_y + d_y)}$,
+substituded with the maximum axial force of a ISV57 130W and a 10mm pitch spindle of
+$F_{p,max} = \frac{ 2\pi 1.1\text{Nm} }{0.010\text{m}} 0.83 \frac{\sin( \gamma )}{\cos(\epsilon)} \frac{b_y}{(b_y + d_y)}$.
+
+The Simhub plugin was updated to show a live value of the maximum achievable pedal force, in my case 55kg, see <br>
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/4ce1097a-4461-4593-9a3e-e63245a39b14">, <br>
+caclulated with the formula from above. However, after reading the pedal states, an even higher maximum achievable pedal force of 88.62kg was observed, see <br>
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/de916856-248e-47b8-8415-98c4700030b7">.
+
+Similarly, for the other pedal, a maximum achievable pedal force of 52kg was predicted, see <br>
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/3b156473-bddb-45f9-9ce3-84bfc306d5bf">.<br>
+However, 83kg were observed, see <br>
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/809e088f-5eb7-4730-a5e1-6f30680741a8">.<br>
+
+All values indicate the maximum pedal force to be 1.6 times higher (89kg vs. 55kg and 83kg vs. 52kg) than the value estimated by the formula from above. The Simhub plugin was updated to consider the 1.6 correction factor now. Thus, if you are interested in experimenting with different pedal kinematics, the plugin or the formula can give you a rough idea of the maximum achievable pedal force. 
+
+
+
+
+
+
 ## Pedal angular velocity based on servo RPM
 The rate of change of the pedal angle can be derived from <br>
 $\frac{d \phi}{d t} = 
