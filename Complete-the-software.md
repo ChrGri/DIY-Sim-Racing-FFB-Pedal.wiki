@@ -4,7 +4,10 @@ To install the plugin, simply copy the plugin DLL from the release (same as peda
 Restart Simhub afterwards to make it detect the plugin. If not shown automatically, go to Simhub settings and activate the "DIY FFB pedal" plugin.
 
 # Disable Arduino plugin port scanning
-See [this](https://github.com/ChrGri/DIY-Sim-Racing-FFB-Pedal?tab=readme-ov-file#the-com-port-showed-access-denied-or-can-not-connect).
+When using SimHub with these control boards, the Arduino plugin may interfere with automatic connection to the pedals or bridge. To ensure stable communication, it's recommended to disable the plugin: <br>
+SimHub -> Add/Remove Features -> Uncheck "Arduino Support".
+
+When the Arduino plugin is needed for other devices, it's also possible to select "only scan selected ports" and making sure, that none of the pedal COM ports is selected.
 
 # Check if iSV57 was detected
 1. Open the Simhub plugin
