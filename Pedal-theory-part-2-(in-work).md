@@ -1,22 +1,26 @@
 # Dev section (in work)
 
-<img width="600" alt="image" src="https://github.com/user-attachments/assets/348dc83b-4a86-4a8b-8271-60a7089de0be">
+A kinetic model of the foot and pedal is depicted below <br>
+<img width="600" alt="image" src="https://github.com/user-attachments/assets/6a01f01a-09c1-4aee-8d4b-b0fa00557c51">
 
-$F_t - F_p - m_f \ddot x - b_f \dot x - k_f (x - x_t) = 0$
+We define: <br>
+$F_\text{u}$: Target force applied by the user  <br>
+$F_\text{p}$: Force induced by the pedal <br>
+$F_\text{f}$: Force induced by the pedal <br>
+$x$: horizontal position <br>
+$x_\text{u}$: offset target position <br>
+$m_\text{f}$: foot mass parameter <br>
+$b_\text{f}$: foot friction parameter <br>
+$k_\text{f}$: foot stiffness parameter <br>
+$x$: position of the foot or pedal<br>
+$x_\text{u}$: position induced by the user <br>
 
-$F_t$: Target force applied by the user 
 
-$F_p$: Force induced by the pedal
 
-$x$: horizontal position
 
-$x_t$: offset target position
-
-$m_f$: foot mass parameter
-
-$b_f$: foot friction parameter
-
-$k_f$: foot stiffness parameter
+Collecting all the forces gives us: <br>
+$F_\text{u} - F_\text{p} - F_\text{f} 
+= F_\text{u} - F_\text{p} - m_\text{f} \ddot x - b_\text{f} (\dot x - \dot x_\text{u}) - k_\text{f} (x - x_\text{u}) \overset{!}{=} 0$
 
 
 
