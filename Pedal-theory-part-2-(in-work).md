@@ -46,4 +46,10 @@ In the begining of the simulation, the pedal/foot is at 0m and 0N steady state. 
 The simulation takes into account the foot parameters $m_f$, $b_f$ and $k_f$ and the PI-parameters. Try playing around with the parameters to see how the impact the simulation. Especially adjusting the PI parameters might give you valuable insight in the tuning process of the real pedal. 
 
 
+## Open-loop behavior
+Assuming no feedback loop, meaning all PID parameters are zero, we can see the foot response model. The user applies some force, resulting in a compression of the foot. The foot spring model is gets loaded and the compression builds up over time. 
+
+## Closed-loop behavior
+
+
 
