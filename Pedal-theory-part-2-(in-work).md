@@ -1,6 +1,6 @@
 # Dev section (in work)
 
-![image](https://github.com/user-attachments/assets/348dc83b-4a86-4a8b-8271-60a7089de0be)
+<img width="600" alt="image" src="https://github.com/user-attachments/assets/348dc83b-4a86-4a8b-8271-60a7089de0be">
 
 $F_t - F_p - m_f \ddot x - b_f \dot x - k_f (x - x_t) = 0$
 
