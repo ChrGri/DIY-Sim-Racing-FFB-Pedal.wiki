@@ -33,7 +33,7 @@ The middle right plot shows the forces, whereas $F_{user}$ is the force intentio
 <img width="1200" alt="image" src="https://github.com/user-attachments/assets/d538f88f-e96a-47e3-883a-1a9010da85f9">
 
 
-In the begining of the simulation, the pedal/foot is at 0m and 0N steady state. After $0.2$s, the user applies a fixed foot presure of 500N, ultimately causing a position, velocity and acceleration change by the FFB pedal. 
+In the begining of the simulation, the pedal/foot is at 0m and 0N steady state. After 0.2s, the user applies a fixed foot presure of 500N, ultimately causing a position, velocity and acceleration change by the FFB pedal. 
 
 
 The simulation takes into account the foot parameters $m_f$, $b_f$ and $k_f$ and the PI-parameters. Try playing around with the parameters to see how the impact the simulation. Especially adjusting the PI parameters might give you valuable insight in the tuning process of the real pedal. 
