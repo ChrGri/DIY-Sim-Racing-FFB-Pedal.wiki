@@ -1,7 +1,8 @@
 # Dev section (in work)
 
 A kinetic model of the foot and pedal is depicted below <br>
-<img width="600" alt="image" src="https://github.com/user-attachments/assets/6a01f01a-09c1-4aee-8d4b-b0fa00557c51">
+<img width="600" alt="image" src="https://github.com/user-attachments/assets/306d053c-8b2b-4604-8dbf-b4db36faf164">
+
 
 The foot is modeled as a second order system. It has a mass $m_\text{f}$, a damping coefficient $b_\text{f}$ and a spring stiffness $k_\text{f}$.
 
