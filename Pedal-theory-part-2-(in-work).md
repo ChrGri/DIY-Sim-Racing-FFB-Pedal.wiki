@@ -1,10 +1,10 @@
 # Dev section (in work)
 
 A kinetic model of the foot and pedal is depicted below <br>
-<img width="600" alt="image" src="https://github.com/user-attachments/assets/306d053c-8b2b-4604-8dbf-b4db36faf164">
+<img width="600" alt="image" src="https://github.com/user-attachments/assets/401d1059-299b-4ba5-a5c0-04eac9fa3217">
 
 
-The foot is modeled as a second order system. It has a mass $m_\text{f}$, a damping coefficient $b_\text{f}$ and a spring stiffness $k_\text{f}$.
+The foot is modeled as a second order system. It has a mass $m_\text{f}$, a damping coefficient $b_\text{f}$ and a spring stiffness $k_\text{f}$. When the foot is compressed $(x_\text{u} - x) > 0$, $F_\text{f}$ points to the left, as indicated by the arrow. Similarly, when the compression is dynamic, $(\dot x_\text{u} - \dot x ) > 0$, the velocity depending damping force $F_\text{f}$ points to the left. The acceleration depending force points oposite the direction of $x$.
 
 In total, we define: <br>
 $F_\text{u}$: Target force applied by the user  <br>
