@@ -23,7 +23,7 @@ $x_\text{u}$: position induced by the user <br>
 
 Collecting all the forces gives us: <br>
 $F_\text{u} - F_\text{p} - F_\text{f} 
-= F_\text{u} - F_\text{p} - m_\text{f} \ddot x - b_\text{f} (\dot x - \dot x_\text{u}) - k_\text{f} (x - x_\text{u}) \overset{!}{=} 0$
+= F_\text{u} - F_\text{p} - m_\text{f} \ddot x - b_\text{f} (\dot x_\text{u} - \dot x) - k_\text{f} (x_\text{u} - x) \overset{!}{=} 0$
 
 
 The control-loop objective is to control the pedal position such, that (a) it follows the user defined force-travel curve and (b) the force response is fast, but does not start to oscillate.
