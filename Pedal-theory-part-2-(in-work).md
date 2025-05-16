@@ -1,10 +1,12 @@
 # Dev section (in work)
 
 A kinetic model of the foot and pedal is depicted below <br>
-<img width="600" alt="image" src="https://github.com/user-attachments/assets/401d1059-299b-4ba5-a5c0-04eac9fa3217">
+<img width="600" alt="image" src="https://github.com/user-attachments/assets/8c43405c-808b-4415-b1db-ebe9a59fe882">
 
 
-The foot is modeled as a second order system. It has a mass $m_\text{f}$, a damping coefficient $b_\text{f}$ and a spring stiffness $k_\text{f}$. When the foot is compressed $(x_\text{u} - x) > 0$, $F_\text{f}$ points to the left, as indicated by the arrow. Similarly, when the compression is dynamic, $(\dot x_\text{u} - \dot x ) > 0$, the velocity depending damping force $F_\text{f}$ points to the left. The acceleration depending force points oposite the direction of $x$.
+
+
+The foot is modeled as a second order system. It has two masses, $m_\text{f}$ and $m_\text{f2}$, a damping coefficient $b_\text{f}$ and a spring stiffness $k_\text{f}$. When the foot is compressed $(x_\text{u} - x) > 0$, $F_\text{f}$ points to the left, as indicated by the arrow. Similarly, when the compression is dynamic, $(\dot x_\text{u} - \dot x ) > 0$, the velocity depending damping force $F_\text{f}$ points to the left. The acceleration depending forces points oposite the direction of $x$ and $x_\text{u}$.
 
 In total, we define: <br>
 $F_\text{u}$: Target force applied by the user  <br>
@@ -13,6 +15,7 @@ $F_\text{f}$: Force induced by the pedal <br>
 $x$: horizontal position <br>
 $x_\text{u}$: offset target position <br>
 $m_\text{f}$: foot mass parameter <br>
+$m_\text{f2}$: second foot mass parameter <br>
 $b_\text{f}$: foot friction parameter <br>
 $k_\text{f}$: foot stiffness parameter <br>
 $x$: position of the foot or pedal<br>
@@ -22,8 +25,8 @@ $x_\text{u}$: position induced by the user <br>
 
 
 Collecting all the forces gives us: <br>
-$F_\text{u} - F_\text{p} - F_\text{f} 
-= F_\text{u} - F_\text{p} - m_\text{f} \ddot x - b_\text{f} (\dot x_\text{u} - \dot x) - k_\text{f} (x_\text{u} - x) \overset{!}{=} 0$
+$F_\text{u} - F_\text{p} - F_\text{f} - F_\text{f2} 
+= F_\text{u} - F_\text{p} - m_\text{f} \ddot x - b_\text{f} (\dot x_\text{u} - \dot x) - k_\text{f} (x_\text{u} - x) - m_\text{f2} \ddot x_\text{u} \overset{!}{=} 0$
 
 
 The control-loop objective is to control the pedal position such, that (a) it follows the user defined force-travel curve and (b) the force response is fast, but does not start to oscillate.
