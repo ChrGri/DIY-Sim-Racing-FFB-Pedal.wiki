@@ -1,8 +1,7 @@
 # Dev section (in work)
 
 A kinetic model of the foot and pedal is depicted below <br>
-<img width="600" alt="image" src="https://github.com/user-attachments/assets/8c43405c-808b-4415-b1db-ebe9a59fe882">
-
+<img width="600" alt="image" src="https://github.com/user-attachments/assets/fedb5c5d-ce27-44da-9e5e-b914d0474d3e">
 
 
 
