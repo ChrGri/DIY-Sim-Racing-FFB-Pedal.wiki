@@ -1,5 +1,6 @@
 # Dev section (in work)
 
+## Model 1:
 A kinetic model of the foot and pedal is depicted below <br>
 <img width="600" alt="image" src="https://github.com/user-attachments/assets/fedb5c5d-ce27-44da-9e5e-b914d0474d3e">
 
@@ -29,6 +30,15 @@ $F_\text{u} - F_\text{p} - F_\text{f} - F_\text{f2}
 
 
 The control-loop objective is to control the pedal position such, that (a) it follows the user defined force-travel curve and (b) the force response is fast, but does not start to oscillate.
+
+
+## Model 2:
+
+<img width="600" alt="image" src="https://github.com/user-attachments/assets/acedb270-a013-43a5-8cec-833f3348061e">
+
+$F_\text{u} - F_\text{a} - F_\text{v} - F_\text{x} 
+= F_\text{u}  - m_\text{a} \ddot x_\text{u} - b_\text{f} (\dot x_\text{u} - \dot x) - k_\text{f} (x_\text{u} - x) \overset{!}{=} 0$
+
 
 # Simulation
 A [Python script](https://github.com/ChrGri/DIY-Sim-Racing-FFB-Pedal/blob/develop/Validation/SimulatePedalResponse.py) to simulate the closed-loop response can be found here.
