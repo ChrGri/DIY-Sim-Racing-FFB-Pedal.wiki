@@ -44,6 +44,18 @@ $F_\text{u} - F_\text{a} - F_\text{v} - F_\text{x}
 
 <img width="600" alt="image" src="https://github.com/user-attachments/assets/ba84f9da-837a-45bf-ba99-8cf08b389214">
 
+Collecting all the forces gives:<br>
+$-F_\text{p} - m_\text{f} \ddot x - b_\text{f} (\dot x_\text{u} - \dot x) - k_\text{f} (x_\text{u} - x) \overset{!}{=} 0$.
+
+Solving for the pedal force: <br>
+$F_\text{p} = - m_\text{f} \ddot x - b_\text{f} (\dot x_\text{u} - \dot x) - k_\text{f} (x_\text{u} - x)$.
+
+For the sake of simplicity we set $\dot x_\text{u} = x_\text{u} = 0$, which gives <br>
+$F_\text{p} = - m_\text{f} \ddot x + b_\text{f} \dot x + k_\text{f} x$. 
+
+
+
+<img width="509" alt="image" src="https://github.com/ChrGri/DIY-Sim-Racing-FFB-Pedal/assets/21274895/3fc328fe-025d-4983-9c6e-6380e1345a98">
 
 
 # Simulation
