@@ -40,6 +40,12 @@ $F_\text{u} - F_\text{a} - F_\text{v} - F_\text{x}
 = F_\text{u}  - m_\text{a} \ddot x_\text{u} - b_\text{f} (\dot x_\text{u} - \dot x) - k_\text{f} (x_\text{u} - x) \overset{!}{=} 0$
 
 
+## Model 3:
+
+<img width="600" alt="image" src="https://github.com/user-attachments/assets/ba84f9da-837a-45bf-ba99-8cf08b389214">
+
+
+
 # Simulation
 A [Python script](https://github.com/ChrGri/DIY-Sim-Racing-FFB-Pedal/blob/develop/Validation/SimulatePedalResponse.py) to simulate the closed-loop response can be found here.
 
