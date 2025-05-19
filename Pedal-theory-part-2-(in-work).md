@@ -42,20 +42,22 @@ $F_\text{u} - F_\text{a} - F_\text{v} - F_\text{x}
 
 ## Model 3:
 
-<img width="600" alt="image" src="https://github.com/user-attachments/assets/ba84f9da-837a-45bf-ba99-8cf08b389214">
+<img width="600" alt="image" src="https://github.com/user-attachments/assets/ff2ce02f-e3c7-4f02-bfc2-8f3d10c3ca1e">
+
 
 Collecting all the forces gives:<br>
-$-F_\text{p} - m_\text{f} \ddot x - b_\text{f} (\dot x_\text{u} - \dot x) - k_\text{f} (x_\text{u} - x) \overset{!}{=} 0$.
+$-F_\text{p} - m_\text{f} \ddot x + b_\text{f} (\dot x_\text{u} - \dot x) + k_\text{f} (x_\text{u} - x) \overset{!}{=} 0$.
 
 Solving for the pedal force: <br>
-$F_\text{p} = - m_\text{f} \ddot x - b_\text{f} (\dot x_\text{u} - \dot x) - k_\text{f} (x_\text{u} - x)$.
+$F_\text{p} = - m_\text{f} \ddot x + b_\text{f} (\dot x_\text{u} - \dot x) + k_\text{f} (x_\text{u} - x)$.
 
 For the sake of simplicity we set $\dot x_\text{u} = x_\text{u} = 0$, which gives <br>
-$F_\text{p} = - m_\text{f} \ddot x + b_\text{f} \dot x + k_\text{f} x$. 
+$F_\text{p} = - m_\text{f} \ddot x - b_\text{f} \dot x - k_\text{f} x$. 
 
-
-
+The objective is to make the pedal force $F_\text{p}$ follow the predefined force vs. travel curve $F_\text{t}(x)$: <br>
 <img width="509" alt="image" src="https://github.com/ChrGri/DIY-Sim-Racing-FFB-Pedal/assets/21274895/3fc328fe-025d-4983-9c6e-6380e1345a98">
+
+From the above model we see, that moving positive in $x$ will reduce the spring induced force ($F_\text{x}=-k_\text{f} x$) from the foot, since $k_\text{f} > 0$. 
 
 
 # Simulation
