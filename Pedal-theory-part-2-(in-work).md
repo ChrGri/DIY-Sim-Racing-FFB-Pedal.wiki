@@ -69,6 +69,15 @@ $0$: No damping <br>
 $1$: critical damping <br>
 $>1$: over damping <br>.
 
+### Passive pedal simulation
+Lets try simulate a passive pedal first. A python script to simulate the passive pedal can be found [here](https://github.com/ChrGri/DIY-Sim-Racing-FFB-Pedal/blob/develop/Validation/PassivePedalSim.py).
+In the simulation, at $0.2s<t<1.5s$ a user induced leg travel $x_\text{u}$ of 0.05m is applied. This travel, loads the coil and damper resulting in a force applied to the mass $m_\text{f}$. The pedal resistive force depends on the current pedal position $x$. When this force is smaller than the coil and damper induced force on the mass, the mass moves towards the pedal. 
+
+The left side plots show the dynamic states of the pedal, whilst the right hand side plot shows the pedals force-travel curve <br>
+<img width="1200" alt="image" src="https://github.com/user-attachments/assets/36d47234-a45c-4eff-98b2-b39babb984c1">
+
+In the first plot, one can see a slight difference between the user induced travel and the actual pedal travel at steady state, e.g. at 0.75s. This is caused by the foot model spring beeing slightly compressed. One can image, that in real life, applying some travel to the leg, will likewise result in some travel loss due to foot compression.
+
 
 
 
