@@ -59,6 +59,18 @@ The objective is to make the pedal force $F_\text{p}$ follow the predefined forc
 
 From the above model we see, that moving positive in $x$ will reduce the spring induced force ($F_\text{x}=-k_\text{f} x$) from the foot, since $k_\text{f} > 0$. 
 
+For easier parameterization, lets define the constant $b_\text{f}$ with respect to the critical damping as:<br>
+$b_\text{f} = \zeta * b_\text{crit.}$
+
+Where $b_\text{crit.} = 2 * \sqrt{m_\text{f} * k_\text{f}}$. 
+
+$\zeta$ can take values such as: <br>
+$0$: No damping <br>
+$1$: critical damping <br>
+$>1$: over damping <br>.
+
+
+
 
 # Simulation
 A [Python script](https://github.com/ChrGri/DIY-Sim-Racing-FFB-Pedal/blob/develop/Validation/SimulatePedalResponse.py) to simulate the closed-loop response can be found here.
