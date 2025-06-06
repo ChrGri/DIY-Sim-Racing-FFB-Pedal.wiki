@@ -70,3 +70,7 @@ Get your machine ready to connect to your new pedal(s) by [following this guide]
 Things you can customize are [pedal effects](https://github.com/ChrGri/DIY-Sim-Racing-FFB-Pedal/wiki/Pedal-Effects), optionally [calibrate your loadcell](https://github.com/ChrGri/DIY-Sim-Racing-FFB-Pedal/wiki/Calibrate-loadcell), [configure rudder](https://github.com/ChrGri/DIY-Sim-Racing-FFB-Pedal/wiki/Rudder) (for flight sims), [configure the dashboard](https://github.com/ChrGri/DIY-Sim-Racing-FFB-Pedal/wiki/Simhub-dash-FFB-Pedal-control-panel-on-phone-or-tablet), or configure [wheel slip notification](https://github.com/ChrGri/DIY-Sim-Racing-FFB-Pedal/wiki/Wheel-Slip-Notification).
 
 ### 6. Enjoy!
+
+### 7. Issue handling and analyzing
+If you encounter issues, please refer to [FAQ](https://github.com/ChrGri/DIY-Sim-Racing-FFB-Pedal/wiki/Frequently-Asked-Questions).
+
