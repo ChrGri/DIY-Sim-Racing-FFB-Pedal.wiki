@@ -11,3 +11,14 @@ First of all, don't panic! You can't "brick" the pedal, so you can fix it for su
 
 ## Could I use A, B, C, or D servo instead of ISV57T-130S?
 Yes, but you will need to modify the code to adjust the control loop yourself, as we do not provide support for this.
+
+
+
+# Log monitor 
+During each boot, the pedal runs some selfchecks, calibrations and setup. It publishes the status to the Simhub plugin and can be inspected by connecting to the pedal, opening the "Pedal Log Monitor" and restarting the pedal, see <br>
+<img width="400" alt="Bildschirmfoto 2024-11-01 um 20 44 36" src="https://github.com/user-attachments/assets/5cd3186e-db05-4b73-a28d-f5534d94aba3">
+
+
+# Pedal state extraction and visualization
+If you encounter any issue, it might be helpful to extract the pedal states. Please refer to dedicated
+[README](https://github.com/ChrGri/DIY-Sim-Racing-FFB-Pedal/blob/develop/Validation/README_visualizePedalLogs.md).
