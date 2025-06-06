@@ -58,6 +58,9 @@ Next, buy the parts, print the parts (or both!) and finish the mechanical build 
 Before you install the PCBs into the pedal, you will need to [Flashing-firmware](https://github.com/ChrGri/DIY-Sim-Racing-FFB-Pedal/wiki/Flashing-firmware) (and Wireless Bridge firmware, if required)
 
 ### 3. Electronics
+> [!WARNING]
+> Flashing the firmware before connecting the electronics is crucial, since the ESPs GPIOs can be in undefined state otherwise, resulting in damage of the periphery, e.g. brake resistor. 
+
 Now make sure you test your electronics! Electronics setup and testing is covered in [Electronics Setup](https://github.com/ChrGri/DIY-Sim-Racing-FFB-Pedal/wiki/Electronics-setup) and includes troubleshooting steps.
 
 ### 4. Software setup
