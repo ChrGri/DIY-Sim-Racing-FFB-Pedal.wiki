@@ -1,28 +1,8 @@
 
+
+
 # Log the loadcell readings to file
-1. Open the Simhub plugin
-2. enable "Advanced mode"
-3. Select debug flag 0 = 64
-4. Send config to pedal
-5. Enable "Dump Pedal Response"
-
-
-
-![image](https://github.com/ChrGri/DIY-Sim-Racing-FFB-Pedal/assets/21274895/a0855861-c2d0-431c-bc3c-e7a9a876218d)
-
-Certain pedal states will be loged to file. The file can be found in the {SimHub installation path}\PluginsData\Common\output_2.txt<br>
-
-output_0: Clutch
-output_1: Brake
-output_2: Throttle
-
-In my case the log file for throttle is located here:
-C:\Program Files (x86)\SimHub\PluginsData\Common\output_2.txt
-
-
-File overview
-![image](https://github.com/ChrGri/DIY-Sim-Racing-FFB-Pedal/assets/21274895/2a131beb-172f-4bba-bbb0-e4f61aaf21d3)
-
+Please refer to [README](https://github.com/ChrGri/DIY-Sim-Racing-FFB-Pedal/blob/develop/Validation/README_visualizePedalLogs.md) on how to export the pedal logs.
 
 # Visualize the data
 [Plotly online](https://chart-studio.plotly.com/create/#/)
