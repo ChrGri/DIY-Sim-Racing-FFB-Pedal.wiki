@@ -22,3 +22,7 @@ During each boot, the pedal runs some selfchecks, calibrations and setup. It pub
 # Pedal state extraction and visualization
 If you encounter any issue, it might be helpful to extract the pedal states. Please refer to dedicated
 [README](https://github.com/ChrGri/DIY-Sim-Racing-FFB-Pedal/blob/develop/Validation/README_visualizePedalLogs.md).
+
+# Check loadcell noise
+After exporting the pedal state values, please check the force graph. Force fluctuations equal or below 50g indicates good electronic connection, see <br> 
+![image](https://github.com/user-attachments/assets/de34cd59-8500-42a8-bdc2-c8d05ffbcc40)
