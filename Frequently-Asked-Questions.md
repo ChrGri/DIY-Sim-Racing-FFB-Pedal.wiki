@@ -24,5 +24,12 @@ If you encounter any issue, it might be helpful to extract the pedal states. Ple
 [README](https://github.com/ChrGri/DIY-Sim-Racing-FFB-Pedal/blob/develop/Validation/README_visualizePedalLogs.md).
 
 # Check loadcell noise
+
+## good example
 After exporting the pedal state values, please check the force graph. Force fluctuations equal or below 50g indicates good electronic connection, see <br> 
-![image](https://github.com/user-attachments/assets/de34cd59-8500-42a8-bdc2-c8d05ffbcc40)
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/de34cd59-8500-42a8-bdc2-c8d05ffbcc40"> <br>
+
+## bad example
+An example how the loadcells force readings should not look like, is depicted below <br>
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/fe7b98c9-94a6-4003-bc02-59800ad168c0"> <br>
+The image shows some spikes in the raw signal (blue curve), but also spikes in the filtered signal (red curve), which in this case were caused by the ESPnow wireless communication leading to voltage fluctuation. The spikes in the red curve nearly reached 500g.
