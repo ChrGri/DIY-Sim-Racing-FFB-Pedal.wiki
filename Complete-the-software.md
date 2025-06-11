@@ -29,7 +29,7 @@ When using SimHub with these control boards, the Arduino plugin may interfere wi
 <img width="300" alt="image" src="https://github.com/user-attachments/assets/cfb947d1-3bbc-4781-9ef0-04e607c17720"> <br>
 3. Open "Pedal Log Monitor" <br>
 <img width="300" alt="image" src="https://github.com/user-attachments/assets/6f744637-827a-4b1f-85fa-ee60e2cc7658"> <br>
-4. Check the serial log on the right hand side. It should say that "iSV57 found: 1" during pedal boot. Otherwise check the servo wiring.
+4. Check the serial log on the right hand side. It should say that "iSV57 found: 1" during pedal boot. Otherwise check the servo wiring. <br>
 <img width="300" alt="image" src="https://github.com/user-attachments/assets/74599b7e-5833-443b-86c7-7bdbe147119a"> <br>
 
 
