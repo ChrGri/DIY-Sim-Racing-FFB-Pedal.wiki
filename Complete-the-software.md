@@ -4,10 +4,24 @@ To install the plugin, simply copy the plugin DLL from the release (same as peda
 Restart Simhub afterwards to make it detect the plugin. If not shown automatically, go to Simhub settings and activate the "DIY FFB pedal" plugin.
 
 # Disable Arduino plugin port scanning
-When using SimHub with these control boards, the Arduino plugin may interfere with automatic connection to the pedals or bridge. To ensure stable communication, it's recommended to disable the plugin: <br>
-SimHub -> Add/Remove Features -> Uncheck "Arduino Support".
+When using SimHub with these control boards, the Arduino plugin may interfere with automatic connection to the pedals or bridge. To ensure stable communication, it's recommended to prevent the plugin from scanning all COM ports: <br>
+1. Open Simhub
+2. Select Arduino on the left had side <br>
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/32742e55-5e7f-4b35-a0ef-be3773247c91"> <br>
+3. Select "My Hardware" <br>
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/24ba6573-9f18-406d-973f-8f526d870280"> <br>
+4. Select "Scan only selected ports" <br>
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/48291ab0-079e-4253-8845-6f79e9237131"> <br>
+5. Unselect every port, except the ones you use are using Arduinos controlled by Simhub.  <br>
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/be004a0c-cf21-4b31-8833-9f5fc8f17415"> <br>
 
-When the Arduino plugin is needed for other devices, it's also possible to select "only scan selected ports" and making sure, that none of the pedal COM ports is selected.
+
+
+# Identify COM port of pedal
+1. Open device manager
+2. Check which COM port appears when pedal is connected to PC. For V5 PCB and V2 PCBA, this typically is named "USB-Enhanced-SERIAL (CH343)"
+![image](https://github.com/user-attachments/assets/9e308361-ac2c-4970-bfd4-6505ef6475d6)
+
 
 # Check if iSV57 was detected
 1. Open the Simhub plugin
