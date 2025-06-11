@@ -19,7 +19,7 @@ When using SimHub with these control boards, the Arduino plugin may interfere wi
 
 # Identify COM port of pedal
 1. Open device manager
-2. Check which COM port appears when pedal is connected to PC. For V5 PCB and V2 PCBA, this typically is named "USB-Enhanced-SERIAL (CH343)"
+2. Check which COM port appears when pedal is connected to PC. For V5 PCB and V2 PCBA, this typically is named "USB-Enhanced-SERIAL (CH343)" <br>
 <img width="300" alt="image" src="https://github.com/user-attachments/assets/9e308361-ac2c-4970-bfd4-6505ef6475d6"> <br>
 
 
