@@ -15,3 +15,5 @@ Another board can be found [here](https://de.aliexpress.com/item/100500593463131
 The CS1237 breadboard feeds the 2.5V VREF directly to the loadcell excitation and thus allows ratiometric measurements, potentially removing the measurements fluctuations caused by 5V fluctuation, see [Youtube intro](https://www.youtube.com/watch?v=dSfWDSBnonM&t=2409s).
 
 ![image](https://github.com/user-attachments/assets/b503d481-1090-4367-b221-36a27053dc75)
+
+A library for CS1237 reading can be found [here](https://github.com/JulianWeidinger/CS1237_ADC_Library).
