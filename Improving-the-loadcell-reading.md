@@ -1,3 +1,7 @@
+
+# Disclaimer
+This is work in progress.
+
 # Todo
 1. Add osciloscope measurements 
 - with ESPnow
@@ -17,10 +21,7 @@ The external Analog to Digital Converter (ADC) converts the analog loadcell read
 A significant portion of the provided USB voltage can (up to 0.75V according to USB C standard) be eaten up by the internal resistance of the USB cable. It is recommended to use a good quality USB cable. Please refer to the video from [GreatScott](https://youtu.be/ZikvlsVDiQY?si=NYXuXkUrVr_sr_ea) for more information.
 
 ## Active USB hub
-Use an good quality active USB for the pedals. Measurments have shown that using an active USB hub can (a) increase the voltage received by the ESP (4.5V vs 4.7V) and (b) reduce the 5V bus fluctuation. Especially the bus fluctuation has significant impact on the loadcell reading noise and is diretly proportional to it.
-
-## Smoothing 5V signal with added capacitance
-To achieve even smoother 5V signal and thus improve loadcell reading noise, it might be benefitial to add a small capacitor in the 5V line close to the loadcell. 
+Use an good quality active USB for the pedals. Measurments have shown that using an active USB hub can (a) increase the voltage received by the ESP (4.5V vs 4.7V) and (b) reduce the 5V bus fluctuation. Especially the bus fluctuation has significant impact on the loadcell reading noise and is directly proportional to it.
 
 
 # Loadcell selection
