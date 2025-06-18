@@ -5,7 +5,7 @@
 - With active USBhub
 2. Add recommended USB hub
 3. Upload proof of concept results
- 
+4. Compare different loadcells 
 
 # Intro
 The ESP reads the loadcell every cycle and controls the pedal position according to the adjusted force-travel curve settings. Any noise in the loadcell reading will cause unwanted microvibrations in the movement, e.g. grainy pedal feel, shaking pedal. Digital filtering can be (and is) applied to reduce the noise, however, it will introduce unwanted latency, which can cause closed loop instability and thus pedal oscillations. Good loadcell rading thus becomes a crucial goal when wanting to achieve a nice behaving pedal. 
@@ -23,6 +23,16 @@ Use an good quality active USB for the pedals. Measurments have shown that using
 To achieve even smoother 5V signal and thus improve loadcell reading noise, it might be benefitial to add a small capacitor in the 5V line close to the loadcell. 
 
 
+# Loadcell selection
+Lets see what influence the loadcell selection has on the force readings.
+
+## Cheap loadcell 
+### 100kg variant
+### 200kg variant
+### 300kg variant
+
+## DYLY-107
+ 
 
 
 # Firmware optimization
