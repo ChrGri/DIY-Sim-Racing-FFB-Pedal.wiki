@@ -40,5 +40,12 @@ Activation of the wifi module on the ESP can cause dynamic load on the 5V signal
 
 
 
+
+# Proof on concept
+After applying the aforementioned recommendations, its time to test the performance. Previously, it was challanging to achieve smooth pedal response for very soft throttle pedal. Lets change the pedal force to the lowest possible values, a minimum and maximum pedal force (weight) of 0kg and 3kg. 
+
+Exporting the pedal state logs indicate only small loadcell fluctuations and the pedal feels very smooth, even at fast filter settings. The responsiveness of the pedal is great and its barely possible to make it oscillate, even when applying pressure by hand.
+
+
 # Further hardware optimizations
-Current research to improve the loadcell readings even further is documented [here](https://github.com/ChrGri/DIY-Sim-Racing-FFB-Pedal/wiki/AS1256-optimization).
+Despite the good results, reducing the loadcell noise even further is under development. Current research to improve the loadcell readings even further is documented [here](https://github.com/ChrGri/DIY-Sim-Racing-FFB-Pedal/wiki/AS1256-optimization).
