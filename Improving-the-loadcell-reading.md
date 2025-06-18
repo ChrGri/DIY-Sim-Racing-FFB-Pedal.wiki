@@ -3,6 +3,8 @@
 - with ESPnow
 - without ESPnow
 - With active USBhub
+2. Add recommended USB hub
+3. Upload proof of concept results
  
 
 # Intro
