@@ -1,5 +1,5 @@
 # Intro
-The ESP reads the load cell each cycle, controlling the pedal position based on the adjusted force–travel curve. Any noise in the load cell reading will cause unwanted micro-vibrations in the movement, e.g., a grainy pedal feel or a shaking pedal. Digital filtering reduces noise but introduces latency, which may cause closed-loop instability and pedal oscillations. A good load cell reading thus becomes a crucial goal when aiming to achieve a nicely behaving pedal. 
+The ESP reads the loadcell each cycle, controlling the pedal position based on the adjusted force–travel curve. Any noise in the loadcell reading will cause unwanted micro-vibrations in the movement, e.g., a grainy pedal feel or a shaking pedal. Digital filtering reduces noise but introduces latency, which may cause closed-loop instability and pedal oscillations. A good loadcell reading thus becomes a crucial goal when aiming to achieve a nicely behaving pedal. 
 
 Let's start with a bad-quality loadcell reading plot like this <br>
 ![image](https://github.com/user-attachments/assets/6c483ca1-2414-4521-a0a7-aef65af1801f).
@@ -65,7 +65,7 @@ The following plots show the loadcell readings over time/sample in the left subp
 The DYLY-107 (200kg) reading shows a standard deviation of approx. 13g, whilst the cheaper loadcell (100kg) shows a standard deviation of roughly 8g for the 100kg rating variant and 20g for the 300kg variant. All histograms show normal distributed behavior.
 
 ## Conclusion
-The measured weight noise scales with the loadcell rating (compare cheap 100kg vs. 300kg loadcell traces), which is no surprise. Thus, to reduce force/weight measurement fluctuations, it's best to select a load cell with a lower weight rating. Applying weight above the rating might introduce non-linear behavior (uncritical for pedal application) or in the worst case damage the load cell. 
+The measured weight noise scales with the loadcell rating (compare cheap 100kg vs. 300kg loadcell traces), which is no surprise. Thus, to reduce force/weight measurement fluctuations, it's best to select a loadcell with a lower weight rating. Applying weight above the rating might introduce non-linear behavior (uncritical for pedal application) or in the worst case damage the loadcell. 
 
 Due to the limited number of loadcells, I couldn't judge whether DYLY-107 has a better noise figure than the cheaper loadcells. If we'd interpolate a cheap 200kg loadcells standard deviation from the 100kg and 300kg variants, that'd be (8g+20g) / 2 = 14g. That'd be 1g worse than what was estimated for the 200kg DYLY-107 variant. It's up to the user to decide whether this increase would be noticeable. 
 
@@ -95,7 +95,7 @@ A fast filter response is desirable to reduce latency and therefore reduce close
 ## Disable Wifi module
 Activation of the wifi module on the ESP can cause dynamic load on the 5V signal, significantly influencing the loadcell reading. An example pedal force log can be seen below <br>
 ![image](https://github.com/user-attachments/assets/7c7751fa-0edb-4b0e-96ee-c4845f6ebeb5).
-The blue curve is the unfiltered load cell reading, and the red curve is the filtered load cell reading. One can see spikes in the filtered loadcell reading all over the trace. Due to the limited bandwidth of the serial line, roughly only every 3rd cycle is logged. Thus, some of the spikes in the unfiltered loadcell reading are missing in the plot. 
+The blue curve is the unfiltered loadcell reading, and the red curve is the filtered loadcell reading. One can see spikes in the filtered loadcell reading all over the trace. Due to the limited bandwidth of the serial line, roughly only every 3rd cycle is logged. Thus, some of the spikes in the unfiltered loadcell reading are missing in the plot. 
 
 Probing the 5V signal with an oscilloscope, shows large 5V signal fluctuations of about 190mVpp, see below <br>
 ![image](https://github.com/user-attachments/assets/936ff614-7d67-49c0-b7de-eba73aaa7aba)
