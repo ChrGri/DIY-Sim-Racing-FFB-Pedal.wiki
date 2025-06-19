@@ -54,7 +54,7 @@ All loadcells were calibrated to their nominal rating in the Simhub plugin. Duri
 
 The following plots show the loadcell readings over time/sample in the left subplots. The right subplots show the histogram of the same data and thus give a good picture of the noise distribution.
 
-| info | cheap loacell | DYLY-107 | 
+| info | cheap loadcell | DYLY-107 | 
 | ------------- | ------------- | ------------- |
 |Design | <img width="200" alt="Wiring" src="https://github.com/user-attachments/assets/91344ae5-e0e3-4405-8b0e-27dd3453e57c">| <img width="200" alt="Wiring" src="https://github.com/user-attachments/assets/972f1450-8620-467f-8e36-5c8c6defe669"> |
 |100kg variant measurments| <img width="500" alt="Wiring" src="https://github.com/user-attachments/assets/7c0bec1b-b350-4f9b-a864-accbcbd2996f"> | not available |
