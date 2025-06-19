@@ -6,6 +6,8 @@ Let's start with a bad-quality loadcell reading plot like this <br>
 
 This log was taken from the pedal and shows the unfiltered loadcell signal (blue curve), the filtered loadcell reading (red curve), and the servo current (green curve). Until just before 30s, the pedal was left untouched. One can see large spikes in the blue signal, which should not be there. The filtered signal was able to reduce the spikes amplitudes mostly but fluctuated quite a bit, approximately about 200g of force/weight.
 
+All the subsequent tests were done with V5 PCB.
+
 
 
 
