@@ -19,7 +19,7 @@ A significant portion of the provided USB voltage (up to 0.75V according to USB 
 
 I only tested a regular 1.2m long USB-C cable and a 0.2m long regular USB-C cable. The 5V signal was probed with an oscilloscope. The measurements are depicted below. The line is the channel of interest. <br>
 
-| Cable | Measurements plots | identified values |
+| cable variant | measurements plots | identified values |
 | ------------- | ------------- | ------------- | 
 | 1.2m regular cable | <img width="500" alt="Wiring" src="https://github.com/user-attachments/assets/6382327b-8442-433e-9d78-dcbfb9ca7ee9"> |  approx. 4.73 Vrms and 65mVpp |
 |0.2m regular cable | <img width="500" alt="Wiring" src="https://github.com/user-attachments/assets/89bac33c-e843-4588-96eb-da4735d7575c"> | approx. 4.74 Vrms and 67mVpp|
@@ -52,7 +52,7 @@ All loadcells were calibrated to their nominal rating in the Simhub plugin. Duri
 
 The following plots show the loadcell readings over time/sample in the left subplots. The right subplots show the histogram of the same data and thus give a good picture of the noise distribution.
 
-| Info | Cheap loacell | DYLY-107 | 
+| info | cheap loacell | DYLY-107 | 
 | ------------- | ------------- | ------------- |
 |Design | <img width="200" alt="Wiring" src="https://github.com/user-attachments/assets/91344ae5-e0e3-4405-8b0e-27dd3453e57c">| <img width="200" alt="Wiring" src="https://github.com/user-attachments/assets/972f1450-8620-467f-8e36-5c8c6defe669"> |
 |100kg variant measurments| <img width="500" alt="Wiring" src="https://github.com/user-attachments/assets/7c0bec1b-b350-4f9b-a864-accbcbd2996f"> | not available |
