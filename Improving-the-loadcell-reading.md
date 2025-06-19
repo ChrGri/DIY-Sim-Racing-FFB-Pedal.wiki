@@ -3,26 +3,40 @@
 This is work in progress.
 
 # Todo
-1. Add osciloscope measurements 
-- with ESPnow
-- without ESPnow
-- With active USBhub
-2. Add recommended USB hub
-3. Upload proof of concept results
-4. Compare different loadcells 
+1. Compare different loadcells 
 
 # Intro
-The ESP reads the loadcell every cycle and controls the pedal position according to the adjusted force-travel curve settings. Any noise in the loadcell reading will cause unwanted microvibrations in the movement, e.g. grainy pedal feel, shaking pedal. Digital filtering can be (and is) applied to reduce the noise, however, it will introduce unwanted latency, which can cause closed loop instability and thus pedal oscillations. Good loadcell rading thus becomes a crucial goal when wanting to achieve a nice behaving pedal. 
+The ESP reads the loadcell every cycle and controls the pedal position according to the adjusted force-travel curve settings. Any noise in the loadcell reading will cause unwanted microvibrations in the movement, e.g. grainy pedal feel, shaking pedal. Digital filtering can be (and is) applied to reduce the noise, however, it will introduce unwanted latency, which can cause closed loop instability and thus pedal oscillations. A good loadcell reading thus becomes a crucial goal when wanting to achieve a nice behaving pedal. 
+
+Lets start with a bad quality loadcell reading plot like this <br>
+![image](https://github.com/user-attachments/assets/6c483ca1-2414-4521-a0a7-aef65af1801f).
+
+This log was taken from the pedal and shows the unfiltered loadcell signal (blue curve), the filtered loadcell reading (red curve) and the servo current (green curve). Until just before 30s, the pedal was left untouched. One can see large spikes in the blue signal, which should not be there. The filtered signal was able to reduce the spikes amplitudes mostly, but defintely fluctuates quite a bit, approximately about 200g of force/weight.
+
 
 # Stable 5V signal
-The external Analog to Digital Converter (ADC) converts the analog loadcell reading into a ESP readable digital signal. 
+The external Analog to Digital Converter (ADC) converts the analog loadcell reading into a ESP readable digital signal. The utilized ADS1256 does not measure the loadcell in ratiometric fashion, which makes a noise free 5V signal crucial for low noise loadcell readings. Here are some advices for achieving a clean 5V signal.
 
-## Good USB cable
-A significant portion of the provided USB voltage can (up to 0.75V according to USB C standard) be eaten up by the internal resistance of the USB cable. It is recommended to use a good quality USB cable. Please refer to the video from [GreatScott](https://youtu.be/ZikvlsVDiQY?si=NYXuXkUrVr_sr_ea) for more information.
+## Use a good quality USB cable
+A significant portion of the provided USB voltage can (up to 0.75V according to USB C standard) be eaten up by the internal resistance of the USB cable. It is recommended to use a good quality USB cable. Please refer to the video from [GreatScott](https://youtu.be/ZikvlsVDiQY?si=NYXuXkUrVr_sr_ea) for more information. 
 
-## Active USB hub
-Use an good quality active USB for the pedals. Measurments have shown that using an active USB hub can (a) increase the voltage received by the ESP (4.5V vs 4.7V) and (b) reduce the 5V bus fluctuation. Especially the bus fluctuation has significant impact on the loadcell reading noise and is directly proportional to it.
+I only tested a regular 1.2m long USB-C cable and a 0.2m long regular USB-C cable. The 5V signal was probed with an oscilloscope. No significant difference in the 5V bus signal (mean and Vpp) was measured. For the sake of completeness, the osciloscope plots are depicted below. At the bottom of the plots, the yellow numbers show the mean (e.g. 4.74V) and the voltage fluctuation (e.g. 66.7mVpp). 
 
+Regular 1.2m long cable <br>
+![Throttle](https://github.com/user-attachments/assets/6382327b-8442-433e-9d78-dcbfb9ca7ee9)
+
+Regular 0.2m long cable <br> 
+![ThrottleButSuperShortUsbCable](https://github.com/user-attachments/assets/89bac33c-e843-4588-96eb-da4735d7575c)
+
+At least in my setup, the length of the USB-C cable doesn't seem to make a huge difference and therefore didn't help. 
+
+## Use an active USB hub
+Use an good quality active USB for the pedals. Measurments have shown that using an active USB hub can (a) increase the voltage received by the ESP (4.4V vs 4.7V) and (b) reduce the 5V bus fluctuation. To verify that, the 5V signal received by the ESP was probed via osciloscope and can be seen below <br>
+![ThrottlePowerTransisiton_withText](https://github.com/user-attachments/assets/e48e3521-7c8e-4186-a841-72daede7a777) <br>
+
+The USB hub used in the measurements can be found here [Amazon (affiliate)](https://amzn.to/4jUMJEQ) or [Aliexpress (affiliate)](https://s.click.aliexpress.com/e/_opNYbH6).
+
+The usage of the active USB hub greatly increased the voltage received by the ESP and by that alone increased the excitation voltage of the loadcell.
 
 # Loadcell selection
 Lets see what influence the loadcell selection has on the force readings.
@@ -38,27 +52,41 @@ Lets see what influence the loadcell selection has on the force readings.
 
 # Firmware optimization
 ## Sample rejection
-Remaining voltage spikes can lead to sudded loadcell reading chnages, beyond reasonable values. The pedal software contains a simple outlier detection and rejection which greatly helpes suppress these sudden loadcell spikes. The code is depicted below: <br>
+Remaining voltage spikes can lead to sudden loadcell reading changes, beyond reasonable values. The pedal software contains a simple outlier detection and rejection which greatly helpes suppress these sudden loadcell spikes. The code is depicted below: <br>
 ![image](https://github.com/user-attachments/assets/8c6ecbd0-99fe-454a-b613-c8c29033bf37)
 
+With the introduction of this outlier detection, the spikes from the uppermost image were easily detected during runtime and improved the pedal response by a lot.
 
 ## Kalman filter setting
 For additional digital smoothing of the loadcell reading a [Kalman filter](https://en.wikipedia.org/wiki/Kalman_filter) was implemented. It contains dynamic a model to describe the loadcell response. It does not only allow smoothing the loadcell signal, but also estimate hidden states, like force velocity and acceleration, which in turn are used in the damping effect module.
 
-The filter speed can be tunes via the Simhub plugin. A fast filter response is desirebly to reduce latency and therefore reduce closed loop oscillations. A slow filter setting is desired for good smoothing behavior. Finding a reasonable tuning value is thus a tradeoff and needs to be adjusted by the user.
+The filter speed can be tunes via the Simhub plugin, see screenshot below <br>
+![image](https://github.com/user-attachments/assets/01d5da61-f23a-468a-b0af-4cb8669943e6).
+
+A fast filter response is desirebly to reduce latency and therefore reduce closed loop oscillations. A slow filter setting is desired for good smoothing behavior. Finding a reasonable value is thus a tradeoff and needs to be adjusted by the user.
 
 
 ## Disable Wifi module
-Activation of the wifi module on the ESP can cause dynamic load on the 5V signal, significantly influencing the loadcell reading. 
+Activation of the wifi module on the ESP can cause dynamic load on the 5V signal, significantly influencing the loadcell reading. An example pedal force log can be seen below <br>
+![image](https://github.com/user-attachments/assets/7c7751fa-0edb-4b0e-96ee-c4845f6ebeb5).
+The blue curve is the unfiltered loadcell reading, the red curve is the filtered loadcell reading. One can see spikes in the filtered loadcell reading all over the trace. Due to limited bandwidth of the serial line, roughly only every 3rd cycle is logged. Thus, some of the spikes in the unfiltered loadcell reading are missing in the plot. 
+
+Probing the 5V signal with an oscilliscope, shows large 5V signal fluctuations of about 190mVpp, see below <br>
+![image](https://github.com/user-attachments/assets/936ff614-7d67-49c0-b7de-eba73aaa7aba)
+
 
 
 
 
 # Proof of concept
-After applying the aforementioned recommendations, its time to test the performance. Previously, it was challanging to achieve smooth pedal response for very soft throttle pedal. Lets change the pedal force to the lowest possible values, a minimum and maximum pedal force (weight) of 0kg and 3kg. 
+After applying the aforementioned recommendations, its time to test the performance. Previously, it was challenging to achieve smooth pedal response for very soft throttle pedal. Lets change the pedal force to the lowest possible values, a minimum and maximum pedal force (weight) of 0kg and 3kg, see below <br>
+![image](https://github.com/user-attachments/assets/06ee353b-05fd-4374-8239-64f1deaa7d67).
 
 Exporting the pedal state logs indicate only small loadcell fluctuations and the pedal feels very smooth, even at fast filter settings. The responsiveness of the pedal is great and its barely possible to make it oscillate, even when applying pressure by hand.
 
+![image](https://github.com/user-attachments/assets/931547c5-5b5b-4107-887c-d748e175c901)
+
+Compared to the uppermost image, the loadcell reading are much nicer and so is the pedal feeling. Less grain and increased closed-loop stability, since better loadcell reading allowed to increase the digital filter dynamic.
 
 # Further hardware optimizations
 Despite the good results, reducing the loadcell noise even further is under development. Current research to improve the loadcell readings even further is documented [here](https://github.com/ChrGri/DIY-Sim-Racing-FFB-Pedal/wiki/AS1256-optimization).
