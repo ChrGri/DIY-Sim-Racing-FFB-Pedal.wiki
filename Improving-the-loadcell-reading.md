@@ -1,5 +1,5 @@
 # Intro
-The ESP reads the loadcell every cycle and controls the pedal position according to the adjusted force-travel curve settings. Any noise in the loadcell reading will cause unwanted microvibrations in the movement, e.g. grainy pedal feel, shaking pedal. Digital filtering can be (and is) applied to reduce the noise; however, it will introduce unwanted latency, which can cause closed-loop instability and thus pedal oscillations. A good loadcell reading thus becomes a crucial goal when wanting to achieve a nice behaving pedal. 
+The ESP reads the load cell each cycle, controlling the pedal position based on the adjusted force–travel curve. Any noise in the loadcell reading will cause unwanted microvibrations in the movement, e.g. grainy pedal feel, shaking pedal. Digital filtering reduces noise but introduces latency, which may cause closed-loop instability and pedal oscillations. A good loadcell reading thus becomes a crucial goal when wanting to achieve a nice behaving pedal. 
 
 Lets start with a bad quality loadcell reading plot like this <br>
 ![image](https://github.com/user-attachments/assets/6c483ca1-2414-4521-a0a7-aef65af1801f).
