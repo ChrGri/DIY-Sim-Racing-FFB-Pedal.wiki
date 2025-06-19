@@ -32,37 +32,25 @@ The USB hub used in the measurements can be found here [Amazon (affiliate)](http
 The usage of the active USB hub greatly increased the voltage received by the ESP and by that alone increased the excitation voltage of the loadcell.
 
 # Loadcell selection
-Lets see what influence the loadcell selection has on the force readings. All loadcells were calibrated to there nominal values in the Simhub plugin. During testing, the loadcells were left untouched and a trace was takes for roughly 10s. After that, a histogram of the loadcell reading is plotted and the empirical standard deviation is calculated from which we can gain knowledge about the signal fluctuation. 
+Lets see what influence the loadcell selection has on the force readings. I had three different loadcell variants available
+1. The big, cheap loadcell design referenced in the baseline design in 100kg rating
+2. The big, cheap loadcell design referenced in the baseline design in 300kg rating
+3. A smaller and more expensive DYLY-107, also referenced in the baseline repo, in 200kg rating.
+
+All loadcells were calibrated to their nominal rating in the Simhub plugin. During testing, the loadcells were left untouched and a trace was takes for approximately 10s. After that, a histogram of the loadcell reading is plotted and the empirical standard deviation is calculated from which we can gain knowledge about the signal fluctuation. 
 
 The following plots show the loadcell readings over time/sample on in the left subplots. The right suplots show the histogram of the same data and thus gives a good picture of the noise distribution.
 
-## Cheap loadcell 
-Cheap loadcell is used as a synonym for the loadcell referenced in the baseline deign repo. The loadcell deisgn looks like this: <br>
-<img width="200" alt="Wiring" src="https://github.com/user-attachments/assets/91344ae5-e0e3-4405-8b0e-27dd3453e57c">
-
-
-### 100kg variant
-The 100kg loadcell readings indicate normally distributed force readings. The calculated standard deviation is 8g, see below <br>
-![Cheap_100kg](https://github.com/user-attachments/assets/7c0bec1b-b350-4f9b-a864-accbcbd2996f)
-
-### 300kg variant
-The 100kg loadcell readings indicate normally distributed force readings. The calculated standard deviation is 20g, see below <br>
-![CheapLoadcell_300kg](https://github.com/user-attachments/assets/7aca7aa3-1e57-4e6b-b921-b3cc7dd9907e)
-
-
-
-## DYLY-107 (200kg) 
-The DYLY-107 design looks like this: <br>
-<img width="200" alt="Wiring" src="https://github.com/user-attachments/assets/972f1450-8620-467f-8e36-5c8c6defe669">
-
-
-The 200kg DYLY-107 loadcell readings indicate normally distributed force readings. The calculated standard deviation is 13g, see below <br>
-![Dyly107](https://github.com/user-attachments/assets/8fe67573-db2f-4ece-bebf-e9b460d3761a)
+| Info | Cheap loacell | DYLY-107 | 
+| ------------- | ------------- | ------------- |
+|Design | <img width="200" alt="Wiring" src="https://github.com/user-attachments/assets/91344ae5-e0e3-4405-8b0e-27dd3453e57c">| <img width="200" alt="Wiring" src="https://github.com/user-attachments/assets/972f1450-8620-467f-8e36-5c8c6defe669"> |
+|100kg variant measurments| <img width="500" alt="Wiring" src="https://github.com/user-attachments/assets/7c0bec1b-b350-4f9b-a864-accbcbd2996f"> | not available |
+|200kg variant measurments| not available|  <img width="500" alt="Wiring" src="https://github.com/user-attachments/assets/8fe67573-db2f-4ece-bebf-e9b460d3761a"> |
+|300kg variant measurments|  <img width="500" alt="Wiring" src="https://github.com/user-attachments/assets/7aca7aa3-1e57-4e6b-b921-b3cc7dd9907e"> | not available |
 
 
 ## Observations
-The DYLY-107 (200kg) reading shows a standard deviation of approx. 13g, whilst the cheaper loadcell (100kg) shows a standard deviation of roughly 8g. 
-The measured standard deviation of the cheap 300kg loadcell is 20g. 
+The DYLY-107 (200kg) reading shows a standard deviation of approx. 13g, whilst the cheaper loadcell (100kg) shows a standard deviation of roughly 8g for the 100kg rating variant and 20g for the 300kg variant. All histograms show normal distributed behavior.
 
 ## Conclusion
 The measured weight noise scales with the loadcell rating (compare cheap 100kg vs. 300kg loadcell traces), which is no supprise. Thus, to reduce force/weight measurement fluctuations, its best to select a loadcell with lower weight rating. Applying weight above the rating, might introduce non-linear beahvior (uncritical for pedal application) or in worst case damage the loadcell. 
