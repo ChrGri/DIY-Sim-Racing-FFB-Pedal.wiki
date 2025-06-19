@@ -7,6 +7,10 @@ Let's start with a bad-quality loadcell reading plot like this <br>
 This log was taken from the pedal and shows the unfiltered loadcell signal (blue curve), the filtered loadcell reading (red curve), and the servo current (green curve). Until just before 30s, the pedal was left untouched. One can see large spikes in the blue signal, which should not be there. The filtered signal was able to reduce the spikes amplitudes mostly but fluctuated quite a bit, approximately about 200g of force/weight.
 
 
+
+
+
+
 # Stable 5V signal
 The external Analog to an analog-to-digital converter (ADC) converts the analog loadcell reading into an ESP-readable digital signal. The utilized ADS1256 does not measure the loadcell in a ratiometric fashion, which makes a noise-free 5V signal crucial for low-noise loadcell readings. Here is some advice for achieving a clean 5V signal.
 
@@ -23,6 +27,9 @@ Regular 0.2m long cable <br>
 
 In my setup, USB cable length didn’t significantly impact performance.
 
+
+
+
 ## Use an active USB hub
 Use a good-quality active USB for the pedals. Measurements have shown that using an active USB hub can (a) increase the voltage received by the ESP (4.4V vs 4.7V) and (b) reduce the 5V bus fluctuation. To verify that the 5V signal received by the ESP was probed via oscilloscope and can be seen below <br>
 ![ThrottlePowerTransisiton_withText](https://github.com/user-attachments/assets/e48e3521-7c8e-4186-a841-72daede7a777) <br>
@@ -30,6 +37,11 @@ Use a good-quality active USB for the pedals. Measurements have shown that using
 The USB hub used in the measurements can be found here [Amazon (affiliate)](https://amzn.to/4jUMJEQ) or [Aliexpress (affiliate)](https://s.click.aliexpress.com/e/_opNYbH6).
 
 The usage of the active USB hub greatly increased the voltage received by the ESP and by that alone increased the excitation voltage of the loadcell.
+
+
+
+
+
 
 # Loadcell selection
 Let's see what influence the loadcell selection has on the force readings. I had three different loadcell variants available
@@ -55,7 +67,13 @@ The DYLY-107 (200kg) reading shows a standard deviation of approx. 13g, whilst t
 ## Conclusion
 The measured weight noise scales with the loadcell rating (compare cheap 100kg vs. 300kg loadcell traces), which is no surprise. Thus, to reduce force/weight measurement fluctuations, it's best to select a load cell with a lower weight rating. Applying weight above the rating might introduce non-linear behavior (uncritical for pedal application) or in the worst case damage the load cell. 
 
-Due to the limited number of loadcells, I couldn't judge whether DYLY-107 has a better noise figure than the cheaper loadcells. If we'd interpolate a cheap 200kg loadcells standard deviation from the 100kg and 300kg variants, that'd be (8g+20g) / 2 = 14g. That's a bit worse than what was estimated from the 200kg DYLY-107 variant. It's up to the user to decide whether 2g of variation is noticeable.  
+Due to the limited number of loadcells, I couldn't judge whether DYLY-107 has a better noise figure than the cheaper loadcells. If we'd interpolate a cheap 200kg loadcells standard deviation from the 100kg and 300kg variants, that'd be (8g+20g) / 2 = 14g. That'd be 1g worse than what was estimated for the 200kg DYLY-107 variant. It's up to the user to decide whether this increase would be noticeable. 
+
+
+
+
+
+
  
 
 # Firmware optimization
