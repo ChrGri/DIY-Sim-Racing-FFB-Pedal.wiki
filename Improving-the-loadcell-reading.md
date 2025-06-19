@@ -85,6 +85,7 @@ The blue curve is the unfiltered loadcell reading, the red curve is the filtered
 Probing the 5V signal with an oscilloscope, shows large 5V signal fluctuations of about 190mVpp, see below <br>
 ![image](https://github.com/user-attachments/assets/936ff614-7d67-49c0-b7de-eba73aaa7aba)
 
+As a workaround, firmwares with disabled ESPnow can now be found in the releases. Unfortunately, this disables rudder or wireless functionality. We are looking to improve the wireless induced fluctuations though.
 
 
 
