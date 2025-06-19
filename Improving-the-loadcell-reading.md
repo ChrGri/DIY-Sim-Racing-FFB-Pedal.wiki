@@ -21,10 +21,10 @@ Regular 1.2m long cable <br>
 Regular 0.2m long cable <br> 
 ![ThrottleButSuperShortUsbCable](https://github.com/user-attachments/assets/89bac33c-e843-4588-96eb-da4735d7575c)
 
-At least in my setup, the length of the USB-C cable doesn't seem to make a huge difference and therefore didn't help. 
+In my setup, USB cable length didn’t significantly impact performance.
 
 ## Use an active USB hub
-Use an good quality active USB for the pedals. Measurements have shown that using an active USB hub can (a) increase the voltage received by the ESP (4.4V vs 4.7V) and (b) reduce the 5V bus fluctuation. To verify that, the 5V signal received by the ESP was probed via oscilloscope and can be seen below <br>
+Use a good quality active USB for the pedals. Measurements have shown that using an active USB hub can (a) increase the voltage received by the ESP (4.4V vs 4.7V) and (b) reduce the 5V bus fluctuation. To verify that, the 5V signal received by the ESP was probed via oscilloscope and can be seen below <br>
 ![ThrottlePowerTransisiton_withText](https://github.com/user-attachments/assets/e48e3521-7c8e-4186-a841-72daede7a777) <br>
 
 The USB hub used in the measurements can be found here [Amazon (affiliate)](https://amzn.to/4jUMJEQ) or [Aliexpress (affiliate)](https://s.click.aliexpress.com/e/_opNYbH6).
