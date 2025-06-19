@@ -3,21 +3,21 @@
 This is work in progress.
 
 # Intro
-The ESP reads the loadcell every cycle and controls the pedal position according to the adjusted force-travel curve settings. Any noise in the loadcell reading will cause unwanted microvibrations in the movement, e.g. grainy pedal feel, shaking pedal. Digital filtering can be (and is) applied to reduce the noise, however, it will introduce unwanted latency, which can cause closed loop instability and thus pedal oscillations. A good loadcell reading thus becomes a crucial goal when wanting to achieve a nice behaving pedal. 
+The ESP reads the loadcell every cycle and controls the pedal position according to the adjusted force-travel curve settings. Any noise in the loadcell reading will cause unwanted microvibrations in the movement, e.g. grainy pedal feel, shaking pedal. Digital filtering can be (and is) applied to reduce the noise; however, it will introduce unwanted latency, which can cause closed-loop instability and thus pedal oscillations. A good loadcell reading thus becomes a crucial goal when wanting to achieve a nice behaving pedal. 
 
 Lets start with a bad quality loadcell reading plot like this <br>
 ![image](https://github.com/user-attachments/assets/6c483ca1-2414-4521-a0a7-aef65af1801f).
 
-This log was taken from the pedal and shows the unfiltered loadcell signal (blue curve), the filtered loadcell reading (red curve) and the servo current (green curve). Until just before 30s, the pedal was left untouched. One can see large spikes in the blue signal, which should not be there. The filtered signal was able to reduce the spikes amplitudes mostly, but defintely fluctuates quite a bit, approximately about 200g of force/weight.
+This log was taken from the pedal and shows the unfiltered loadcell signal (blue curve), the filtered loadcell reading (red curve) and the servo current (green curve). Until just before 30s, the pedal was left untouched. One can see large spikes in the blue signal, which should not be there. The filtered signal was able to reduce the spikes amplitudes mostly, but definitely fluctuates quite a bit, approximately about 200g of force/weight.
 
 
 # Stable 5V signal
-The external Analog to Digital Converter (ADC) converts the analog loadcell reading into a ESP readable digital signal. The utilized ADS1256 does not measure the loadcell in ratiometric fashion, which makes a noise free 5V signal crucial for low noise loadcell readings. Here are some advices for achieving a clean 5V signal.
+The external Analog to Digital Converter (ADC) converts the analog loadcell reading into a ESP readable digital signal. The utilized ADS1256 does not measure the loadcell in ratiometric fashion, which makes a noise-free 5V signal crucial for low-noise loadcell readings. Here are some advices for achieving a clean 5V signal.
 
 ## Use a good quality USB cable
-A significant portion of the provided USB voltage can (up to 0.75V according to USB C standard) be eaten up by the internal resistance of the USB cable. It is recommended to use a good quality USB cable. Please refer to the video from [GreatScott](https://youtu.be/ZikvlsVDiQY?si=NYXuXkUrVr_sr_ea) for more information. 
+A significant portion of the provided USB voltage (up to 0.75V according to USB C standard) can be eaten up by the internal resistance of the USB cable. It is recommended to use a good quality USB cable. Please refer to the video from [GreatScott](https://youtu.be/ZikvlsVDiQY?si=NYXuXkUrVr_sr_ea) for more information. 
 
-I only tested a regular 1.2m long USB-C cable and a 0.2m long regular USB-C cable. The 5V signal was probed with an oscilloscope. No significant difference in the 5V bus signal (mean and Vpp) was measured. For the sake of completeness, the osciloscope plots are depicted below. At the bottom of the plots, the yellow numbers show the mean (e.g. 4.74V) and the voltage fluctuation (e.g. 66.7mVpp). 
+I only tested a regular 1.2m long USB-C cable and a 0.2m long regular USB-C cable. The 5V signal was probed with an oscilloscope. No significant difference in the 5V bus signal (mean and Vpp) was measured. For the sake of completeness, the oscilloscope plots are depicted below. At the bottom of the plots, the yellow numbers show the mean (e.g. 4.74V) and the voltage fluctuation (e.g. 66.7mVpp). 
 
 Regular 1.2m long cable <br>
 ![Throttle](https://github.com/user-attachments/assets/6382327b-8442-433e-9d78-dcbfb9ca7ee9)
@@ -28,7 +28,7 @@ Regular 0.2m long cable <br>
 At least in my setup, the length of the USB-C cable doesn't seem to make a huge difference and therefore didn't help. 
 
 ## Use an active USB hub
-Use an good quality active USB for the pedals. Measurments have shown that using an active USB hub can (a) increase the voltage received by the ESP (4.4V vs 4.7V) and (b) reduce the 5V bus fluctuation. To verify that, the 5V signal received by the ESP was probed via osciloscope and can be seen below <br>
+Use an good quality active USB for the pedals. Measurements have shown that using an active USB hub can (a) increase the voltage received by the ESP (4.4V vs 4.7V) and (b) reduce the 5V bus fluctuation. To verify that, the 5V signal received by the ESP was probed via oscilloscope and can be seen below <br>
 ![ThrottlePowerTransisiton_withText](https://github.com/user-attachments/assets/e48e3521-7c8e-4186-a841-72daede7a777) <br>
 
 The USB hub used in the measurements can be found here [Amazon (affiliate)](https://amzn.to/4jUMJEQ) or [Aliexpress (affiliate)](https://s.click.aliexpress.com/e/_opNYbH6).
@@ -60,7 +60,9 @@ The DYLY-107 (200kg) reading shows a standard deviation of approx. 13g, whilst t
 The measured standard deviation of the cheap 300kg loadcell is 20g. 
 
 ## Conclusion
-The measured weight noise scales with the loadcell rating (compare cheap 100kg vs. 300kg loadcell traces), which is no supprise. Thus, to reduce force/weight measurement fluctuations, its best to select a loadcell with lower weight rating. Applying weight above the rating, might introduce non-linear beahvior (uncritical for pedal application) or in worst case damage the loadcell. Due to the limited number of loadcells, I couldn't judge whether DYLY-107 has a better noise figure than the cheaper loadcells.  
+The measured weight noise scales with the loadcell rating (compare cheap 100kg vs. 300kg loadcell traces), which is no supprise. Thus, to reduce force/weight measurement fluctuations, its best to select a loadcell with lower weight rating. Applying weight above the rating, might introduce non-linear beahvior (uncritical for pedal application) or in worst case damage the loadcell. 
+
+Due to the limited number of loadcells, I couldn't judge whether DYLY-107 has a better noise figure than the cheaper loadcells. If we'd interpolate a cheap 200kg loadcells standard deviation from the 100kg and 300kg variants, that'd be (8g+20g) / 2 = 14g. Thats a bit worse than what was estimated from the 200kg DYLY-107 variant. Its up to the user to decide whether 2g of variation is noticable.  
  
 
 # Firmware optimization
@@ -84,7 +86,7 @@ Activation of the wifi module on the ESP can cause dynamic load on the 5V signal
 ![image](https://github.com/user-attachments/assets/7c7751fa-0edb-4b0e-96ee-c4845f6ebeb5).
 The blue curve is the unfiltered loadcell reading, the red curve is the filtered loadcell reading. One can see spikes in the filtered loadcell reading all over the trace. Due to limited bandwidth of the serial line, roughly only every 3rd cycle is logged. Thus, some of the spikes in the unfiltered loadcell reading are missing in the plot. 
 
-Probing the 5V signal with an oscilliscope, shows large 5V signal fluctuations of about 190mVpp, see below <br>
+Probing the 5V signal with an oscilloscope, shows large 5V signal fluctuations of about 190mVpp, see below <br>
 ![image](https://github.com/user-attachments/assets/936ff614-7d67-49c0-b7de-eba73aaa7aba)
 
 
