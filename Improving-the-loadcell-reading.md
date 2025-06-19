@@ -37,6 +37,9 @@ Lets see what influence the loadcell selection has on the force readings. All lo
 The following plots show the loadcell readings over time/sample on in the left subplots. The right suplots show the histogram of the same data and thus gives a good picture of the noise distribution.
 
 ## Cheap loadcell 
+Cheap loadcell is used as a synonym for the loadcell referenced in the baseline deign repo. The loadcell deisgn looks like this: <br>
+<img width="200" alt="Wiring" src="https://github.com/user-attachments/assets/91344ae5-e0e3-4405-8b0e-27dd3453e57c">
+
 
 ### 100kg variant
 The 100kg loadcell readings indicate normally distributed force readings. The calculated standard deviation is 8g, see below <br>
@@ -49,6 +52,10 @@ The 100kg loadcell readings indicate normally distributed force readings. The ca
 
 
 ## DYLY-107 (200kg) 
+The DYLY-107 design looks like this: <br>
+<img width="200" alt="Wiring" src="https://github.com/user-attachments/assets/972f1450-8620-467f-8e36-5c8c6defe669">
+
+
 The 200kg DYLY-107 loadcell readings indicate normally distributed force readings. The calculated standard deviation is 13g, see below <br>
 ![Dyly107](https://github.com/user-attachments/assets/8fe67573-db2f-4ece-bebf-e9b460d3761a)
 
