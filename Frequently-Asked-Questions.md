@@ -33,3 +33,6 @@ After exporting the pedal state values, please check the force graph. Force fluc
 An example how the loadcells force readings should not look like, is depicted below <br>
 <img width="300" alt="image" src="https://github.com/user-attachments/assets/fe7b98c9-94a6-4003-bc02-59800ad168c0"> <br>
 The image shows some spikes in the raw signal (blue curve), but also spikes in the filtered signal (red curve), which in this case were caused by the ESPnow wireless communication leading to voltage fluctuation. The spikes in the red curve nearly reached 500g.
+
+## Reference guide
+To maximize the loadcell reading quality, follow this [guide](https://github.com/ChrGri/DIY-Sim-Racing-FFB-Pedal/wiki/Improving-the-loadcell-reading).
