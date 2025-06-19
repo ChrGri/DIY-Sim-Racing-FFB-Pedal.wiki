@@ -34,6 +34,8 @@ The usage of the active USB hub greatly increased the voltage received by the ES
 # Loadcell selection
 Lets see what influence the loadcell selection has on the force readings. All loadcells were calibrated to there nominal values in the Simhub plugin. During testing, the loadcells were left untouched and a trace was takes for roughly 10s. After that, a histogram of the loadcell reading is plotted and the empirical standard deviation is calculated from which we can gain knowledge about the signal fluctuation. 
 
+The following plots show the loadcell readings over time/sample on in the left subplots. The right suplots show the histogram of the same data and thus gives a good picture of the noise distribution.
+
 ## Cheap loadcell 
 
 ### 100kg variant
