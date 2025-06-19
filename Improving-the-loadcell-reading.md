@@ -17,15 +17,14 @@ The external Analog to an analog-to-digital converter (ADC) converts the analog 
 ## Use a good quality USB cable
 A significant portion of the provided USB voltage (up to 0.75V according to USB C standard) can be eaten up by the internal resistance of the USB cable. It is recommended to use a good-quality USB cable. Please refer to the video from [GreatScott](https://youtu.be/ZikvlsVDiQY?si=NYXuXkUrVr_sr_ea) for more information. 
 
-I only tested a regular 1.2m long USB-C cable and a 0.2m long regular USB-C cable. The 5V signal was probed with an oscilloscope. No significant difference in the 5V bus signal (mean and Vpp) was measured. For the sake of completeness, the oscilloscope plots are depicted below. At the bottom of the plots, the yellow numbers show the mean (e.g. 4.74V) and the voltage fluctuation (e.g. 66.7mVpp). 
+I only tested a regular 1.2m long USB-C cable and a 0.2m long regular USB-C cable. The 5V signal was probed with an oscilloscope. The measurements are depicted below. The line is the channel of interest. <br>
 
-Regular 1.2m long cable <br>
-![Throttle](https://github.com/user-attachments/assets/6382327b-8442-433e-9d78-dcbfb9ca7ee9)
+| Cable | Measurements plots | identified values |
+| ------------- | ------------- | ------------- | 
+| 1.2m regular cable | <img width="500" alt="Wiring" src="https://github.com/user-attachments/assets/6382327b-8442-433e-9d78-dcbfb9ca7ee9"> |  approx. 4.73 Vrms and 65mVpp |
+|0.2m regular cable | <img width="500" alt="Wiring" src="https://github.com/user-attachments/assets/89bac33c-e843-4588-96eb-da4735d7575c"> | approx. 4.74 Vrms and 67mVpp|
 
-Regular 0.2m long cable <br> 
-![ThrottleButSuperShortUsbCable](https://github.com/user-attachments/assets/89bac33c-e843-4588-96eb-da4735d7575c)
-
-In my setup, USB cable length didn’t significantly impact performance.
+The Vrms and Vpp values looked very close, indicating no significant difference by the used USB cable in my setup.
 
 
 
