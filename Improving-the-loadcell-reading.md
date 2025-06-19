@@ -39,16 +39,25 @@ The USB hub used in the measurements can be found here [Amazon (affiliate)](http
 The usage of the active USB hub greatly increased the voltage received by the ESP and by that alone increased the excitation voltage of the loadcell.
 
 # Loadcell selection
-Lets see what influence the loadcell selection has on the force readings.
+Lets see what influence the loadcell selection has on the force readings. All loadcells were calibrated to there nominal values in the Simhub plugin. During testing, the loadcells were left untouched and a trace was takes for roughly 10s. After that, a histogram of the loadcell reading is plotted and the empirical standard deviation is calculated from which we can gain knowledge about the signal fluctuation. 
 
 ## Cheap loadcell 
+
 ### 100kg variant
+The 100kg loadcell readings indicate normally distributed force readings. The calculated standard deviation is 8g, see below <br>
+![Cheap_100kg](https://github.com/user-attachments/assets/7c0bec1b-b350-4f9b-a864-accbcbd2996f)
+
 ### 200kg variant
 ### 300kg variant
 
-## DYLY-107
- 
+## DYLY-107 (200kg) 
+The 200kg DYLY-107 loadcell readings indicate normally distributed force readings. The calculated standard deviation is 13g, see below <br>
+![Dyly107](https://github.com/user-attachments/assets/8fe67573-db2f-4ece-bebf-e9b460d3761a)
 
+
+
+## Conclusion
+The DYLY-107 (200kg) reading shows a standard deviation of approx. 13g, whilst the cheaper loadcell (100kg) shows a standard deviation of roughly 19g. Since the loadcells 
 
 # Firmware optimization
 ## Sample rejection
