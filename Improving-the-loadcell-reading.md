@@ -81,7 +81,7 @@ Due to the limited number of loadcells, I couldn't judge whether DYLY-107 has a 
 Remaining voltage spikes can lead to sudden loadcell reading changes, beyond reasonable values. The pedal software contains a simple outlier detection and rejection which greatly helps suppress these sudden loadcell spikes. The code is depicted below: <br>
 ![image](https://github.com/user-attachments/assets/8c6ecbd0-99fe-454a-b613-c8c29033bf37)
 
-With the introduction of this outlier detection, the spikes from the uppermost image were easily detected during runtime and improved the pedal response by a lot.
+With the introduction of this outlier detection, the spikes from the uppermost image were easily detected during runtime and improved the pedal response by a lot. The change has been integrated into the official software an requires no user action.
 
 ## Kalman filter setting
 For additional digital smoothing of the loadcell reading, a [Kalman filter](https://en.wikipedia.org/wiki/Kalman_filter) was implemented. It contains dynamic a model to describe the loadcell response. It does not only allow smoothing of the loadcell signal but also estimates hidden states, like force-velocity and acceleration, which in turn are used in the damping effect module.
