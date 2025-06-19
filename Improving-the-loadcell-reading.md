@@ -47,17 +47,24 @@ Lets see what influence the loadcell selection has on the force readings. All lo
 The 100kg loadcell readings indicate normally distributed force readings. The calculated standard deviation is 8g, see below <br>
 ![Cheap_100kg](https://github.com/user-attachments/assets/7c0bec1b-b350-4f9b-a864-accbcbd2996f)
 
-### 200kg variant
 ### 300kg variant
+The 100kg loadcell readings indicate normally distributed force readings. The calculated standard deviation is 20g, see below <br>
+![CheapLoadcell_300kg](https://github.com/user-attachments/assets/7aca7aa3-1e57-4e6b-b921-b3cc7dd9907e)
+
+
 
 ## DYLY-107 (200kg) 
 The 200kg DYLY-107 loadcell readings indicate normally distributed force readings. The calculated standard deviation is 13g, see below <br>
 ![Dyly107](https://github.com/user-attachments/assets/8fe67573-db2f-4ece-bebf-e9b460d3761a)
 
 
+## Observations
+The DYLY-107 (200kg) reading shows a standard deviation of approx. 13g, whilst the cheaper loadcell (100kg) shows a standard deviation of roughly 8g. 
+The measured standard deviation of the cheap 300kg loadcell is 20g. 
 
 ## Conclusion
-The DYLY-107 (200kg) reading shows a standard deviation of approx. 13g, whilst the cheaper loadcell (100kg) shows a standard deviation of roughly 19g. Since the loadcells 
+The measured weight noise scales with the loadcell rating (compare cheap 100kg vs. 300kg loadcell traces), which is no supprise. Thus, to reduce force/weight measurement fluctuations, its best to select a loadcell with lower weight rating. Applying weight above the rating, might introduce non-linear beahvior (uncritical for pedal application) or in worst case damage the loadcell. Due to the limited number of loadcells, I couldn't judge whether DYLY-107 has a better noise figure than the cheaper loadcells.  
+ 
 
 # Firmware optimization
 ## Sample rejection
