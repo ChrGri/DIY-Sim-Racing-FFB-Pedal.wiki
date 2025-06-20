@@ -46,15 +46,15 @@ The usage of the active USB hub greatly increased the voltage received by the ES
 
 # Loadcell selection
 Let's see what influence the loadcell selection has on the force readings. I had three different loadcell variants available
-1. The big, cheap loadcell design referenced in the baseline design in  100kg rating
-2. The big, cheap loadcell design referenced in the baseline design in 300kg rating
+1. YZC-516C loadcell design, referenced in the baseline design in  100kg rating
+2. YZC-516C loadcell design, referenced in the baseline design in 300kg rating
 3. A smaller and more expensive DYLY-107, also referenced in the baseline repo, in 200kg rating.
 
 All loadcells were calibrated to their nominal rating in the Simhub plugin. During testing, the loadcells were left untouched and a trace was taken for approximately 10s. After that, a histogram of the loadcell reading is plotted and the empirical standard deviation is calculated from which we can gain knowledge about the signal fluctuation. 
 
 The following plots show the loadcell readings over time/sample in the left subplots. The right subplots show the histogram of the same data and thus give a good picture of the noise distribution.
 
-| info | cheap loadcell | DYLY-107 | 
+| info | YZC-516C | DYLY-107 | 
 | ------------- | ------------- | ------------- |
 |Design | <img width="200" alt="Wiring" src="https://github.com/user-attachments/assets/91344ae5-e0e3-4405-8b0e-27dd3453e57c">| <img width="200" alt="Wiring" src="https://github.com/user-attachments/assets/972f1450-8620-467f-8e36-5c8c6defe669"> |
 |100kg variant measurments| <img width="500" alt="Wiring" src="https://github.com/user-attachments/assets/7c0bec1b-b350-4f9b-a864-accbcbd2996f"> | not available |
@@ -63,12 +63,12 @@ The following plots show the loadcell readings over time/sample in the left subp
 
 
 ## Observations
-The DYLY-107 (200kg) reading shows a standard deviation of approx. 13g, whilst the cheaper loadcell (100kg) shows a standard deviation of roughly 8g for the 100kg rating variant and 20g for the 300kg variant. All histograms show normal distributed behavior.
+The DYLY-107 (200kg) reading shows a standard deviation of approx. 13g, whilst the YZC-516C loadcell (100kg) shows a standard deviation of roughly 8g for the 100kg rating variant and 20g for the 300kg variant. All histograms show normal distributed behavior.
 
 ## Conclusion
 The measured weight noise scales with the loadcell rating (compare cheap 100kg vs. 300kg loadcell traces), which is no surprise. Thus, to reduce force/weight measurement fluctuations, it's best to select a loadcell with a lower weight rating. Applying weight above the rating might introduce non-linear behavior (uncritical for pedal application) or in the worst case damage the loadcell. 
 
-Due to the limited number of loadcells, I couldn't judge whether DYLY-107 has a better noise figure than the cheaper loadcells. If we'd interpolate a cheap 200kg loadcells standard deviation from the 100kg and 300kg variants, that'd be (8g+20g) / 2 = 14g. That'd be 1g worse than what was estimated for the 200kg DYLY-107 variant. It's up to the user to decide whether this increase would be noticeable. 
+Due to the limited number of loadcells, I couldn't judge whether DYLY-107 has a better noise figure than the YZC-516C loadcells. If we'd interpolate a YZC-516C 200kg loadcells standard deviation from the 100kg and 300kg variants, that'd be (8g+20g) / 2 = 14g. That'd be 1g worse than what was estimated for the 200kg DYLY-107 variant. It's up to the user to decide whether this increase would be noticeable. 
 
 
 
