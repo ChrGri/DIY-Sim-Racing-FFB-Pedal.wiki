@@ -117,4 +117,40 @@ Exporting the pedal state logs indicates only small loadcell fluctuations and th
 Compared to the uppermost image, the loadcell reading is much nicer and so is the pedal feeling. Less grain and increased closed-loop stability, since better loadcell reading allowed to increase in the digital filter dynamic.
 
 # Further hardware optimizations
+
+## Ratiometric measurement 
+Ratiometric measurement is beneficial when the excitation voltage of the loadcell is noisy. By referencing the ADC's measurements to the same supply or reference voltage that powers the loadcell, any fluctuations or noise present on that supply affect both the input signal and the reference equally. As a result, the ratio remains stable, improving measurement accuracy and stability, especially in environments with noisy or unstable power.
+
+On V5 PCB, the loadcell excitation comes from the ESPs 5V bus. By soldering the loadcells excitation to the ADSs devboards reference voltage source (outport of the OPA350), as shown in the picture below, ratiometric measurement can be achieved.  <br>
+<img width="500" alt="0508 ADS1256_2" src="https://github.com/user-attachments/assets/6aa5da87-675d-4496-b47d-4c849f15af61" />
+Connecting the loadcell in between the operation amplifier and R3 reduces current flow through R3, which would cause an unwanted voltage drop of the reference voltage for the ADS1256 chip. 
+
+In practice it looks like this: <br>
+<img width="500" alt="0508 ADS1256_2" src="https://github.com/user-attachments/assets/bd10933d-d81a-4e9f-83f0-d8a1c2388d3d" />.
+
+### Measurments
+During testing, I found that my two ADS1256 dev boards seemed to be of different quality, as their load cell reading quality significantly differed. I have included measurements for both ADS boards below. For testing, I left the loadcell/pedal untouched while collecting pedal logs of roughly 1kB filesize. The trace log was repeated 5 times for each configuration for statistical reasons. To handle the excitation voltage change, the nominal loadcell rating setting in the Simhub plugin was adjusted from 200kg to 400kg, when using 2.5V to excite the loadcell.
+
+| Sample |good ADS 5V | good ADS 2.5V | bad ADS 5V | bad ADS 2.5 |
+| -------------| ------------- | ------------- | ------------- | ------------- |
+|1|<img width="200" alt="Wiring" src="https://github.com/user-attachments/assets/76555da7-a556-428d-bcb7-906f5a2a2143">|<img width="200" alt="Wiring" src="https://github.com/user-attachments/assets/8f314e58-d447-47d1-ad81-e30c3586c779">|<img width="200" alt="Wiring" src="https://github.com/user-attachments/assets/6041ea32-6853-4976-bc96-740fa74052a6">|<img width="200" alt="Wiring" src="https://github.com/user-attachments/assets/0822a7cb-340b-4db5-a9f7-699a05fe7a9f">|
+|2|<img width="200" alt="Wiring" src="https://github.com/user-attachments/assets/988f8d0d-a66f-403d-a178-6be5c3fcccd9">|<img width="200" alt="Wiring" src="https://github.com/user-attachments/assets/c5cc0c1c-800b-4433-ae7b-d1df1667e79c">|<img width="200" alt="Wiring" src="https://github.com/user-attachments/assets/4cd7117c-1b7e-48ed-ac6f-18aa506b7f9c">|<img width="200" alt="Wiring" src="https://github.com/user-attachments/assets/9f658207-31a8-4aa5-99ea-5c38b57d6d80">|
+|3|<img width="200" alt="Wiring" src="https://github.com/user-attachments/assets/a9bf590c-f68a-44e7-b4b0-56cc34204d5b">|<img width="200" alt="Wiring" src="https://github.com/user-attachments/assets/7c0e3d60-d4bb-43d8-9504-a31897f4f0cd">|<img width="200" alt="Wiring" src="https://github.com/user-attachments/assets/5f057ef3-5f0b-4f10-973c-10d5b360c7c2">|<img width="200" alt="Wiring" src="https://github.com/user-attachments/assets/e4cd1707-1d57-47c4-9383-6565cbdc03ce">|
+|4|<img width="200" alt="Wiring" src="https://github.com/user-attachments/assets/c02c91b7-b373-4ee9-84b9-d8746a33d6d7">|<img width="200" alt="Wiring" src="https://github.com/user-attachments/assets/f098482b-3870-4a07-8c9d-463e803127f2">|<img width="200" alt="Wiring" src="https://github.com/user-attachments/assets/470d7779-6d77-404d-824a-6ab58cc9a660">|<img width="200" alt="Wiring" src="https://github.com/user-attachments/assets/7807f18a-31de-4b5a-8369-0ddb06c01bbc">|
+|5|<img width="200" alt="Wiring" src="https://github.com/user-attachments/assets/a6e9a15a-49a5-40c1-8ce3-29efa724aae3">|<img width="200" alt="Wiring" src="https://github.com/user-attachments/assets/96be1a3a-90be-4752-873f-960b4cad9455">|<img width="200" alt="Wiring" src="https://github.com/user-attachments/assets/2ba3385e-ddbb-40d2-a47d-5a396aa7b79e">|<img width="200" alt="Wiring" src="https://github.com/user-attachments/assets/a60eec7d-8774-4bb8-a59b-e60c50e0bb60">|
+
+### Observations
+For the good ADS1256, the standard deviation for 5V excitation typically was around 10-11g. For 2.5V it was around 20g. 
+
+For the bad ADS1256, the standard deviation for 5V excitation typically was around 62g, and in the last measurement >90g. For the 2.5V excitation, it was typically around 20g. 
+
+### Conclusion
+For the good ADS1256, switching from 5V excitation to 2.5V doubled the identified standard deviation, which is as expected. 
+The bad ADS1256 had strong fluctuating measurements at 5V, resulting in a standard deviation >4 times larger compared to the good ADS. After switching to a 2.5V reference voltage source, the standard deviation decreased to 20g. The results follow the theory and thus prove a more consistent measurement when using a ratiometric measurement setup.  
+
+
+
+
+# Research
+
 Despite the good results, reducing the loadcell noise even further is under development. Current research to improve the loadcell readings even further is documented [here](https://github.com/ChrGri/DIY-Sim-Racing-FFB-Pedal/wiki/AS1256-optimization).
