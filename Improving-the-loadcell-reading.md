@@ -147,7 +147,7 @@ For the bad ADS1256, the standard deviation for 5V excitation typically was arou
 Also, the force reading from the 5V bad ADS plots shows some slower process fluctuations, making the reading fluctate between 0kg and 0.7kg, whereas all other measurements typically fluctuate between 0kg and 0.1kg.
 
 ### Conclusion
-For the good ADS1256, switching from 5V excitation to 2.5V doubled the identified standard deviation, which is as expected. 
+For the bad ADS1256, switching from 5V excitation to 2.5V doubled the identified standard deviation, which is as expected. 
 The bad ADS1256 had strong fluctuating measurements at 5V, resulting in a standard deviation >4 times larger compared to the good ADS. After switching to a 2.5V reference voltage source, the standard deviation decreased to 20g. The results follow the theory and thus prove a more consistent measurement when using a ratiometric measurement setup.  
 
 
