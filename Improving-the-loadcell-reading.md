@@ -123,7 +123,7 @@ Ratiometric measurement is beneficial when the excitation voltage of the loadcel
 
 On V5 PCB, the loadcell excitation comes from the ESPs 5V bus. By soldering the loadcells excitation to the ADSs devboards reference voltage source (outport of the OPA350), as shown in the picture below, ratiometric measurement can be achieved.  <br>
 <img width="500" alt="0508 ADS1256_2" src="https://github.com/user-attachments/assets/6aa5da87-675d-4496-b47d-4c849f15af61" /> <br>
-Connecting the loadcell in between the operation amplifier and R3 reduces current flow through R3, which would cause an unwanted voltage drop of the reference voltage for the ADS1256 chip. 
+Connecting the loadcell in between the operation amplifier and R2 reduces current flow through R2, which would cause an unwanted voltage drop of the reference voltage for the ADS1256 chip. 
 
 In practice it looks like this: <br>
 <img width="500" alt="0508 ADS1256_2" src="https://github.com/user-attachments/assets/bd10933d-d81a-4e9f-83f0-d8a1c2388d3d" />.
