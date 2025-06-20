@@ -150,7 +150,8 @@ Also, the force reading from the 5V bad ADS plots shows some slower process fluc
 For the bad ADS1256, switching from 5V excitation to 2.5V doubled the identified standard deviation, which is as expected. 
 The bad ADS1256 had strong fluctuating measurements at 5V, resulting in a standard deviation >4 times larger compared to the good ADS. After switching to a 2.5V reference voltage source, the standard deviation decreased to 20g. The results follow the theory and thus prove a more consistent measurement when using a ratiometric measurement setup.  
 
-
+# ADS1220
+Available ADS1220 dev boards have the advantage, that they expose the reference signal. This allows easy integration of ratiometric measurement setups. Tests with the ADS1220 will be done, when the test devices arrive. 
 
 
 # Research
