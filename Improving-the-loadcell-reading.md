@@ -122,7 +122,7 @@ Compared to the uppermost image, the loadcell reading is much nicer and so is th
 Ratiometric measurement is beneficial when the excitation voltage of the loadcell is noisy. By referencing the ADC's measurements to the same supply or reference voltage that powers the loadcell, any fluctuations or noise present on that supply affect both the input signal and the reference equally. As a result, the ratio remains stable, improving measurement accuracy and stability, especially in environments with noisy or unstable power.
 
 On V5 PCB, the loadcell excitation comes from the ESPs 5V bus. By soldering the loadcells excitation to the ADSs devboards reference voltage source (outport of the OPA350), as shown in the picture below, ratiometric measurement can be achieved.  <br>
-<img width="500" alt="0508 ADS1256_2" src="https://github.com/user-attachments/assets/6aa5da87-675d-4496-b47d-4c849f15af61" />
+<img width="500" alt="0508 ADS1256_2" src="https://github.com/user-attachments/assets/6aa5da87-675d-4496-b47d-4c849f15af61" /> <br>
 Connecting the loadcell in between the operation amplifier and R3 reduces current flow through R3, which would cause an unwanted voltage drop of the reference voltage for the ADS1256 chip. 
 
 In practice it looks like this: <br>
