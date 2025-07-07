@@ -151,8 +151,23 @@ For the bad ADS1256, switching from 5V excitation to 2.5V doubled the identified
 The bad ADS1256 had strong fluctuating measurements at 5V, resulting in a standard deviation >4 times larger compared to the good ADS. After switching to a 2.5V reference voltage source, the standard deviation decreased to 20g. The results follow the theory and thus prove a more consistent measurement when using a ratiometric measurement setup.  
 
 # ADS1220
-Available ADS1220 dev boards have the advantage, that they expose the reference signal. This allows easy integration of ratiometric measurement setups. Tests with the ADS1220 will be done, when the test devices arrive. 
+Available ADS1220 dev boards have the advantage, that they expose the reference signal. This allows easy integration of ratiometric measurement setups. With the DYLY-107 200kg loadcell following noise figure was observed <br>: 
+![newplot (3)](https://github.com/user-attachments/assets/4ea8cd9c-8f09-4e79-ada9-d290d6b41109)
 
+It looks to be on par with the ADS1256.
+
+
+
+
+# ADS1256, buffer vs. no buffer
+
+![image](https://github.com/user-attachments/assets/63d3a8ba-7480-4f4a-8712-efa37a430cfb)
+
+
+no buffer: <br>
+![newplot (2)](https://github.com/user-attachments/assets/b7923f40-620d-4f6d-a5cb-2806bcec9444)
+with buffer: <br>
+![newplot (4)](https://github.com/user-attachments/assets/f9761159-0b84-470d-bb9e-c1522b5c77c7)
 
 # Research
 
