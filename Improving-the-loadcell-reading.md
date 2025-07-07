@@ -169,6 +169,12 @@ no buffer: <br>
 with buffer: <br>
 ![newplot (4)](https://github.com/user-attachments/assets/f9761159-0b84-470d-bb9e-c1522b5c77c7)
 
+
+
+
+# Connecting the loadcell shield
+To check the influence of connecting the loadcell shield to ground, additional tests were done. Results to follow.
+
 # Research
 
 Despite the good results, reducing the loadcell noise even further is under development. Current research to improve the loadcell readings even further is documented [here](https://github.com/ChrGri/DIY-Sim-Racing-FFB-Pedal/wiki/AS1256-optimization).
