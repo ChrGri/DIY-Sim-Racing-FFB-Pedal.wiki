@@ -4,6 +4,15 @@ In a previous [wiki entry](https://github.com/ChrGri/DIY-Sim-Racing-FFB-Pedal/wi
 
 
 
+# Estimating the force mean in dynamic situations
+In this [wiki entry](https://github.com/ChrGri/DIY-Sim-Racing-FFB-Pedal/wiki/Improving-the-loadcell-reading), only the static loadcell fluctuations have been measured by not touching the pedal, taking multiple loadcell measurements over time and plotting the resulting sample distribution as a histogram. The noise figure looked normally distributed for most cases and the standard deviation was computed to rank the different configurations. 
+
+In this part, we'll focus on estimating the fluctuation, even when the pedal is not stationary and hence moving. To compute the fluctuation, we'll need the forces mean value, which depends on time, when pedal is moving. To estimate that mean, we take the raw-measurements of the loadcell and apply non-causal, forward-backwards filtering (Butterworth, 50Hz corner frequency). This non-causal filter doesn't induce any lag. 
+
+
+
+
+
 
 
 
