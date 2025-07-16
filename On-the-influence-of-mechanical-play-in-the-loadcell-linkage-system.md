@@ -41,7 +41,13 @@ The following plot represents a trace, where the pedal was left untouched at the
 
 ## Reducing mechanical play
 ### Reducing play
-To reduce the play in the linkage system, white teflon tape was wrapped around the M8 threaded rods until no play was felt anymore. 
+To reduce the play in the linkage system, at first, I tried using a precision 5mm steel shaft. The measurement from the shaft is depicted below <br>
+<img width="400" alt="newplot_21" src="https://github.com/user-attachments/assets/302b8e88-a425-4615-8dd6-1eabc8f58860" />.
+
+Although the 608z bearings I have are rated ABEC-7, there is significant play between the shaft and the bearing, visible by observing the light pass though test <br>
+<img width="400" alt="newplot_21" src="https://github.com/user-attachments/assets/59099ac9-29f1-452d-937e-9c259ed751c3" />.
+
+As an redneck engineering approach, I wrapped the M8 threaded rods until no play was felt anymore.
 
 ### Observation  
 A similar trace was captured and the data was processed. The resulting graph can be seen below <br>
