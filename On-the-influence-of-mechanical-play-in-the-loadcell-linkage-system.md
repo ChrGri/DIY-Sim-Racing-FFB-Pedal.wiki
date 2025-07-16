@@ -4,13 +4,59 @@ In a previous [wiki entry](https://github.com/ChrGri/DIY-Sim-Racing-FFB-Pedal/wi
 <img width="400" alt="Bildschirmfoto 2025-07-16 um 09 09 19" src="https://github.com/user-attachments/assets/c136b6c8-41d0-41e3-93c5-f9b60780eab7" />.
 
 
-# Estimating the force mean in dynamic situations
-In this [wiki entry](https://github.com/ChrGri/DIY-Sim-Racing-FFB-Pedal/wiki/Improving-the-loadcell-reading), only the static loadcell fluctuations have been measured by not touching the pedal, taking multiple loadcell measurements over time and plotting the resulting sample distribution as a histogram. The noise figure looked normally distributed for most cases and the standard deviation was computed to rank the different configurations. 
+# Estimating force fluctuations
 
-In this part, we'll focus on estimating the fluctuation, even when the pedal is not stationary and hence moving. To compute the fluctuation, we'll need the forces mean value, which depends on time, when pedal is moving. To estimate that mean, we take the raw-measurements of the loadcell and apply non-causal, forward-backwards filtering (4th order Butterworth, 30Hz cut-off frequency), see below <br>
+## In stationary situations (no external force applied to pedal, e.g. pedal not pressed)
+In this [wiki entry](https://github.com/ChrGri/DIY-Sim-Racing-FFB-Pedal/wiki/Improving-the-loadcell-reading), only the static loadcell fluctuations have been measured by not touching the pedal, taking multiple loadcell measurements over time and plotting the resulting sample distribution as a histogram, as depicted below <br>
+<img width="400" alt="456816390-8fe67573-db2f-4ece-bebf-e9b460d3761a" src="https://github.com/user-attachments/assets/5ab25f62-2a8b-4c81-b25c-708b9e0e0aa7" />.
+
+The left plot shows the raw loadcell measurements over time. The right plot shows the resulting histogram. The noise figure looks normally distributed. The resulting mean and standard deviation is shown in the title of the right hand subplot. The mean gives no valuable information and it's main purpose is to compute the standard deviation. The standard deviation $\sigma$ on the other hand describes the fluctuation of the samples. Assuming normal distribution, ca. 68%, 95% and 99.7% of the samples will be covered by an interval of $\pm \sigma$, $\pm 2\sigma$ and $\pm 3\sigma$, [see](https://en.wikipedia.org/wiki/Standard_deviation). That means, the smaller the computed standard deviation, the smaller the loadcell reading fluctuations. 
+
+Assuming normal distribution, the [mathematical formulas](https://en.wikipedia.org/wiki/Variance) and unbiased estimate of the mean and standard deviation are computed as <br>
+$\hat\mu = \frac{1}{N}\sum_{n=1}^N x_k$ and <br>
+$\hat\sigma = \sqrt{ \frac{1}{N-1}\sum_{n=1}^N (x_k - \hat\mu)^2 }$, <br>
+where $x_k$ is the k-th raw loadcell measurement.
+
+
+## In dynamic situations (when pedal is pressed)
+Estimating the standard deviation in dynamic situations is more challenging, since the mean is not constant anymore, but now changes over time $\mu(t)$. To estimate that mean, we take the raw-measurements of the loadcell and apply non-causal, forward-backwards filtering (4th order Butterworth, 30Hz cut-off frequency), see below <br>
 <img width="400" alt="image" src="https://github.com/user-attachments/assets/5b98fe2a-7a60-4694-a0c4-4da2daba50bc" />. <br>
-This [non-causal filter](https://github.com/ChrGri/DIY-Sim-Racing-FFB-Pedal/blob/develop/Validation/VisualizePedalLog.ipynb) doesn't induce any lag. The difference of the raw loadcell reading to this dynamic moving mean value, thus gives an estimate of the instantaneous fluctuation. An example is depicted below, where the difference is plotted in purple. One can see larger fluctuations at times, where the force is high (blue, red and green line) and lower fluctuations, when the force itself is low. <br>
+This [non-causal filter](https://github.com/ChrGri/DIY-Sim-Racing-FFB-Pedal/blob/develop/Validation/VisualizePedalLog.ipynb) doesn't induce any lag. The formula is non-trivial anymore, so lets spare it and just call the output $\hat\mu(t)$. 
+
+In the static situation, the standard deviation was estimated taking into account all samples. We'll take a smaller portion of the samples by windowing (0.2s was selected as a window). Only the samples within that windows timespan will be taken into account to compute the standard deviation now.
+
+
+
+The difference of the raw loadcell reading to this dynamic moving mean value, thus gives an estimate of the instantaneous fluctuation. An example is depicted below, where the difference is plotted in purple. One can see larger fluctuations at times, where the force is high (blue, red and green line) and lower fluctuations, when the force itself is low. <br>
 <img width="400" alt="image" src="https://github.com/user-attachments/assets/2b41f32a-11d2-4ea9-b9fb-6132d1d29418" />
+
+
+$\mu(t) = \frac{1}{N}\sum_{n=1}^N x_k$ and <br>
+$\sigma(t) = \sqrt{ \frac{1}{N-1}\sum_{n=1}^N (x_k - \mu(t))^2 }$, <br>
+where $x_k$ is the k-th raw loadcell measurement.
+
+
+# Real world measurements
+Lets see how mechanical play in the linkage system can deteriorate the loadcell reading and increase the estimated standard deviation in dynamic situations.
+
+## With mechanical play
+The following plot represents a trace, where the pedal was left untouched at the beginning, then pressed a few times. The raw loadcell measurment is plotted in blue, the non-causal filter mean estimate is plotted in red, the online-filtered signal is plotted in green. Their values are given on the left y-axis. The fluctuations 
+
+ vertical left axis 
+<img width="400" alt="newplot_21" src="https://github.com/user-attachments/assets/0783f543-f889-4115-9f70-7db6e441cc68" />
+
+## Without mechanical play
+<img width="400" alt="newplot_21" src="https://github.com/user-attachments/assets/0783f543-f889-4115-9f70-7db6e441cc68" />
+
+
+
+
+
+
+
+
+
+
 
 # Hypothesis testing
 Since the cause of the large fluctuations was not clear, multiple tests were done to check whether its EMI or mechanically caused. It was tested, whether the fluctuation changes, when
