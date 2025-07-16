@@ -32,10 +32,13 @@ $\hat\sigma_k = \sqrt{ \frac{1}{N-1}\sum_{n=k-M/2}^{k+M/2} (x_k - \hat\mu_k)^2 }
 Lets see how mechanical play in the linkage system can deteriorate the loadcell reading and increase the estimated standard deviation in dynamic situations.
 
 ## With mechanical play
-The following plot represents a trace, where the pedal was left untouched at the beginning, then pressed a few times. The raw loadcell measurment is plotted in blue, the non-causal filter mean estimate is plotted in red, the online-filtered signal is plotted in green. Their values are given on the left y-axis. The fluctuations $x_k - \hat\mu_k$ are plotted in purple. The $\hat\sigma_k$ is plotted in orange. Both values are shown in the right hand side y-axis.
+The following plot represents a [trace](https://github.com/user-attachments/files/21251213/WithPlay.txt), where the pedal was left untouched at the beginning, then pressed a few times. The raw loadcell measurment is plotted in blue and the non-causal filter mean estimate is plotted in red. Their values are given on the left y-axis. The fluctuations $x_k - \hat\mu_k$ are plotted in purple. The $\hat\sigma_k$ is plotted in orange. Both values are shown in the right hand side y-axis.
 
-<img width="400" alt="image" src="https://github.com/user-attachments/assets/2b41f32a-11d2-4ea9-b9fb-6132d1d29418" /> <br>
-<img width="400" alt="newplot_21" src="https://github.com/user-attachments/assets/0783f543-f889-4115-9f70-7db6e441cc68" />
+<img width="400" alt="newplot (22)" src="https://github.com/user-attachments/assets/fbc1e7da-a0f0-4d7e-8f77-e26777135aa9" />
+
+One can see, that the estimated standard deviation $\hat\sigma_k$ isn't constant over time (orange lines increase in height) and changes significantly when the pedal is beeing activated.
+
+
 
 
 
