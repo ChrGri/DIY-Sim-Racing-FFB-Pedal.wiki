@@ -1,10 +1,12 @@
 # Introduction 
 
-In a previous [wiki entry](https://github.com/ChrGri/DIY-Sim-Racing-FFB-Pedal/wiki/Improving-the-loadcell-reading), loadcell reading accuracy and precision have been analyzed. Software and hardware findings have been identified to improve the loadcell reading. In this wiki entry, we'll focus on analyzing the influence of mechanical play in the loadcell linkage system, in particular the upper and lower joints, see below <br>
-<img width="400" alt="Bildschirmfoto 2025-07-16 um 09 09 19" src="https://github.com/user-attachments/assets/c136b6c8-41d0-41e3-93c5-f9b60780eab7" />.
+In a previous [wiki entry](https://github.com/ChrGri/DIY-Sim-Racing-FFB-Pedal/wiki/Improving-the-loadcell-reading), loadcell reading accuracy and precision have been analyzed. Software and hardware findings have been identified to improve the loadcell reading. In this wiki entry, we'll focus on analyzing the loadcell precision further in dynamic situations, namely when the pedal is beeing pressed. Three topics will be analyzed in detail
+1. establish a method to quantify loadcell reading fluctuations in dynamic situations,
+2. use the method to analyse the influence of mechanical play in the loadcell linkage system, in particular the upper and lower joints, see below <br>
+<img width="400" alt="Bildschirmfoto 2025-07-16 um 09 09 19" src="https://github.com/user-attachments/assets/c136b6c8-41d0-41e3-93c5-f9b60780eab7" />,
+3. use the method to analyse the influence of using damping material (TPU) in the loadcell linkage system. 
 
-
-# Estimating force fluctuations
+# 1. Estimating force fluctuations
 
 ## In stationary situations (no external force applied to pedal, e.g. pedal not pressed)
 In this [wiki entry](https://github.com/ChrGri/DIY-Sim-Racing-FFB-Pedal/wiki/Improving-the-loadcell-reading), only the static loadcell fluctuations have been measured by not touching the pedal, taking multiple loadcell measurements over time and plotting the resulting sample distribution as a histogram, as depicted below <br>
@@ -28,7 +30,7 @@ $\hat\sigma_k = \sqrt{ \frac{1}{N-1}\sum_{n=k-M/2}^{k+M/2} (x_k - \hat\mu_k)^2 }
 
 
 
-# Real world measurements
+# 2. Analysis on the influence of mechanical play on loadcell fluctuations 
 Lets see how mechanical play in the linkage system can deteriorate the loadcell reading and increase the estimated standard deviation in dynamic situations.
 
 ## With mechanical play
@@ -60,14 +62,13 @@ As a redneck engineering approach, the M8 threaded rods were wrapped with white 
 A similar [trace](https://github.com/user-attachments/files/21252494/DiyFfbPedalStateLog_2.txt) was captured and the data was processed. The resulting graph can be seen below <br>
 <img width="400" alt="newplot (24)" src="https://github.com/user-attachments/assets/c94eec41-0461-444b-b457-2faeea2ac9d5" />.
 
-It can be seen, that the $\hat\sigma_k$ still increases, when the pedal moves. No meaningful difference can be observed.
+It can be seen, that the $\hat\sigma_k$ still increases, when the pedal moves. No meaningful difference was observed. 
 
 
 
 
 
-# TPU loadcell arm adapters
-As a followup test, the 
+# 3. Analysis on the influence of damping material on loadcell fluctuations
 
 Images taken from the CAD software of the adapted parts can be seen below: <br>
 <img width="400" alt="image" src="https://github.com/user-attachments/assets/f662728c-0261-4d44-a838-bca49b68c2e6" /> <br>
