@@ -23,7 +23,7 @@ Estimating the standard deviation in dynamic situations is more challenging, sin
 <img width="400" alt="image" src="https://github.com/user-attachments/assets/5b98fe2a-7a60-4694-a0c4-4da2daba50bc" />. <br>
 This [non-causal filter](https://github.com/ChrGri/DIY-Sim-Racing-FFB-Pedal/blob/develop/Validation/VisualizePedalLog.ipynb) doesn't induce any lag. The formula is non-trivial anymore, so lets spare it and just call the output $\hat\mu_k$. 
 
-In the static situation, the standard deviation was estimated taking into account all samples. We'll take a smaller portion of the samples by windowing (0.2s was selected as a window). Only the samples within that windows timespan will be taken into account to compute the standard deviation now, see formula below <br>:
+In the static situation, the standard deviation was estimated taking into account all samples. We'll take a smaller portion of the samples by windowing (0.2s was selected as a window). Only the samples within that windows timespan will be taken into account to compute the standard deviation now, see formula below:<br>
 $\hat\sigma_k = \sqrt{ \frac{1}{N-1}\sum_{n=k-M/2}^{k+M/2} (x_k - \hat\mu_k)^2 }$.
 
 
@@ -43,14 +43,15 @@ One can see, that the estimated standard deviation $\hat\sigma_k$ isn't constant
 
 
 ## Reducing mechanical play
-### Reducing play
+### First try
 To reduce the play in the linkage system, at first, I tried using a precision 5mm steel shaft. The measurement from the shaft is depicted below <br>
 <img width="400" alt="newplot_21" src="https://github.com/user-attachments/assets/302b8e88-a425-4615-8dd6-1eabc8f58860" />.
 
-Although the 608z bearings I have are rated ABEC-7, there is significant play between the shaft and the bearing, visible by observing the light pass though test <br>
+Although the 608z bearings are rated ABEC-7, there is significant play between the shaft and the bearing, visible by observing the light pass through test <br>
 <img width="400" alt="newplot_21" src="https://github.com/user-attachments/assets/59099ac9-29f1-452d-937e-9c259ed751c3" />.
 
-As an redneck engineering approach, I wrapped the M8 threaded rods until no play was felt anymore, see <br>
+### Second try
+As a redneck engineering approach, the M8 threaded rods were wrapped with white teflon tape, until no play was felt anymore, see <br>
 <img width="400" alt="newplot (23)" src="https://github.com/user-attachments/assets/f29252b8-8fb1-46cb-a5c0-afa058e65752" /> <br>
 <img width="400" alt="newplot (23)" src="https://github.com/user-attachments/assets/284c35a5-1902-4efb-98aa-0af422adf138" />.
 
@@ -59,7 +60,7 @@ As an redneck engineering approach, I wrapped the M8 threaded rods until no play
 A similar [trace](https://github.com/user-attachments/files/21252494/DiyFfbPedalStateLog_2.txt) was captured and the data was processed. The resulting graph can be seen below <br>
 <img width="400" alt="newplot (24)" src="https://github.com/user-attachments/assets/c94eec41-0461-444b-b457-2faeea2ac9d5" />.
 
-It can be seen, that the $\hat\sigma_k$ is a bit more even now, when the pedal is moving.
+It can be seen, that the $\hat\sigma_k$ still increases, when the pedal moves. No meaningful difference can be observed.
 
 
 
