@@ -4,7 +4,8 @@ In a previous [wiki entry](https://github.com/ChrGri/DIY-Sim-Racing-FFB-Pedal/wi
 1. Establish a method to quantify loadcell reading fluctuations in dynamic situations.
 2. Use the method to analyze the influence of mechanical play in the loadcell linkage system, in particular the upper and lower joints; see below. <br>
 <img width="400" alt="Bildschirmfoto 2025-07-16 um 09 09 19" src="https://github.com/user-attachments/assets/c136b6c8-41d0-41e3-93c5-f9b60780eab7" />,
-3. Use the method to analyze the influence of using damping material (TPU) in the loadcell linkage system. 
+3. Use the method to analyze the influence of using damping material (TPU) in the loadcell linkage system, like 3D printed loadcell adapters as shown below <br>
+<img width="400" alt="Bildschirmfoto 2025-07-16 um 09 09 19" src="https://github.com/user-attachments/assets/bf49abf7-82e5-4c15-bf7d-a8206634ec7f" />.
 
 # 1. Estimating force fluctuations
 
@@ -74,6 +75,10 @@ It can be seen that the $\hat\sigma_k$ still increases when the pedal moves. No 
 The fluctuations of the loadcell reading might be caused by some higher frequency or nonlinear inputs. To attenuate higher frequency components, adding flexible material into the linkage system has been analyzed. In particular, the loadcell linkage adapters have been printed from flexible 95A TPU. To make the block even softer, additional cutouts have been added. The CAD models of the modified blocks are depicted below. <br>
 <img width="400" alt="image" src="https://github.com/user-attachments/assets/f662728c-0261-4d44-a838-bca49b68c2e6" /> <br>
 <img width="400" alt="image" src="https://github.com/user-attachments/assets/2a539a63-0fb4-4a17-a148-359bb0d64728" />.
+
+An GIF showing the flexibility of the printed adapter can is depicted below <br>
+<img width="400" alt="Bildschirmfoto 2025-07-16 um 09 09 19" src="https://github.com/user-attachments/assets/bf49abf7-82e5-4c15-bf7d-a8206634ec7f" />.
+
 
 Similarly as before, pedal traces have been collected. The plots of an example trace are shown below. <br>
 <img width="400" alt="newplot_21" src="https://github.com/user-attachments/assets/0783f543-f889-4115-9f70-7db6e441cc68" />. <br>
