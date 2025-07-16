@@ -82,7 +82,7 @@ An GIF showing the flexibility of the printed adapter can is depicted below <br>
 
 
 A pedal [trace](https://github.com/user-attachments/files/21265834/DiyFfbPedalStateLog_2.txt) has been collected and its plot is shown below. <br>
-<img width="400" alt="newplot_21" src="https://github.com/user-attachments/assets/0783f543-f889-4115-9f70-7db6e441cc68" />. <br>
+<img width="400" alt="newplot (28)" src="https://github.com/user-attachments/assets/e002cbad-de59-4128-8d9d-7c7d5ce8e69a" />. <br>
 
 In contrast to the previous plots, a significantly reduced increase in the standard deviation when the pedal is being pressed can be observed. Did the rolling standard deviation often reach up to 0.05kg in the traces with hard plastic adapter blocks before, it now typically only reaches half of that. That is a substantial improvement. However, in steady state the standard deviation typically was 0.011kg, which was exceeded by a factor of 2 in dynamic situations.  
 
