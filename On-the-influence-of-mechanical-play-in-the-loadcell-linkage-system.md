@@ -56,16 +56,26 @@ As an redneck engineering approach, I wrapped the M8 threaded rods until no play
 
 
 ### Observation  
-A similar [trace](https://github.com/user-attachments/files/21251771/DiyFfbPedalStateLog_2.txt) was captured and the data was processed. The resulting graph can be seen below <br>
-<img width="400" alt="newplot (23)" src="https://github.com/user-attachments/assets/64a19da0-1071-4a72-85cd-d380d8aef42f" />
+A similar [trace](https://github.com/user-attachments/files/21252494/DiyFfbPedalStateLog_2.txt) was captured and the data was processed. The resulting graph can be seen below <br>
+<img width="400" alt="newplot (24)" src="https://github.com/user-attachments/assets/c94eec41-0461-444b-b457-2faeea2ac9d5" />.
 
 It can be seen, that the $\hat\sigma_k$ is a bit more even now, when the pedal is moving.
 
 
 
 
+
 # TPU loadcell arm adapters
-<img width="400" alt="newplot_21" src="https://github.com/user-attachments/assets/0783f543-f889-4115-9f70-7db6e441cc68" />.
+As a followup test, the 
+
+Images taken from the CAD software of the adapted parts can be seen below: <br>
+<img width="400" alt="image" src="https://github.com/user-attachments/assets/f662728c-0261-4d44-a838-bca49b68c2e6" /> <br>
+<img width="400" alt="image" src="https://github.com/user-attachments/assets/2a539a63-0fb4-4a17-a148-359bb0d64728" />.
+
+
+<img width="400" alt="newplot_21" src="https://github.com/user-attachments/assets/0783f543-f889-4115-9f70-7db6e441cc68" />. <br>
+
+
 much more even now and doesn't show the large increases, when pedal is moving anymore. Subjectively, closed-loop stability was improved a lot since pedal oscillations were harder to trigger.
 
 
@@ -91,9 +101,6 @@ Since the cause of the large fluctuations was not clear, multiple tests were don
 Since hypothesis 1. to 3. didn't show any improvements in the data, we'll skip showing them here. What made a meaningfull difference though, was hypothesis 4. From that the conclusion was made, that the larger force fluctuations might be caused by play in the pedal arm and/or accelerartion/jerk spikes applied on the loadell. To mitigate them, the loadcell connection arms, marked in the following image in red, have been 3d printed from soft TPU for testing. <br>
 <img width="400" alt="image" src="https://github.com/user-attachments/assets/b82daaba-09ad-4cb3-a934-8c12b1e2cb62" />
 
-Images taken from the CAD software of the adapted parts can be seen below: <br>
-<img width="400" alt="image" src="https://github.com/user-attachments/assets/f662728c-0261-4d44-a838-bca49b68c2e6" /> <br>
-<img width="400" alt="image" src="https://github.com/user-attachments/assets/2a539a63-0fb4-4a17-a148-359bb0d64728" />.
 
 
 With that change, a similar force trace looks like that <br>
