@@ -50,13 +50,23 @@ To reduce the play in the linkage system, at first, I tried using a precision 5m
 Although the 608z bearings I have are rated ABEC-7, there is significant play between the shaft and the bearing, visible by observing the light pass though test <br>
 <img width="400" alt="newplot_21" src="https://github.com/user-attachments/assets/59099ac9-29f1-452d-937e-9c259ed751c3" />.
 
-As an redneck engineering approach, I wrapped the M8 threaded rods until no play was felt anymore.
+As an redneck engineering approach, I wrapped the M8 threaded rods until no play was felt anymore, see <br>
+<img width="400" alt="newplot (23)" src="https://github.com/user-attachments/assets/f29252b8-8fb1-46cb-a5c0-afa058e65752" /> <br>
+<img width="400" alt="newplot (23)" src="https://github.com/user-attachments/assets/284c35a5-1902-4efb-98aa-0af422adf138" />.
+
 
 ### Observation  
-A similar trace was captured and the data was processed. The resulting graph can be seen below <br>
-<img width="400" alt="newplot_21" src="https://github.com/user-attachments/assets/0783f543-f889-4115-9f70-7db6e441cc68" />.
+A similar [trace](https://github.com/user-attachments/files/21251771/DiyFfbPedalStateLog_2.txt) was captured and the data was processed. The resulting graph can be seen below <br>
+<img width="400" alt="newplot (23)" src="https://github.com/user-attachments/assets/64a19da0-1071-4a72-85cd-d380d8aef42f" />
 
-It can be seen, that the $\hat\sigma_k$ is much more even now and doesn't show the large increases, when pedal is moving anymore. Subjectively, closed-loop stability was improved a lot since pedal oscillations were harder to trigger.
+It can be seen, that the $\hat\sigma_k$ is a bit more even now, when the pedal is moving.
+
+
+
+
+# TPU loadcell arm adapters
+<img width="400" alt="newplot_21" src="https://github.com/user-attachments/assets/0783f543-f889-4115-9f70-7db6e441cc68" />.
+much more even now and doesn't show the large increases, when pedal is moving anymore. Subjectively, closed-loop stability was improved a lot since pedal oscillations were harder to trigger.
 
 
 # Conclusion
