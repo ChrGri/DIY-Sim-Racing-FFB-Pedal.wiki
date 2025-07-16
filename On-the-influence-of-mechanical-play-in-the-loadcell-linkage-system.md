@@ -32,20 +32,26 @@ $\hat\sigma_k = \sqrt{ \frac{1}{N-1}\sum_{n=k-M/2}^{k+M/2} (x_k - \hat\mu_k)^2 }
 Lets see how mechanical play in the linkage system can deteriorate the loadcell reading and increase the estimated standard deviation in dynamic situations.
 
 ## With mechanical play
-The following plot represents a trace, where the pedal was left untouched at the beginning, then pressed a few times. The raw loadcell measurment is plotted in blue, the non-causal filter mean estimate is plotted in red, the online-filtered signal is plotted in green. Their values are given on the left y-axis. The fluctuations $x_k - \hat\mu_k$ are ploted in purple. The $\hat\sigma_k$ is ploted in orange. Both values are shown in the right hand side y-axis.
+The following plot represents a trace, where the pedal was left untouched at the beginning, then pressed a few times. The raw loadcell measurment is plotted in blue, the non-causal filter mean estimate is plotted in red, the online-filtered signal is plotted in green. Their values are given on the left y-axis. The fluctuations $x_k - \hat\mu_k$ are plotted in purple. The $\hat\sigma_k$ is plotted in orange. Both values are shown in the right hand side y-axis.
 
-<img width="400" alt="image" src="https://github.com/user-attachments/assets/2b41f32a-11d2-4ea9-b9fb-6132d1d29418" />
-
+<img width="400" alt="image" src="https://github.com/user-attachments/assets/2b41f32a-11d2-4ea9-b9fb-6132d1d29418" /> <br>
 <img width="400" alt="newplot_21" src="https://github.com/user-attachments/assets/0783f543-f889-4115-9f70-7db6e441cc68" />
 
-## Without mechanical play
+
+
+## Reducing mechanical play
 ### Reducing play
 To reduce the play in the linkage system, white teflon tape was wrapped around the M8 threaded rods until no play was felt anymore. 
 
+### Observation  
+A similar trace was captured and the data was processed. The resulting graph can be seen below <br>
+<img width="400" alt="newplot_21" src="https://github.com/user-attachments/assets/0783f543-f889-4115-9f70-7db6e441cc68" />.
 
-###  
-<img width="400" alt="newplot_21" src="https://github.com/user-attachments/assets/0783f543-f889-4115-9f70-7db6e441cc68" />
+It can be seen, that the $\hat\sigma_k$ is much more even now and doesn't show the large increases, when pedal is moving anymore. Subjectively, closed-loop stability was improved a lot since pedal oscillations were harder to trigger.
 
+
+# Conclusion
+In the precious section, the influence of mechanical play in the loadcell linkage has been analyzed. It was shown how to estimate loadcell fluctuations in dynamic situations. Traces from pedal with and without mechanical play in the linkage system have been recorded and it was shown, that loadcell fluctuation can increase during pedal movement, when theres significant play in the linkage system. By reducing the mechanical play in the system, the fluctuations have been greatly reduced, potentially improving the closed-loop behavior of the pedal and reducing the risk of pedal oscillations.
 
 
 
