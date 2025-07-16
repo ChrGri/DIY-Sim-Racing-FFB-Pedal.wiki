@@ -1,3 +1,6 @@
+> **TL;DR:**  
+> This article presents a method to quantify loadcell signal fluctuations during dynamic pedal movement in a DIY force-feedback sim racing pedal. It evaluates the effects of mechanical play and flexible (TPU) adapter materials on signal stability. Results show that eliminating mechanical play had minimal effect, while using damping material (TPU) significantly reduced loadcell noise during pedal activation, potentially improving control loop stability and reducing oscillations.
+
 # Introduction 
 
 In a previous [wiki entry](https://github.com/ChrGri/DIY-Sim-Racing-FFB-Pedal/wiki/Improving-the-loadcell-reading), loadcell reading accuracy and precision have been analyzed. Software and hardware improvements were identified to enhance the loadcell readings. In this wiki entry, we'll focus on analyzing the loadcell precision further in dynamic situations, namely when the pedal is being pressed. Three topics will be analyzed in detail.
