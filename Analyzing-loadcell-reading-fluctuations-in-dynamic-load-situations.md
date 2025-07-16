@@ -54,7 +54,8 @@ To reduce the play in the linkage system, at first, I tried using a precision 5m
 <img width="400" alt="newplot_21" src="https://github.com/user-attachments/assets/302b8e88-a425-4615-8dd6-1eabc8f58860" />.
 
 Although the 608z bearings are rated ABEC-7, there is significant play between the shaft and the bearing, visible by observing the light pass-through test. <br>
-<img width="400" alt="newplot_21" src="https://github.com/user-attachments/assets/59099ac9-29f1-452d-937e-9c259ed751c3" />.
+<img width="400" alt="newplot_21" src="https://github.com/user-attachments/assets/cd8aed80-154b-4ba7-82db-660bbb6e84c9" />.
+
 
 ### Second try
 As a redneck engineering approach, the M8 threaded rods were wrapped with white Teflon tape until no play was felt anymore; see <br>
