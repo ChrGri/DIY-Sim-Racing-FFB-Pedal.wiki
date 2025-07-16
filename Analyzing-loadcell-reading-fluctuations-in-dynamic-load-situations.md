@@ -35,6 +35,9 @@ $\hat\sigma_k = \sqrt{ \frac{1}{N-1}\sum_{n=k-M/2}^{k+M/2} (x_k - \hat\mu_k)^2 }
 Lets see how mechanical play in the linkage system can deteriorate the loadcell reading and increase the estimated standard deviation in dynamic situations.
 
 ## With mechanical play
+For the sake of completeness, the play in the linkage system was measured to be roughly 0.5mm, as shown below <br> 
+<img width="400" alt="newplot (22)" src="https://github.com/user-attachments/assets/aee68b64-5f25-49a1-81dc-46a3ed4545c0" />.
+
 The following plot represents a [trace](https://github.com/user-attachments/files/21251213/WithPlay.txt) where the pedal was left untouched at the beginning and then pressed a few times. The raw loadcell measurement is plotted in blue, and the non-causal filter mean estimate is plotted in red. Their values are given on the left y-axis. The fluctuations $x_k - \hat\mu_k$ are plotted in purple. The $\hat\sigma_k$ is plotted in orange. Both values are shown on the right-hand-side y-axis.
 
 <img width="400" alt="newplot (22)" src="https://github.com/user-attachments/assets/fbc1e7da-a0f0-4d7e-8f77-e26777135aa9" />
