@@ -68,21 +68,22 @@ It can be seen, that the $\hat\sigma_k$ still increases, when the pedal moves. N
 
 
 
-# 3. Analysis on the influence of damping material on loadcell fluctuations
 
-Images taken from the CAD software of the adapted parts can be seen below: <br>
+
+# 3. Analysis on the influence of damping material on loadcell fluctuations
+The fluctuations of the loadcell reading might be caused by some higher frequency or nonlinear inputs. To attenuate higher frequency components, adding flexible material into the linkage system has been analyzed. In particular, the loadcell linkage adapters have been printed from flexible 95A TPU. To make the block even softer, additional cutouts have been added. The CAD models of the modified blocks are depicted below <br>
 <img width="400" alt="image" src="https://github.com/user-attachments/assets/f662728c-0261-4d44-a838-bca49b68c2e6" /> <br>
 <img width="400" alt="image" src="https://github.com/user-attachments/assets/2a539a63-0fb4-4a17-a148-359bb0d64728" />.
 
-
+Similarly as before, pedals traces have been collected. The plots of an example trace can is shown below <br>
 <img width="400" alt="newplot_21" src="https://github.com/user-attachments/assets/0783f543-f889-4115-9f70-7db6e441cc68" />. <br>
 
-
-much more even now and doesn't show the large increases, when pedal is moving anymore. Subjectively, closed-loop stability was improved a lot since pedal oscillations were harder to trigger.
-
+In contrast to the previous plots, a significant reduced increase of the standard deviation when pedal is beeing pressed can be observed. Subjectively, the pedal felt smoother and closed-loop stability seems to be improved, since pedal oscillations were harder to trigger. I haven't felt any added cushion when pressing the pedal compared to the metal/hard plastic adapters. From that standpoint, the TPU adapters could have been made even softer for the purpose of this test. What hasn't been checked so far, is the longlife resiliance of the TPU parts. This is an ongoing topic.
 
 # Conclusion
-In the precious section, the influence of mechanical play in the loadcell linkage has been analyzed. It was shown how to estimate loadcell fluctuations in dynamic situations. Traces from pedal with and without mechanical play in the linkage system have been recorded and it was shown, that loadcell fluctuation can increase during pedal movement, when theres significant play in the linkage system. By reducing the mechanical play in the system, the fluctuations have been greatly reduced, potentially improving the closed-loop behavior of the pedal and reducing the risk of pedal oscillations.
+This document proposed an algorithm about estimating the loadcell reading fluctuations evnen in dynamic situations. Data was captured from a pedal with mechanical play in the loadcell linkage system and from a pedal (actually same pedal but modified linkage) with zero mechanical play in the loadcell linkage system. The data don't show an significant difference in loadcell reading fluctuatiions. 
+
+In the previous section, the influence of using flexible material in the linkage system has been analyzed. The loadcell arm adapters have been 3d printed out from TPU. A similar trace was captured. The data shows a significant reduction in loadcell reading fluctuations, potentially improving the closed-loop behavior of the pedal and reducing the risk of pedal oscillations.
 
 
 
@@ -93,22 +94,6 @@ In the precious section, the influence of mechanical play in the loadcell linkag
 
 
 
-# Hypothesis testing
-Since the cause of the large fluctuations was not clear, multiple tests were done to check whether its EMI or mechanically caused. It was tested, whether the fluctuation changes, when
-1. the PCB was placed at a larger distance from the servo motor
-2. the 36V power bus is removed from the PCB and the servo is fed from the PSU instead 
-3. moving the loadcell location more away from the servo
-4. unhinging the loadcell arm from the pedal arm and applying force to the loadcell arm directly.
-
-Since hypothesis 1. to 3. didn't show any improvements in the data, we'll skip showing them here. What made a meaningfull difference though, was hypothesis 4. From that the conclusion was made, that the larger force fluctuations might be caused by play in the pedal arm and/or accelerartion/jerk spikes applied on the loadell. To mitigate them, the loadcell connection arms, marked in the following image in red, have been 3d printed from soft TPU for testing. <br>
-<img width="400" alt="image" src="https://github.com/user-attachments/assets/b82daaba-09ad-4cb3-a934-8c12b1e2cb62" />
-
-
-
-With that change, a similar force trace looks like that <br>
-<img width="400" alt="image" src="https://github.com/user-attachments/assets/37b49225-88eb-4e02-a365-f299c9fe258d" />.
-
-One can see a significant reduction in the estimated loadcell fluctuation. The pedal feel can be described as noticeably smoother. I haven't felt any added cushion when pressing the pedal compared to the metal/hard plastic adapters. From that standpoint, the TPU adapters could have been made softer for the testing. What hasn't been checked so far is the longlife resiliance of the TPU parts. This is an ongoing topic.
 
 
 
