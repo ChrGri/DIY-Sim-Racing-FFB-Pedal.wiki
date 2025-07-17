@@ -79,7 +79,7 @@ It can be seen that the $\hat\sigma_k$ still increases when the pedal moves. No 
 
 
 # 3. Analysis of the influence of damping material on loadcell fluctuations
-Loadcell reading fluctuations may be caused by high-frequency or nonlinear disturbances. To attenuate higher frequency components, adding flexible material into the linkage system has been analyzed. In particular, the loadcell linkage adapters have been printed from flexible 95A TPU. To make the block even softer, additional cutouts have been added. The CAD models of the modified blocks are depicted below. <br>
+Loadcell reading fluctuations may be caused by high-frequency or nonlinear disturbances, e.g. motor detent, rail roughness. To attenuate higher frequency components, adding flexible material into the linkage system has been analyzed. In particular, the loadcell linkage adapters have been printed from flexible 95A TPU. To make the block even softer, additional cutouts have been added. The CAD models of the modified blocks are depicted below. <br>
 <img width="400" alt="image" src="https://github.com/user-attachments/assets/f662728c-0261-4d44-a838-bca49b68c2e6" /> <br>
 <img width="400" alt="image" src="https://github.com/user-attachments/assets/2a539a63-0fb4-4a17-a148-359bb0d64728" />.
 
