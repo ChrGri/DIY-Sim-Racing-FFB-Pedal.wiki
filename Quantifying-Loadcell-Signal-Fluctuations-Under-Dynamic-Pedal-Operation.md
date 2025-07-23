@@ -28,8 +28,9 @@ where $x_k$ is the k-th raw loadcell measurement.
 Estimating the standard deviation in dynamic situations is more challenging, since the mean is not constant anymore but now changes over time $\mu_k$. To estimate that mean, we take the raw measurements of the loadcell and apply non-causal, forward-backward filtering (4th order Butterworth, 30 Hz cut-off frequency); see below. <br>
 <img width="400" alt="image" src="https://github.com/user-attachments/assets/5b98fe2a-7a60-4694-a0c4-4da2daba50bc" />. <br>
 This [non-causal filter](https://github.com/ChrGri/DIY-Sim-Racing-FFB-Pedal/blob/develop/Validation/VisualizePedalLog.ipynb) doesn't induce any lag. The formula is non-trivial and will be omitted for brevity and just call the output $\hat\mu_k$. The following plot shows the raw measurement in blue and $\hat\mu_k$ in red.<br>
-<img width="400" alt="newplot (32)" src="https://github.com/user-attachments/assets/db9ea01c-a335-4b15-ab12-ed096d1d7418" /><br>
-The red curve essentially represents a smoother version of the blue curve.
+<img width="400" alt="newplot (33)" src="https://github.com/user-attachments/assets/33a2452b-8643-4c71-8fa5-42f25790749e" />
+<br>
+The red curve essentially represents a smoother version of the blue curve without the high frequency noise. 
 
 In the static situation, the standard deviation was estimated taking into account all samples. We'll take a smaller portion of the samples by windowing (0.2 s was selected as a window). Only samples within that time window are used to compute the standard deviation now; see the formula below:<br>
 $\hat\sigma_k = \sqrt{ \frac{1}{N-1}\sum_{n=k-M/2}^{k+M/2} (x_k - \hat\mu_k)^2 }$.
