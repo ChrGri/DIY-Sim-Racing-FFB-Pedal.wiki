@@ -56,7 +56,7 @@ One can see that the estimated standard deviation $\hat\sigma_k$ isn't constant 
 
 ## Reducing mechanical play
 ### First try
-To reduce the play in the linkage system, at first, I tried using a precision 5mm steel shaft. The measurement from the shaft is depicted below <br>
+To reduce the play in the linkage system, at first, I tried using a precision 8mm steel shaft. The measurement from the shaft is depicted below <br>
 <img width="400" alt="newplot_21" src="https://github.com/user-attachments/assets/302b8e88-a425-4615-8dd6-1eabc8f58860" />.
 
 Despite the 608Z bearings being rated ABEC-7, there was noticeable play between the shaft and the bearing, visible by observing the light pass-through test. <br>
