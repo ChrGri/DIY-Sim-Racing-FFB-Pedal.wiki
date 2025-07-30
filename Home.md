@@ -38,7 +38,7 @@ This is really a capability of the V3 board and, unless you want to use vJoy, is
 
 ## Choosing PCBs
 > [!NOTE]
-> The project is in the middle of a change in control boards. The V3/V4 boards are historically the best way to implement your pedal but the project is moving towards fully assembled "PCBA" boards that you can order and will turn up fully soldered and ready to be connected.
+> The project sometimes moves fast, especially the V3/4/5/6 control boards. Don't worry if you have an older board, they're still supported! The V3/V4 boards are historically the best way to implement your pedal but the project is moving towards fully assembled "PCBA" boards that you can order and will turn up (almost) fully soldered and ready to be connected with no crimping tools needed!
 
 There are three main PCB designs you can choose from. Some hardware designs will specify a specific PCB (although that can always be changed!) but you can usually choose freely between the different control boards. The three boards recommended today are:
 ### [Gilphilbert PCBA](https://github.com/gilphilbert/DIY-Sim-Racing-FFB-Pedal-PCBs/tree/main/v2)
