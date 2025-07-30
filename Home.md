@@ -28,15 +28,15 @@ It's actually fairly simple (because the hard work has been done for you and you
 There are a number of hardware designs you can use, or even create your own! Most people start with one of the more simple designs, then change it if they feel it can be improved for their use-case. These will include the parts you need for that specific design as well as the CAD files needed. Many are documented in [the hardware repo](https://github.com/ChrGri/DIY-Sim-Racing-FFB-Pedal-Mechanical-Design), but you will also find many more in the Discord server. We encourage you to join the community and ask questions and detail your build!
 
 ## Choosing connectivity
-How you select your PCB (coming up next...) will, at least partly, depend on what connectivity you want. There are a few different methods:
+It might seem that wireless would be slower than USB, but actually they're about the same! In reality you won't be able to tell the difference. Wireless is often actually easy to setup and configure in your sims.
 ### Wireless 
-[Wireless-setup,This is the newest connectivity option](https://github.com/ChrGri/DIY-Sim-Racing-FFB-Pedal/wiki/Wireless-setup) and is currently in testing, but it has the potential to be the easiest to set up (especially for new devices) and only requires a single port, no matter how many pedals you have. The control board in every pedal is wireless-capable, meaning it doesn't matter which board you select, you will still be able to use wireless! The wireless connection is a point-to-point connection for the pedals to the PC via a pedal controller ("Bridge") which plugs into your PC. From there, the pedals are automatically detected and added to the plugin. The easiest board for this configuration is gilphilbert's PCBA design, which features pedal function switches (gas, brake, throttle).
+[Wireless](https://github.com/ChrGri/DIY-Sim-Racing-FFB-Pedal/wiki/Wireless-setup) is the newest connectivity option but can be the easiest to set up (especially for new devices) and only requires a single USB port, no matter how many pedals you have. The control board in every pedal is wireless-capable, meaning it doesn't matter which board you select, you will still be able to use wireless! The wireless connection is a point-to-point connection for the pedals to the PC via a pedal controller ("Bridge") which plugs into your PC. From there, the pedals are automatically detected and added to the plugin. The easiest board for this configuration is gilphilbert's PCBA design, which features pedal function switches (gas, brake, throttle).
 ### USB from the pedal to your PC
-A single cable sure sounds like the most simple option - and it can be, depending on your configuration. A single pedal connected via USB is a simple setup, especially if you're using either the V4 or gilphilbert's PCBA board. The same can be achieved with the V3 board, but you have to configure [vJoy-output](https://github.com/ChrGri/DIY-Sim-Racing-FFB-Pedal/wiki/vJoy-output) which is the highest latency solution and the most complex to configure.
+A single cable sure sounds like the most simple option - and it can be, depending on your configuration. A single pedal connected via USB is a simple setup, especially if you're using either the V5/6 or gilphilbert's PCBA board. The same can be achieved with the V3 board, but you have to configure [vJoy-output](https://github.com/ChrGri/DIY-Sim-Racing-FFB-Pedal/wiki/vJoy-output) which is the highest latency solution and the most complex to configure.
 ### Bluetooth
-This is really a capability of the V3 board and, unless you want to use vJoy, is the "normal" way to connect to your pedal. It provides a simple Bluetooth game controller.
+This is a feature of the V3 board and, unless you want to use vJoy, is the "normal" way to connect to your pedal. It provides a simple Bluetooth game controller. Not supported on V4 or later, or the PCBA boards.
 
-## Choosing PCBs
+## Choosing your control board
 > [!NOTE]
 > The project sometimes moves fast, especially the V3/4/5/6 control boards. Don't worry if you have an older board, they're still supported! The V3/V4 boards are historically the best way to implement your pedal but the project is moving towards fully assembled "PCBA" boards that you can order and will turn up (almost) fully soldered and ready to be connected with no crimping tools needed!
 
@@ -52,11 +52,11 @@ Now you've settled on a hardware design and you know which PCBs you're using, th
 Next, buy the parts, print the parts (or both!) and finish the mechanical build of your pedal. This will include the electro-mechanical components (the servo and loadcell).
 
 ### 2. Flash the firmware 
-Before you install the PCBs into the pedal, you will need to [Flashing-firmware](https://github.com/ChrGri/DIY-Sim-Racing-FFB-Pedal/wiki/Flashing-firmware) (and Wireless Bridge firmware, if required)
+Before you install the PCBs into the pedal, you will need to [flash firmware](https://github.com/ChrGri/DIY-Sim-Racing-FFB-Pedal/wiki/Flashing-firmware) to the pedal, and the Wireless Bridge if you're using wireless)
 
 ### 3. Electronics
 > [!WARNING]
-> Flashing the firmware before connecting the electronics is crucial, since the ESPs GPIOs can be in undefined state otherwise, resulting in damage of the periphery, e.g. brake resistor. 
+> Firmware must be flashed to the control board before connecting the 36V power line is crucial. Failing to do so can result in damage to the  brake resistor and / or other components and destroy your control board!
 
 Now make sure you test your electronics! Electronics setup and testing is covered in [Electronics Setup](https://github.com/ChrGri/DIY-Sim-Racing-FFB-Pedal/wiki/Electronics-setup) and includes troubleshooting steps.
 
