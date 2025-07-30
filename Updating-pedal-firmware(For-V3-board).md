@@ -1,4 +1,4 @@
-# Updating firmware over wireless
+# Updating firmware over wireless for V3 board
 > [!TIP]
 > This is the recommended method of updating pedal firmware as it's simple and less error prone than manually flashing firmware using web flasher
 
