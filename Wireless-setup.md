@@ -12,8 +12,28 @@ The parts you will need are simply the pedal(s) and a wireless controller. The w
 
 # Pedal Assignment
 Wireless is enabled on the Control Board once the pedal has been assigned a function (throttle, brake or clutch)
+## New Software Pedal Assignment (After version 0.90.21, DAP version 160)
+All supported boards, after **firmware 0.90.21** is applied, will use a **new software assignment** method. Each pedal only needs to be assigned once; you **do not** need to re-assign it after every subsequent firmware update.
 
-## Hardware Pedal Assignment
+## Pedal Assignment Steps
+
+1. When the pedal is connected to power and finished booting, you will receive a notification: **"Unassigned pedal detected."**<br>
+<img src="https://github.com/ChrGri/DIY-Sim-Racing-FFB-Pedal/blob/8af4bd6a4362eae70636eb9d89ff4e5b0115f1e5/Images/wikipage/wiki-software-assignment-V2-1.png" Width="300"><br>
+2. Click the **"Wireless Assignment"** button within the **Pedal tab** for the specific pedal you want to configure.<br>
+<img src="https://github.com/ChrGri/DIY-Sim-Racing-FFB-Pedal/blob/8af4bd6a4362eae70636eb9d89ff4e5b0115f1e5/Images/wikipage/wiki-software-assignment-V2-0.png" Width="200"><br>
+3. A list of detected pedals, identified by their **MAC address**, will appear.<br>
+<img src="https://github.com/ChrGri/DIY-Sim-Racing-FFB-Pedal/blob/8af4bd6a4362eae70636eb9d89ff4e5b0115f1e5/Images/wikipage/wiki-software-assignment-V2-2.png" Width="400"><br>
+4. You can use the **"Beep"** or **vibration** functions to help identify the correct physical pedal.<br>
+5. Select **"Assign"** to complete the process. The pedal will **automatically restart**.<br>
+<img src="https://github.com/ChrGri/DIY-Sim-Racing-FFB-Pedal/blob/8af4bd6a4362eae70636eb9d89ff4e5b0115f1e5/Images/wikipage/wiki-software-assignment-V2-3.png" Width="400"><br>
+
+## Clearing the Assignment
+
+If you wish to clear an assignment, simply ensure the pedal is in **wireless connection status**, click **"Wireless Assignment,"** and then click **"Clear."** The pedal will revert to the **Unassigned** status.<br>
+<img src="https://github.com/ChrGri/DIY-Sim-Racing-FFB-Pedal/blob/8af4bd6a4362eae70636eb9d89ff4e5b0115f1e5/Images/wikipage/wiki-software-assignment-V2-4.png" Width="400"><br>
+
+
+## Hardware Pedal Assignment (Legacy, before version 0.90.20, DAP version 158)
 gilphilbert's control board has built-in hardware switches that set pedal assignment. The switch settings for each mode are printed on the back of the PCB but are also included below for reference. Set the switches to the pedal type you want the pedal to be.<br>
 For Gilphilbert PCBA V1.2 user:
 | Role | Dip-1| Dip-2 |
@@ -25,7 +45,7 @@ For Gilphilbert PCBA V1.2 user:
 > [!TIP]
 > Hardware assignment does not need to be changed or reapplied after a firmware update
 
-## Software Pedal Assignment
+## Software Pedal Assignment  (Legacy, before version 0.90.20, DAP version 158)
 The V3, V4 and SpeedCrafter control boards must have their pedal assignment over the USB connection, and requires a pedal config to be sent to the pedal to enable wireless:
 - Connect the pedal via USB and connect from the DIY FFB Pedal Plugin
 - In the SimHub plugin, assign the pedal a function (throttle, brake, or clutch)
