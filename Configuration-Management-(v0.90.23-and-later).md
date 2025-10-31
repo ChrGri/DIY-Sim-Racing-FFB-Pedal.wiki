@@ -10,7 +10,7 @@ Additionally, key configuration actions—including "**Read config from pedal**"
 | :--- | :--- |
 | **Preview** | Opens a new window to show the **detailed settings**. |
 | **Apply** | Reads the config to the UI and sends it to the pedal **without saving it** to the pedal's EEPROM (temporary use). |
-| **Set Default** | Reads the config, sends it to the pedal, and **saves it** to the pedal's EEPROM (sets the new permanent default). |
+| **Set Default** | Sends selected config to the pedal, and **saves it** to the pedal's EEPROM (sets the new permanent default). |
 | **Refresh List** | Refreshes the list of available configurations. |
 | **Overwrite** | Updates and **overwrites** the selected config with the current settings being edited. |
 | **Save as New Config** | Saves the current editing settings as a **new configuration file**. |
