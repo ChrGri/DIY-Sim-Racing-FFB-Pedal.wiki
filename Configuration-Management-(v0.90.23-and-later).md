@@ -17,3 +17,5 @@ Additionally, key configuration actions—including "**Read config from pedal**"
 | **Add New Config** | Creates a new config using **default values**. |
 | **Reset Editing Config** | Resets the current editing configuration to its **default values**. |
 
+## Configuration Reset After DAP Update
+Due to a version check after _**any DAP firmware update**_, the pedal's default settings in the EEPROM will not be automatically loaded. Please set the default configuration again to ensure proper operation.<br>
