@@ -65,12 +65,9 @@ Open the Simhub plugin and the loadcell rating. <br>
 The ESP assumes 2mV/V input/output gain. You can calibrate the loadcell as shown [here](https://github.com/ChrGri/DIY-Sim-Racing-FFB-Pedal/wiki/Calibrate-loadcell).
 
 # Tune pedal response
-1. Select the control strategy. Recommended is MPC control strategy <br>
-![image](https://github.com/user-attachments/assets/04012731-b497-4389-8889-19c1e09517ea)
-2. When you move the MPC slider to the right, the pedal response will by slower. To the left and the pedal will feel more responsive <br>
-![image](https://github.com/user-attachments/assets/e5c771eb-24bf-4e63-9c01-9acbf5b7a119)
-
-3. Tune the filter settings. Recommended settings, see below <br>
+1. Go to dynamic tab and adjust target physical parameters <br>
+<img width="553" height="240" alt="image" src="https://github.com/user-attachments/assets/c78d7e5b-f4ad-495d-8f33-47fb4447f12d" /> <br>
+2. Tune the filter settings. Recommended settings, see below <br>
 ![image](https://github.com/user-attachments/assets/8ea9f253-83c8-4840-a713-80b1f7dcf610)
 
 # Flash servo registers
