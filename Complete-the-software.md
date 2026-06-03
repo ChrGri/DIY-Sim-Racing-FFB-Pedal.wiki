@@ -73,6 +73,17 @@ The ESP assumes 2mV/V input/output gain. You can calibrate the loadcell as shown
 3. Tune the filter settings. Recommended settings, see below <br>
 ![image](https://github.com/user-attachments/assets/8ea9f253-83c8-4840-a713-80b1f7dcf610)
 
+# Flash servo registers
+Since recommended servo register values might change over the releases, its recommended to 
+1. make sure pedal is connected to host PC via COM port or bridge
+2. go to servo tab
+3. press reset to recommended button
+4. after progress bar indicates success, power cycle pedal.
+
+See below:
+
+https://github.com/user-attachments/assets/657ac817-4238-4cc8-a464-4af0f73b8712
+
 
 
 # Windows USB energy settings
