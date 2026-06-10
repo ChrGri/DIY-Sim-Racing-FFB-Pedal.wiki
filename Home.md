@@ -27,6 +27,8 @@ It's actually fairly simple (because the hard work has been done for you and you
 
 There are a number of hardware designs you can use, or even create your own! Most people start with one of the more simple designs, then change it if they feel it can be improved for their use-case. These will include the parts you need for that specific design as well as the CAD files needed. Many are documented in [the hardware repo](https://github.com/ChrGri/DIY-Sim-Racing-FFB-Pedal-Mechanical-Design), but you will also find many more in the Discord server. We encourage you to join the community and ask questions and detail your build!
 
+The BOM can be found [here](https://github.com/ChrGri/DIY-Sim-Racing-FFB-Pedal-Mechanical-Design/tree/main/BOM).
+
 ## Choosing connectivity
 It might seem that wireless would be slower than USB, but actually they're about the same! In reality you won't be able to tell the difference. Wireless is often actually easy to setup and configure in your sims.
 ### Wireless 
