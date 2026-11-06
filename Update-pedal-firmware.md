@@ -28,7 +28,7 @@ With the modern OTA system, **you do NOT need to disconnect your PC's Wi-Fi or m
 3. Click the **Wi-Fi Update** (OTA) button under the pedal settings.
 4. The **WLAN OTA Firmware Flasher** window will open:
    * **ESP32 Hostname or IP Address**: Leave at default `pedal_ota.local` (or enter the pedal's local IP if you prefer static addressing).
-   * **WiFi SSID**: Enter your local 2.4 GHz home Wi-Fi network name (SSID).
+   * **WiFi SSID**: Enter your local **2.4 GHz-only** Wi-Fi network name (SSID). *(Note: 2.4G/5G hybrid SSIDs are not supported and will not work)*.
    * **WiFi Password**: Enter your home Wi-Fi password. (Credentials are saved in SimHub settings for future updates).
    * **Firmware Version**: Select the desired firmware package from the dropdown, or choose **"Custom Local Firmware..."** and click **Browse** to select a custom `firmware.bin`.
 5. Click **"🚀 Start WiFi OTA Update"**.
@@ -41,7 +41,8 @@ With the modern OTA system, **you do NOT need to disconnect your PC's Wi-Fi or m
 * Once the progress bar reaches 100%, a *"WiFi Update successful!"* dialog will appear, and the pedal will automatically reboot into the new firmware.
 
 > [!WARNING]
-> Ensure your Wi-Fi router operates on **2.4 GHz** (or a dual-band network with 2.4 GHz enabled), as ESP32 microcontrollers only connect to 2.4 GHz Wi-Fi networks.
+> **OTA requires a dedicated 2.4 GHz-only Wi-Fi SSID.**
+> Combined 2.4 GHz / 5 GHz hybrid SSIDs (Band Steering / Smart Connect) will fail to connect. Please ensure your router broadcasts a separate, dedicated 2.4 GHz-only SSID for the pedals.
 
 ---
 
