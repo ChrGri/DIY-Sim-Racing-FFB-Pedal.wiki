@@ -1,5 +1,8 @@
 # Flashing the firmware
 
+> [!TIP]
+> If your pedal is already operational and you want to upgrade to a newer version, see [[Update-pedal-firmware]].
+
 ## Install ESP32 driver
 > [!NOTE]
 > Windows requires the installation of a driver in order to write firmware to the ESP32 family

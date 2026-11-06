@@ -54,7 +54,7 @@ Now you've settled on a hardware design and you know which PCBs you're using, th
 Next, buy the parts, print the parts (or both!) and finish the mechanical build of your pedal. This will include the electro-mechanical components (the servo and loadcell).
 
 ### 2. Flash the firmware 
-Before you install the PCBs into the pedal, you will need to [flash firmware](https://github.com/ChrGri/DIY-Sim-Racing-FFB-Pedal/wiki/Flashing-firmware) to the pedal, and the Wireless Bridge if you're using wireless)
+Before you install the PCBs into the pedal, you will need to [flash firmware](https://github.com/ChrGri/DIY-Sim-Racing-FFB-Pedal/wiki/Flashing-firmware) to the pedal (and the Wireless Bridge if you're using wireless). If you are looking to update an existing installation, see [Update pedal firmware](https://github.com/ChrGri/DIY-Sim-Racing-FFB-Pedal/wiki/Update-pedal-firmware).
 
 ### 3. Electronics
 > [!WARNING]
